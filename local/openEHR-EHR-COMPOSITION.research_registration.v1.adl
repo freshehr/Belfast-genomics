@@ -14,20 +14,22 @@ description
 		["email"] = <"ian@freshehr.com">
 		["date"] = <"2024-11-25">
 	>
-	lifecycle_state = <"unmanaged">
+	lifecycle_state = <"in_development">
 	details = <
 		["en"] = <
 			language = <[ISO_639-1::en]>
+			purpose = <"To record details of Research and other study registrations">
 		>
 	>
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
 		["custodian_organisation"] = <"openEHR Foundation">
-		["original_namespace"] = <"org.openehr">
-		["original_publisher"] = <"openEHR Foundation">
+		["original_namespace"] = <"com.freshehr">
+		["original_publisher"] = <"freshEHR Clinical Informatics">
 		["custodian_namespace"] = <"org.openehr">
+		["revision"] = <"1.0.0-alpha.1">
 		["MD5-CAM-1.0.1"] = <"b445db2f9dc6dda4bcb25b893e4abe91">
-		["build_uid"] = <"a8527cdc-afe3-3e03-85f8-914b94bde3ca">
+		["build_uid"] = <"b90dbaa1-929e-3864-a822-5c1d315a7f62">
 	>
 
 definition
