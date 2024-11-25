@@ -9,10 +9,10 @@ language
 
 description
 	original_author = <
+		["date"] = <"2024-11-25">
 		["name"] = <"Ian McNicoll">
 		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
 		["email"] = <"ian@freshehr.com">
-		["date"] = <"2024-11-25">
 	>
 	lifecycle_state = <"in_development">
 	details = <
@@ -27,9 +27,9 @@ description
 		["original_namespace"] = <"com.freshehr">
 		["original_publisher"] = <"freshEHR Clinical Informatics">
 		["custodian_namespace"] = <"org.openehr">
-		["revision"] = <"1.0.0-alpha.1">
-		["MD5-CAM-1.0.1"] = <"b445db2f9dc6dda4bcb25b893e4abe91">
+		["MD5-CAM-1.0.1"] = <"64c68e87ae496d765bb1b471ba0878a7">
 		["build_uid"] = <"b90dbaa1-929e-3864-a822-5c1d315a7f62">
+		["revision"] = <"1.0.0-alpha.1">
 	>
 
 definition
@@ -42,7 +42,18 @@ definition
 			}
 		}
 		context matches {
-			EVENT_CONTEXT matches {*}
+			EVENT_CONTEXT matches {
+				other_context matches {
+					ITEM_TREE[at0001] matches {    -- Item tree
+						items cardinality matches {0..*; unordered} matches {
+							allow_archetype CLUSTER[at0002] occurrences matches {0..*} matches {    -- Other details
+								include
+									archetype_id/value matches {/.*/}
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 
@@ -53,6 +64,14 @@ ontology
 				["at0000"] = <
 					text = <"Research Registration">
 					description = <"Research Registration">
+				>
+				["at0001"] = <
+					text = <"Item tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"Other details">
+					description = <"">
 				>
 			>
 		>
