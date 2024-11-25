@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"be70d53dc2c6f2124ffd8b5eabd84e6c">
+		["MD5-CAM-1.0.1"] = <"f4a80ed504917e3ddec0d11c71165f2e">
 		["build_uid"] = <"ad75c984-7327-359f-99a0-0fe82cd13394">
 	>
 
@@ -77,6 +77,11 @@ definition
 						}
 					}
 					ELEMENT[at0013] occurrences matches {0..*} matches {    -- Study information
+						value matches {
+							DV_URI matches {*}
+						}
+					}
+					ELEMENT[at0014] occurrences matches {0..*} matches {    -- Patient support
 						value matches {
 							DV_URI matches {*}
 						}
@@ -145,6 +150,10 @@ ontology
 				["at0013"] = <
 					text = <"Study information">
 					description = <"Links to background information about the study.">
+				>
+				["at0014"] = <
+					text = <"Patient support">
+					description = <"Link to patient support resources">
 				>
 			>
 		>
