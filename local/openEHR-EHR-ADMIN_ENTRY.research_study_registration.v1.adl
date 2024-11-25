@@ -1,0 +1,142 @@
+archetype (adl_version=1.4; uid=159af55b-3916-4511-9d90-c99858a74409)
+	openEHR-EHR-ADMIN_ENTRY.research_study_registration.v1
+
+concept
+	[at0000]
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	original_author = <
+		["name"] = <"Ian McNicoll">
+		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
+		["email"] = <"ian@freshehr.com">
+		["date"] = <"2024-11-25">
+	>
+	lifecycle_state = <"unmanaged">
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+		>
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["MD5-CAM-1.0.1"] = <"11ab256a186a610f028bf1a1c2503d41">
+		["build_uid"] = <"ad75c984-7327-359f-99a0-0fe82cd13394">
+	>
+
+definition
+	ADMIN_ENTRY[at0000] matches {    -- Research study registration
+		data matches {
+			ITEM_TREE[at0001] matches {    -- Item tree
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[at0002] occurrences matches {0..1} matches {    -- Study name
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0009] occurrences matches {0..1} matches {    -- Study owner
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0005] occurrences matches {0..1} matches {    -- Status
+						value matches {
+							DV_CODED_TEXT matches {
+								defining_code matches {
+									[local::
+									at0006,    -- Registered
+									at0007]    -- Withdrawn
+								}
+							}
+						}
+					}
+					ELEMENT[at0008] occurrences matches {0..*} matches {    -- Study identifier
+						value matches {
+							DV_IDENTIFIER matches {*}
+						}
+					}
+					ELEMENT[at0003] occurrences matches {0..1} matches {    -- Date registered
+						value matches {
+							DV_DATE_TIME matches {*}
+						}
+					}
+					ELEMENT[at0004] occurrences matches {0..1} matches {    -- Date withdrawn
+						value matches {
+							DV_DATE_TIME matches {*}
+						}
+					}
+					ELEMENT[at0011] occurrences matches {0..1} matches {    -- Reason for withdrawal
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					allow_archetype CLUSTER[at0010] occurrences matches {0..*} matches {    -- Other details
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+
+ontology
+	term_definitions = <
+		["en"] = <
+			items = <
+				["at0000"] = <
+					text = <"Research study registration">
+					description = <"Research study registration">
+				>
+				["at0001"] = <
+					text = <"Item tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"Study name">
+					description = <"">
+				>
+				["at0003"] = <
+					text = <"Date registered">
+					description = <"">
+				>
+				["at0004"] = <
+					text = <"Date withdrawn">
+					description = <"">
+				>
+				["at0005"] = <
+					text = <"Status">
+					description = <"">
+				>
+				["at0006"] = <
+					text = <"Registered">
+					description = <"The person has been registered for this study.">
+				>
+				["at0007"] = <
+					text = <"Withdrawn">
+					description = <"The person has been with drawn from this study.">
+				>
+				["at0008"] = <
+					text = <"Study identifier">
+					description = <"">
+				>
+				["at0009"] = <
+					text = <"Study owner">
+					description = <"">
+				>
+				["at0010"] = <
+					text = <"Other details">
+					description = <"">
+				>
+				["at0011"] = <
+					text = <"Reason for withdrawal">
+					description = <"">
+				>
+			>
+		>
+	>
