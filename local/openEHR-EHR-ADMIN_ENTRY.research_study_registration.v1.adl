@@ -9,10 +9,10 @@ language
 
 description
 	original_author = <
+		["date"] = <"2024-11-25">
 		["name"] = <"Ian McNicoll">
 		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
 		["email"] = <"ian@freshehr.com">
-		["date"] = <"2024-11-25">
 	>
 	lifecycle_state = <"unmanaged">
 	details = <
@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"f4a80ed504917e3ddec0d11c71165f2e">
+		["MD5-CAM-1.0.1"] = <"a8c4ab86edcec3f747975daa734234b3">
 		["build_uid"] = <"ad75c984-7327-359f-99a0-0fe82cd13394">
 	>
 
@@ -38,6 +38,11 @@ definition
 					ELEMENT[at0002] occurrences matches {0..1} matches {    -- Study name
 						value matches {
 							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0015] occurrences matches {0..*} matches {    -- Study identifier
+						value matches {
+							DV_IDENTIFIER matches {*}
 						}
 					}
 					ELEMENT[at0009] occurrences matches {0..1} matches {    -- Study organisation
@@ -154,6 +159,10 @@ ontology
 				["at0014"] = <
 					text = <"Patient support">
 					description = <"Link to patient support resources">
+				>
+				["at0015"] = <
+					text = <"Study identifier">
+					description = <"An identifier for the study itself, allocated by the research or clinical registry organisation">
 				>
 			>
 		>
