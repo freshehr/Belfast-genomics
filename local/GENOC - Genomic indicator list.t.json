@@ -22,10 +22,10 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0",
+      "sem_ver" : "1.0.0-alpha.1",
       "PARENT:MD5-CAM-1.0.1" : "005501C1FA493A4838F5F1121F2870EC",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "94abbcbca06636e87b14963563f8fcbe"
+      "MD5-CAM-1.0.1" : "758d634ed326611bbc22001cb58e372f"
     },
     "details" : {
       "de" : {
@@ -252,7 +252,7 @@
         "at0000.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1",
-          "text" : "PGX - Genomic indicator list",
+          "text" : "Genomic indicator list",
           "description" : "Document to communicate information to others, commonly in response to a request from another party."
         }
       },
@@ -359,7 +359,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "6389c8549ab08a587b7176c209ad51ce"
+        "PARENT:MD5-CAM-1.0.1" : "9d3ce7f5e29a45c81fb99548ce11d23f"
       },
       "details" : {
         "en" : {
