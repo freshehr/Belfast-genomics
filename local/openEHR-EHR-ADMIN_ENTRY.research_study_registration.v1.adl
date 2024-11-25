@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"11ab256a186a610f028bf1a1c2503d41">
+		["MD5-CAM-1.0.1"] = <"be70d53dc2c6f2124ffd8b5eabd84e6c">
 		["build_uid"] = <"ad75c984-7327-359f-99a0-0fe82cd13394">
 	>
 
@@ -40,7 +40,7 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
-					ELEMENT[at0009] occurrences matches {0..1} matches {    -- Study owner
+					ELEMENT[at0009] occurrences matches {0..1} matches {    -- Study organisation
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -56,7 +56,7 @@ definition
 							}
 						}
 					}
-					ELEMENT[at0008] occurrences matches {0..*} matches {    -- Study identifier
+					ELEMENT[at0008] occurrences matches {0..*} matches {    -- Patient identifier
 						value matches {
 							DV_IDENTIFIER matches {*}
 						}
@@ -76,6 +76,11 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
+					ELEMENT[at0013] occurrences matches {0..*} matches {    -- Study information
+						value matches {
+							DV_URI matches {*}
+						}
+					}
 					allow_archetype CLUSTER[at0010] occurrences matches {0..*} matches {    -- Other details
 						include
 							archetype_id/value matches {/.*/}
@@ -91,7 +96,7 @@ ontology
 			items = <
 				["at0000"] = <
 					text = <"Research study registration">
-					description = <"Research study registration">
+					description = <"Administrative details of a research study or clinical registry to which the patient is or has been registered.">
 				>
 				["at0001"] = <
 					text = <"Item tree">
@@ -99,15 +104,15 @@ ontology
 				>
 				["at0002"] = <
 					text = <"Study name">
-					description = <"">
+					description = <"The name of the research study or clinical registry.">
 				>
 				["at0003"] = <
 					text = <"Date registered">
-					description = <"">
+					description = <"The date at which the patient was registered for the study.">
 				>
 				["at0004"] = <
 					text = <"Date withdrawn">
-					description = <"">
+					description = <"The date at which the patient was with drawn from the study.">
 				>
 				["at0005"] = <
 					text = <"Status">
@@ -122,12 +127,12 @@ ontology
 					description = <"The person has been with drawn from this study.">
 				>
 				["at0008"] = <
-					text = <"Study identifier">
-					description = <"">
+					text = <"Patient identifier">
+					description = <"An identifier which is used to identifiy the patient in this study.">
 				>
 				["at0009"] = <
-					text = <"Study owner">
-					description = <"">
+					text = <"Study organisation">
+					description = <"The research organisation responsible for the study.">
 				>
 				["at0010"] = <
 					text = <"Other details">
@@ -135,7 +140,11 @@ ontology
 				>
 				["at0011"] = <
 					text = <"Reason for withdrawal">
-					description = <"">
+					description = <"The reason why the patient was withdrawn from the study.">
+				>
+				["at0013"] = <
+					text = <"Study information">
+					description = <"Links to background information about the study.">
 				>
 			>
 		>
