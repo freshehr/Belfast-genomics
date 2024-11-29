@@ -9,10 +9,10 @@ language
 
 description
 	original_author = <
+		["date"] = <"2024-11-25">
 		["name"] = <"Ian McNicoll">
 		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
 		["email"] = <"ian@freshehr.com">
-		["date"] = <"2024-11-25">
 	>
 	lifecycle_state = <"unmanaged">
 	details = <
@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"d7912b5f09d99cc83b383f8e852505a0">
+		["MD5-CAM-1.0.1"] = <"afc881e3f19961d6ff0c887c624d6b67">
 		["build_uid"] = <"c6f0d17b-2a31-399e-a585-e5fb4c770340">
 	>
 
@@ -39,6 +39,11 @@ definition
 				}
 			}
 			ELEMENT[at0002] occurrences matches {0..1} matches {    -- Tumour type
+				value matches {
+					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Significance
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -68,6 +73,10 @@ ontology
 				>
 				["at0003"] = <
 					text = <"Variant details">
+					description = <"">
+				>
+				["at0004"] = <
+					text = <"Significance">
 					description = <"">
 				>
 			>
