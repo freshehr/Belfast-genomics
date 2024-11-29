@@ -1,35 +1,33 @@
-archetype (adl_version=1.4; uid=3afd45c3-96fc-4329-af60-91f390afd43c)
+﻿archetype (adl_version=1.4; uid=3afd45c3-96fc-4329-af60-91f390afd43c)
 	openEHR-EHR-CLUSTER.pharmacogenetic_test_result.v1
 
 concept
-	[at0000]
-
+	[at0000]	-- Pharmacogenetic test result
 language
 	original_language = <[ISO_639-1::en]>
-
 description
 	original_author = <
-		["date"] = <"2023-05-22">
 		["name"] = <"Ian McNicoll">
 		["organisation"] = <"freshEHR Clinical Informatics">
 		["email"] = <"ian@freshEHR.com">
+		["date"] = <"2023-05-22">
 	>
-	lifecycle_state = <"published">
-	other_contributors = <"John McDermott, University of Manchester","Videha Sharma, University of Manchester","William Newman, University of Manchester","Jessica Keen, North West Genomic Medicine Service Alliance">
 	details = <
 		["en"] = <
 			language = <[ISO_639-1::en]>
 			purpose = <"To record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.">
-			keywords = <"pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype", ...>
-			copyright = <"© openEHR Foundation">
 			use = <"Use to record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.
 
 This archetype has been designed so that one or more instances of this archetype may be nested within the 'Analyte result detail' SLOT in the CLUSTER.laboratory_test_analyte archetype, carried inside the 'Test result' SLOT in the OBSERVATION.laboratory_test_result archetype, to be consistent with the existing approach to laboratory modelling.">
+			keywords = <"pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype", ...>
 			misuse = <"Not to be used to record information about specific genomic variants. Use one or more of the Genomics variant family of archetypes for this purpose.
 
 Not to be used to record therapeutic recommendations that are the conclusions or interpretations based on each Pharmacogenetic test result.">
+			copyright = <"© openEHR Foundation">
 		>
 	>
+	lifecycle_state = <"published">
+	other_contributors = <"Vebjørn Arntzen, Oslo University Hospital, Norway (openEHR Editor)", "Koray Atalag, GALATA-Digital, New Zealand", "Silje Ljosland Bakke, Helse Vest IKT AS, Norway (openEHR Editor)", "Nicole Bertram, Epic, United States", "SB Bhattacharyya, Bhattacharyyas Clinical Records Research & Informatics LLP, India", "Giovanni Delussu, crs4, Italy", "Halvor Ekeland, Oslo University Hospital, Norway", "Heather Grain, Llewelyn Grain Informatics, Australia", "Evelyn Hovenga, EJSH Consulting, Australia", "Jessica Keen, NHS North West Genomic Medicine Service Alliance, United Kingdom", "Heidi Koikkalainen, United Kingdom (openEHR Editor)", "Anjali Kulkarni, Karkinos, India", "Jörgen Kuylenstierna, eWeave AB, Sweden", "Heather Leslie, Atomica Informatics, Australia (openEHR Editor)", "Cecilia Mascia, CRS4, Italy", "John McDermott, University of Manchester", "Ian McNicoll, freshEHR Clinical Informatics, United Kingdom (openEHR Editor)", "Paul Miller, NES Digital Service, NHS Scotland, United Kingdom (openEHR Editor)", "Laura Moral Lopez, Sistema de Salut de Catalunya, Spain", "William Newman, University of Manchester", "Mikael Nyström, Cambio Healthcare Systems AB, Sweden", "Sandra Oliver, Manchester Foundation Trust, United Kingdom", "Marlene Pérez Colman, Digital Health and Care Wales, United Kingdom (openEHR Editor)", "Mark Santcroos, Leiden University Medical Center, Netherlands", "Videha Sharma, University of Manchester, United Kingdom (openEHR Editor)", "Kanthan Theivendran, NHS, United Kingdom", "John Tore Valand, Helse Vest IKT, Norway">
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
 		["custodian_organisation"] = <"Apperta UK">
@@ -51,9 +49,9 @@ Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data stand
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
 		["MD5-CAM-1.0.1"] = <"C5C54D6C18EA15982BFF698F9C5A4006">
-		["build_uid"] = <"4ad8a8fe-1be7-4d6c-985a-dc03a0bd8471">
+		["build_uid"] = <"996509f9-c355-4e27-9f75-ed661f89133c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
-		["revision"] = <"1.0.0">
+		["revision"] = <"1.0.1">
 	>
 
 definition
@@ -132,6 +130,7 @@ definition
 			}
 		}
 	}
+
 
 ontology
 	term_definitions = <
