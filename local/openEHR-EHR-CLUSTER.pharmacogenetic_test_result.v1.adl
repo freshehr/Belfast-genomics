@@ -1,33 +1,35 @@
-﻿archetype (adl_version=1.4; uid=3afd45c3-96fc-4329-af60-91f390afd43c)
+archetype (adl_version=1.4; uid=3afd45c3-96fc-4329-af60-91f390afd43c)
 	openEHR-EHR-CLUSTER.pharmacogenetic_test_result.v1
 
 concept
-	[at0000]	-- Pharmacogenetic test result
+	[at0000]
+
 language
 	original_language = <[ISO_639-1::en]>
+
 description
 	original_author = <
+		["date"] = <"2023-05-22">
 		["name"] = <"Ian McNicoll">
 		["organisation"] = <"freshEHR Clinical Informatics">
 		["email"] = <"ian@freshEHR.com">
-		["date"] = <"2023-05-22">
 	>
+	lifecycle_state = <"published">
+	other_contributors = <"John McDermott, University of Manchester","Videha Sharma, University of Manchester","William Newman, University of Manchester","Jessica Keen, North West Genomic Medicine Service Alliance">
 	details = <
 		["en"] = <
 			language = <[ISO_639-1::en]>
 			purpose = <"To record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.">
+			keywords = <"pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype", ...>
+			copyright = <"© openEHR Foundation">
 			use = <"Use to record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.
 
 This archetype has been designed so that one or more instances of this archetype may be nested within the 'Analyte result detail' SLOT in the CLUSTER.laboratory_test_analyte archetype, carried inside the 'Test result' SLOT in the OBSERVATION.laboratory_test_result archetype, to be consistent with the existing approach to laboratory modelling.">
-			keywords = <"pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype", ...>
 			misuse = <"Not to be used to record information about specific genomic variants. Use one or more of the Genomics variant family of archetypes for this purpose.
 
 Not to be used to record therapeutic recommendations that are the conclusions or interpretations based on each Pharmacogenetic test result.">
-			copyright = <"© openEHR Foundation">
 		>
 	>
-	lifecycle_state = <"published">
-	other_contributors = <"John McDermott, University of Manchester", "Videha Sharma, University of Manchester", "William Newman, University of Manchester", "Jessica Keen, North West Genomic Medicine Service Alliance">
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
 		["custodian_organisation"] = <"Apperta UK">
@@ -130,7 +132,6 @@ definition
 			}
 		}
 	}
-
 
 ontology
 	term_definitions = <
