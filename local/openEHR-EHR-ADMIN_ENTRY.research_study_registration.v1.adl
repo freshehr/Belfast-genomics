@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"a8c4ab86edcec3f747975daa734234b3">
+		["MD5-CAM-1.0.1"] = <"a6fd71e1047097fdfc2942f200449c44">
 		["build_uid"] = <"ad75c984-7327-359f-99a0-0fe82cd13394">
 	>
 
@@ -56,7 +56,8 @@ definition
 								defining_code matches {
 									[local::
 									at0006,    -- Registered
-									at0007]    -- Withdrawn
+									at0007,    -- Withdrawn
+									at0016]    -- Consent awaited
 								}
 							}
 						}
@@ -134,7 +135,7 @@ ontology
 				>
 				["at0007"] = <
 					text = <"Withdrawn">
-					description = <"The person has been with drawn from this study.">
+					description = <"The person has been withdrawn from this study.">
 				>
 				["at0008"] = <
 					text = <"Patient identifier">
@@ -163,6 +164,10 @@ ontology
 				["at0015"] = <
 					text = <"Study identifier">
 					description = <"An identifier for the study itself, allocated by the research or clinical registry organisation">
+				>
+				["at0016"] = <
+					text = <"Consent awaited">
+					description = <"Consent is awaited from the person.">
 				>
 			>
 		>
