@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"a6fd71e1047097fdfc2942f200449c44">
+		["MD5-CAM-1.0.1"] = <"9e7677a2fc4e926c477dbea2c53ace80">
 		["build_uid"] = <"ad75c984-7327-359f-99a0-0fe82cd13394">
 	>
 
@@ -36,6 +36,11 @@ definition
 			ITEM_TREE[at0001] matches {    -- Item tree
 				items cardinality matches {0..*; unordered} matches {
 					ELEMENT[at0002] occurrences matches {0..1} matches {    -- Study name
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0017] occurrences matches {0..*} matches {    -- Research subject category
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -168,6 +173,10 @@ ontology
 				["at0016"] = <
 					text = <"Consent awaited">
 					description = <"Consent is awaited from the person.">
+				>
+				["at0017"] = <
+					text = <"Research subject category">
+					description = <"">
 				>
 			>
 		>
