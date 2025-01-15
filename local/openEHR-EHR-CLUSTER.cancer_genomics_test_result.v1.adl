@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"afc881e3f19961d6ff0c887c624d6b67">
+		["MD5-CAM-1.0.1"] = <"cd59779de2013a486b0f4ac2d60b25bf">
 		["build_uid"] = <"c6f0d17b-2a31-399e-a585-e5fb4c770340">
 	>
 
@@ -44,6 +44,11 @@ definition
 				}
 			}
 			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Significance
+				value matches {
+					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0005] occurrences matches {0..1} matches {    -- Genotype
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -77,6 +82,10 @@ ontology
 				>
 				["at0004"] = <
 					text = <"Significance">
+					description = <"">
+				>
+				["at0005"] = <
+					text = <"Genotype">
 					description = <"">
 				>
 			>
