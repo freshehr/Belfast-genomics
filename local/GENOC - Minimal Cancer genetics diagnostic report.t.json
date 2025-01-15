@@ -11,7 +11,7 @@
     },
     "otherContributors" : [ ],
     "lifecycleState" : {
-      "codeString" : "unmanaged"
+      "codeString" : "in_development"
     },
     "ipAcknowledgements" : { },
     "references" : { },
@@ -24,7 +24,7 @@
       "custodian_namespace" : "",
       "sem_ver" : "1.0.0-beta.1",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "670c71b719e9d2ea1e1bd1e1f33e0b86",
+      "MD5-CAM-1.0.1" : "bdaf4f7a1b8cd3d72587030ece6dfc40",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -298,7 +298,7 @@
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1.1",
-          "text" : "Minimal Pharmacogenetics diagnostic report",
+          "text" : "Cancer genomics diagnostic report",
           "description" : "Document to communicate information to others about the result of a test or assessment."
         }
       },
@@ -479,7 +479,7 @@
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0006",
           "text" : "Laajennus",
-          "description" : "Tarvitaan lisätietoja paikallisen tilanteen mallintamiseksi tai yhdenmukaistamiseksi muiden vertailumallien / muodollisuuksien kanssa. \n",
+          "description" : "Tarvitaan lisätietoja paikallisen tilanteen mallintamiseksi tai yhdenmukaistamiseksi muiden vertailumallien / muodollisuuksien kanssa. \r\n",
           "comment" : "Esimerkiksi: paikalliset tietovaatimukset tai ylimääräiset metatiedot FHIR- tai CIMI-vastaavien mukaisiksi."
         },
         "at0000.1.1" : {
@@ -641,7 +641,7 @@
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0002",
           "text" : "Rapport-id",
-          "description" : "Information som identifierar rapporten.\n"
+          "description" : "Information som identifierar rapporten.\r\n"
         },
         "at0005" : {
           "@type" : "ARCHETYPE_TERM",
@@ -752,7 +752,7 @@
     "valueSets" : { }
   },
   "adlVersion" : "1.4",
-  "buildUid" : "91d48937-1d92-3fa6-9f53-1476f130d97f",
+  "buildUid" : "e59733fe-625f-3f27-8797-b26c7fc53c5d",
   "rmName" : "openehr",
   "rmRelease" : "1.1.0",
   "generated" : true,
@@ -3127,7 +3127,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "22CC4D6E678D5921D1235F94FF1DDDB1"
+        "PARENT:MD5-CAM-1.0.1" : "03CCDF7BDB564478867E6002950FB7C3"
       },
       "details" : {
         "de" : {
@@ -3347,37 +3347,11 @@
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
           "occurrences" : "0..0",
-          "nodeId" : "at0098.1",
-          "attributes" : [ ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ELEMENT",
-          "occurrences" : "0..0",
-          "nodeId" : "at0097.1",
-          "attributes" : [ ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ELEMENT",
-          "occurrences" : "0..0",
-          "nodeId" : "at0099.1",
-          "attributes" : [ ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ELEMENT",
-          "occurrences" : "0..0",
           "nodeId" : "at0001.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "value",
             "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_IDENTIFIER",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_TEXT",
               "attributes" : [ ],
@@ -3394,11 +3368,6 @@
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "value",
             "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_IDENTIFIER",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_TEXT",
               "attributes" : [ ],
@@ -3486,11 +3455,6 @@
             "rmAttributeName" : "value",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_IDENTIFIER",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            }, {
-              "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_TEXT",
               "attributes" : [ ],
               "attributeTuples" : [ ]
@@ -3537,11 +3501,6 @@
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "value",
             "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_IDENTIFIER",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_TEXT",
               "attributes" : [ ],
@@ -3735,9 +3694,22 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "afc881e3f19961d6ff0c887c624d6b67"
+        "PARENT:MD5-CAM-1.0.1" : "cd59779de2013a486b0f4ac2d60b25bf"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "keywords" : [ ],
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.cancer_genomics_test_result.v1",
     "differential" : true,
@@ -3801,7 +3773,54 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "8D6BEB38EDABF7F358821E8EA5B84DB9"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Wird verwendet, um Ergebnisse und Annotationen zu einer im Genom durch einen Sequenzierungstest gefundenen Variante zu berichten.",
+          "keywords" : [ "Variation", "VCF", "genetisch", "genomisch", "Variantebenennung", "Sequenz", "Mutation", "Allel", "Genotyp" ],
+          "use" : "Verwenden Sie diesen Archetyp, um über Befunde und Annotationen zu einer im Genom durch einen Sequenzierungstest gefundenen Variante zu berichten.\r\n\r\nDieser Archetyp ist für die Verwendung im SLOT \"Testergebnis\" des Archetyps OBSERVATION.laboratory_test_result vorgesehen. Es soll ein einheitlicher Rahmen für die Verschachtelung eines spezifischen CLUSTER-Archetyps einer genomischen Variante innerhalb des SLOTs \"Structured variant\" bereitgestellt werden.\r\n\r\nDieser Archetyp ermöglicht die Darstellung genomischer Varianten sowohl in der HGVS-Syntax in einem Inline-Parsable-Element als auch in einer atomar strukturierten Form durch Verwendung eines verschachtelten CLUSTER-Archetyps für bestimmte Variantentypen. Wenn beide Darstellungen gleichzeitig verwendet werden, müssen sie identische Daten darstellen.",
+          "misuse" : "Nicht zur Darstellung von Informationen über den Vergleich mehrerer Proben verwenden. Verwenden Sie zu diesem Zweck einen spezifischen Archetyp.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere resultater og annoteringer relatert til en enkelt variant funnet i en genomisk sekvens.",
+          "keywords" : [ "allel", "aminosyre", "basepar", "baserekkefølge", "DNA", "DNA-sekvens", "framshift", "gen", "genetikk", "genetisk", "genfeil", "genom", "genotype", "hetrozygot", "homozygoy", "kopitall", "kromosom", "lesedybde", "leseramme", "mutasjon", "nukleinsyrer", "nukleotid", "polymorfisme", "proteinkjede", "proteinsekvens", "sekvens", "variant", "variasjon", "VCF" ],
+          "use" : "Brukes for å registrere resultater og annoteringer relatert til en enkelt variant funnet i en genomisk sekvens.\r\n\r\nDenne arketypen er ment å bli nøstet og brukt i elementet \"Testresultat\" SLOTet i arketypen \"OBSERVATION.laboratory_test_result (Laboratorieresultat)\".\r\nArketypen \"Genetisk variant resultat\" er ment å gi et konsistent rammeverk for å nøste enhver spesifikk genetisk variant CLUSTER-arketype i SLOTet \"Strukturert variantbeskrivelse\".\r\n\r\nDenne arketypen gjør det mulig å registrere genomiske varianter i en HGVS-syntaks både som et integrert strukturert element (inline parseable) og i en egen enkeltstående strukturert form ved bruk av en nøstet CLUSTER-arketype for den spesifikke varianttypen. Hvis man bruker begge disse metodene å registrere en varianttype på, må disse representere identiske data.",
+          "misuse" : "Brukes ikke for å registrere sammenlikninger av genetiske varianter fra flere prøver, bruk spesifikke arketyper for dette.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To report findings and annotations related to one variant found in the genome by a sequencing test.",
+          "keywords" : [ "variation, VCF,  variant, genetic, genomic, variant calling, sequence, mutation, allele, genotype" ],
+          "use" : "Use to report findings and annotations related to one variant found in the genome by a sequencing test. \r\n\r\nThis archetype has been designed to be nested in the 'Test result' SLOT within the OBSERVATION.laboratory_test_result archetype. It is intended to provide a consistent framework for nesting any specific genomic variant CLUSTER archetype within the 'Structured variant' SLOT.\r\n\r\nThis archetype allows the recording of genomic variants in both the HGVS syntax in an inline parsable element, and an atomic, structured form through the use of a nested CLUSTER archetype for specific variant types. If both of those representations are used simultaneously, they need to represent identical data.",
+          "misuse" : "Not to be used for recording information about the comparison of several samples. Use a specific archetype for this purpose.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.genomic_variant_result.v1",
     "differential" : true,
@@ -3967,7 +3986,54 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "F575F2A1D95C3F61355D0B99753647AD"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Zur Darstellung einer Referenz auf eine Wissensdatenbank und / oder auf in der Wissensdatenbank enthaltene Elemente in Bezug auf bestimmte Informationen zu Gesundheitsakten, die diese Wissensdatenbanken verwenden.",
+          "keywords" : [ "Pipeline, Datenbank, Analysetool, Software, Wissensdatenbank, Bibliothek" ],
+          "use" : "Verwenden Sie diesen Archetyp, um einen Verweis auf eine Wissensdatenbank und / oder auf in der Wissensdatenbank enthaltene Elemente in Bezug auf bestimmte Informationen zu Gesundheitsakten aufzuzeichnen, die diese Wissensdatenbank verwenden.\r\n\r\nDieser Archetyp soll, wenn klinisch angemessen, in andere ENTRY- oder CLUSTER-Archetypen verschachtelt werden. Beispielsweise kann er innerhalb des Archetyps CLUSTER.genomic_variant_result an einer von drei Stellen verwendet werden, um Details zum \"Bioinformatics analysis workflow\",\"Predicted impact analysis\" und \"Population allele frequency\" darzustellen.",
+          "misuse" : "Darf nicht verwendet werden, um tatsächliche Informationen zu replizieren, die in einer Wissensdatenbank enthalten sind.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere en referanse til en kunnskapsbase, og/eller til elementer som finnes i kunnskapsbasen, og der innholdet i kunnskapsbasen er relevant for informasjonen som er registrert i pasientjournalen.",
+          "keywords" : [ "kunnskapsdatabase", "pipeline", "database", "analyse verktøy", "software", "programvare", "arbeidsflytverktøy", "bioinformatikk", "knowledgebase" ],
+          "use" : "Brukes for å registrere en referanse til en kunnskapsbase, og/eller til elementer som finnes i kunnskapsbasen, og der innholdet i kunnskapsbasen er relevant for informasjonen som er registrert i pasientjournalen.\r\n\r\nDenne arketypen er ment å være nøstet i andre ENTRY- eller CLUSTER-arketyper hvor det er klinisk hensiktsmessig. For eksempel kan den brukes i i arketypen CLUSTER.genomic_variant_result (Genetisk variant resultat) flere steder - for eksempel: for å registrere detaljer om arbeidsflyten for 'Bioinformatisk pipeline (Bioinformatics analysis workflow); 'Predikert betydning (Predicted impact analysis)'; og 'Populasjonsallelfrekvens detaljer (Population allele frequency details)'.",
+          "misuse" : "Skal ikke brukes til å gjengi faktisk informasjon i en kunnskapsbase.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record a reference to a knowledge base, and/or to items contained within the knowledge base, in relation to specific health record information which uses that knowledge base.",
+          "keywords" : [ "pipeline, database, analysis tool, software, knowledgebase, library" ],
+          "use" : "Use to record a reference to a knowledge base, and/or to items contained within the knowledge base, in relation to specific health record information which uses that knowledge base.\r\n\r\nThis archetype is intended to be nested within other ENTRY or CLUSTER archetypes, as clinically appropriate. For example, it may be used within the CLUSTER.genomic_variant_result archetype in one of three places - to record details about the 'Bioinformatics analysis workflow'; 'Predicted impact analysis'; and 'Population allele frequency'.",
+          "misuse" : "Not to be used to replicate actual information contained within a knowledge base.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.knowledge_base_reference.v1",
     "differential" : true,
@@ -4048,7 +4114,54 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "E8508DA94B907A913D6922DF808858BC"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Zur Darstellung der in einer genomischen Sequenz beobachteten \"Conversion Variant\" menschlicher DNA.",
+          "keywords" : [ "Conversion", "Variation", "genetisch", "genomisch", "Variante", "DNA", "Chromosom", "Mutation", "Nukleotid" ],
+          "use" : "Verwenden Sie diesen Archetyp, um die Informationen zu einer \"Conversion Variant\" menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurden.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann aber gegebenenfalls auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden.\r\n\r\nAlle Definitionen und Beispiele in diesem Archetyp folgen dem HGVS-Standard.",
+          "misuse" : "Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA, oder jeglicher Art von RNA oder Protein.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere detaljene om en genkonversjonvariant i humant DNA, funnet i en genomisk sekvens.",
+          "keywords" : [ "konversjon", "konvertering", "genetisk", "genetikk", "genom", "variant", "kromosom", "mutasjon", "nukleotid", "sekvens", "DNA" ],
+          "use" : "Brukes for å registrere detaljene om en genkonversjonvariant i humant DNA, funnet i en genomisk sekvens.\r\n\r\nDenne arketypen har blitt laget for å brukes i SLOT'et \"Strukturert variantbeskrivelse\" i arketypen CLUSTER.genomic_variant_result. Den kan også brukes i andre ENTRY- eller CLUSTER-arketyper der det er klinisk hensiktsmessig.\r\n\r\nAlle definisjoner og eksempler i denne arketypen følger HGVS-nomenklaturen.",
+          "misuse" : "Skal ikke brukes til å registrere informasjon om varianter av ikke-humant DNA, eller noen form for RNA eller protein.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record the details about a conversion variant of human DNA, observed in a genomic sequence.",
+          "keywords" : [ "conversion", "variation", "genetic", "genomic", "variant", "DNA", "chromosome", "mutation", "nucleotide" ],
+          "use" : "Use to record the details about a conversion variant of human DNA, observed in a genomic sequence.\r\n\r\nThis archetype has been specifically designed to be used in the 'Structured variant' SLOT within the CLUSTER.genomic_variant_result archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nAll definitions and examples in this archetype follow the HGVS nomenclature.",
+          "misuse" : "Not to be used to record information about variants of non-human DNA, or any kind of RNA or protein.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.genomic_conversion_variant.v1",
     "differential" : true,
@@ -4129,7 +4242,54 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "811AEF4A98143C4B70BA9CD97316F80F"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Zur Darstellung von Informationen zu der in einer Sequenz beobachteten \"Copy number variant\" menschlicher DNA.",
+          "keywords" : [ "Copy number", "Variation", "genetisch", "Genom", "genomisch", "Variante", "DNA", "Chromosom", "Mutation", "Nukleotid" ],
+          "use" : "Verwenden Sie diesen Archetyp, um die Details zu einer \"Copy number variant\" menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurden.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann aber auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden, sofern dies klinisch angemessen ist.\r\n\r\nAlle Definitionen und Beispiele in diesem Archetyp entsprechen der Nomenklatur der HGVS.",
+          "misuse" : "Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA oder jeglicher Art von RNA oder Protein.\r\n\r\nNicht zur Darstellung von Informationen über Tandem-Wiederholungen verwenden. Verwenden Sie zu diesem Zweck den Archetyp CLUSTER.genomic_repeated_sequence_variant.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere detaljer om en kopitallvariant (CNV) i humant DNA, funnet i en genomisk sekvens.",
+          "keywords" : [ "kopitall", "variasjon", "genetikk", "genom", "mutasjon", "nukleotide", "CNV", "kopitallsavvik", "Copy Number", "DNA", "kromosom" ],
+          "use" : "Brukes til å registrere detaljene om en kopitallsvariant (CNV) i humant DNA, funnet i en genomisk sekvens.\r\n\r\nDenne arketypen har blitt laget for å brukes i SLOT'et \"'Strukturert variantbeskrivelse'\" i arketypen CLUSTER.genomic_variant_result. Den kan også brukes i andre ENTRY- eller CLUSTER-arketyper der det er klinisk hensiktsmessig.\r\n\r\nAlle definisjoner og eksempler i denne arketypen følger HGVS-nomenklaturen.",
+          "misuse" : "Skal ikke brukes til å registrere informasjon om varianter av ikke-humant DNA, eller noen form for RNA eller protein.\r\n\r\nSkal ikke brukes til å registrere informasjon om tandem-repeterte sekvenser, bruk arketypen CLUSTER.repeated_sequence_variant til dette formålet.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record the details about a copy number variant of human DNA, observed in a genomic sequence.",
+          "keywords" : [ "copy number", "variation", "genetic", "genomic", "variant", "DNA", "chromosome", "mutation", "nucleotide" ],
+          "use" : "Use to record the details about a copy number variant of human DNA, observed in a genomic sequence.\r\n\r\nThis archetype has been specifically designed to be used in the 'Structured variant' SLOT within the CLUSTER.genomic_variant_result archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nAll definitions and examples in this archetype follow the HGVS nomenclature.",
+          "misuse" : "Not to be used to record information about variants of non-human DNA, or any kind of RNA or protein.\r\n\r\nNot to be used to record information about tandem repeats. Use the CLUSTER.genomic_repeated_sequence_variant archetype for this purpose.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.genomic_copy_number_variant.v1",
     "differential" : true,
@@ -4210,7 +4370,54 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "4FB63ECCC6FB04AA640F8B2F731487A4"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Zur Darstellung von Informationen über die in einer Sequenz beobachteten \"Deletion variant\" menschlicher DNA.",
+          "keywords" : [ "Deletion", "Variation", "genetisch", "genomisch", "Variante", "DNA", "Chromosom", "Mutation", "Nukleotid" ],
+          "use" : "Verwenden Sie diesen Archetyp, um die Details einer \"Deletion variant\" menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurde.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann aber auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden, sofern dies klinisch angemessen ist.\r\n\r\nIn den Beispielen in diesem Archetyp sollen Nukleotide in Kleinbuchstaben nur die veränderten Positionen der DNA-Sequenz hervorheben.\r\n\r\nAlle Definitionen und Beispiele in diesem Archetyp folgen dem HGVS-Standard.",
+          "misuse" : "Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA oder jeglicher Art von RNA oder Protein.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere detaljene om en delesjonsvariant i humant DNA, funnet i en genomisk sekvens.",
+          "keywords" : [ "delesjon", "genetikk", "genom", "variant", "allel", "DNA", "kromosom", "mutasjon", "nukleotid", "sekvensering" ],
+          "use" : "Brukes for å registrere detaljene om en delesjonsvariant i humant DNA, funnet i en genomisk sekvens.\r\n\r\nDenne arketypen har blitt laget for å brukes i SLOT'et \"'Strukturert variantbeskrivelse'\" i arketypen CLUSTER.genomic_variant_result. Den kan også brukes i andre ENTRY- eller CLUSTER-arketyper der det er klinisk hensiktsmessig.\r\n\r\nI eksemplene i denne arketypen er det brukt små bokstaver på nukleotidene for å markere endringen/-e i DNA-sekvensen.\r\nAlle definisjoner og eksempler i denne arketypen følger HGVS-nomenklaturen.",
+          "misuse" : "Skal ikke brukes til å registrere informasjon om varianter av ikke-humant DNA, eller noen form for RNA eller protein.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record the details about a deletion variant of human DNA, observed in a genomic sequence.",
+          "keywords" : [ "deletion", "variation", "genetic", "genomic", "variant", "DNA", "chromosome", "mutation", "nucleotide" ],
+          "use" : "Use to record the details about a deletion variant of human DNA, observed in a genomic sequence.\r\n\r\nThis archetype has been specifically designed to be used in the 'Structured variant' SLOT within the CLUSTER.genomic_variant_result archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nIn the examples in this archetype, lower case nucleotides are only intended to highlight the changed positions of the DNA sequence.\r\nAll definitions and examples in this archetype follow the HGVS nomenclature.",
+          "misuse" : "Not to be used to record information about variants of non-human DNA, or any kind of RNA or protein.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.genomic_deletion_variant.v1",
     "differential" : true,
@@ -4291,7 +4498,54 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "C976F7E7EE199950211D76C45FC16EF0"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Zur Beschreibung der in einer Sequenz beobachteten \"Deletion-insertion variant\" menschlicher DNA.",
+          "keywords" : [ "Indel", "Variation", "genetisch", "genomisch", "Variante", "Delins", "DNA", "Chromosom", "Mutation", "Nukleotid" ],
+          "use" : "Verwenden Sie diesen Archetyp, um die Details einer Deletions-Insertions-Variante menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurde.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann jedoch auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden, sofern dies klinisch angemessen ist.\r\n\r\nIn den Beispielen in diesem Archetyp sollen Nukleotide in Kleinbuchstaben nur die veränderten Positionen der DNA-Sequenz hervorheben.\r\n\r\nAlle Definitionen und Beispiele in diesem Archetyp folgen den HGVS-Standard.",
+          "misuse" : "Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA oder jeglicher Art von RNA oder Protein verwenden.\r\n\r\nNicht zur Darstellung von Informationen über eine Variante verwenden, bei der ein Nukleotid durch ein anderes Nukleotid ersetzt wird. Dies ist eine Substitution und für diesen Zweck sollte der Archetyp CLUSTER.genomic_substitution_variant verwendet werden.\r\n\r\nNicht zur Darstellung von Informationen über zwei durch ein oder mehrere Nukleotide getrennte Varianten zu verwenden, es sei denn, die beiden Varianten sind durch ein Nukleotid getrennt und betreffen nur eine Aminosäure.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere detaljene om en delesjon-insersjon (delin) variant i humant DNA, funnet i en genomisk sekvens.",
+          "keywords" : [ "indel", "delin", "variasjon", "genetisk", "genom", "deletion", "insertion", "base", "sekvens", "mutasjon", "gen", "kromosom", "nukleinsyrer", "nukleotid", "DNA" ],
+          "use" : "Brukes for å registrere detaljene om en delesjon-insersjon (delin) variant i humant DNA, funnet i en genomisk sekvens.\r\n\r\nDenne arketypen har blitt laget for å brukes i SLOT'et \"Strukturert variantbeskrivelse\" i arketypen CLUSTER.genomic_variant_result (Genetisk variant resultat). Den kan også brukes i andre ENTRY- eller CLUSTER-arketyper der det er klinisk hensiktsmessig.\r\n\r\nI eksemplene i denne arketypen er det brukt små bokstaver på nukleotidene for å markere endringen/-e i DNA-sekvensen.\r\nAlle definisjoner og eksempler i denne arketypen følger HGVS-nomenklaturen.",
+          "misuse" : "Skal ikke brukes til å registrere informasjon om varianter av ikke-humant DNA, eller noen form for RNA eller protein.\r\n\r\nSkal ikke brukes til å registrere informasjon om en variant der ett nukleotid erstattes av et annet nukleotid da dette er en substitusjon og arketypen CLUSTER.substitution_variant skal brukes til dette formålet.\r\n\r\nSkal ikke brukes til å registrere informasjon der to varianter blir atskilt med en eller flere nukleotider, bortsett fra når de to variantene er atskilt med ett nukleotid og de bare påvirker en aminosyre.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record the details about a deletion-insertion variant of human DNA, observed in a genomic sequence.",
+          "keywords" : [ "indel", "variation", "genetic", "genomic", "variant", "delins", "DNA", "chromosome", "mutation", "nucleotide" ],
+          "use" : "Use to record the details about a deletion-insertion variant of human DNA, observed in a genomic sequence.\r\n\r\nThis archetype has been specifically designed to be used in the 'Structured variant' SLOT within the CLUSTER.genomic_variant_result archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nIn the examples in this archetype, lower case nucleotides are only intended to highlight the changed positions of the DNA sequence.\r\nAll definitions and examples in this archetype follow the HGVS nomenclature.",
+          "misuse" : "Not to be used to record information about variants of non-human DNA, or any kind of RNA or protein.\r\n\r\nNot to be used for recording information about a variant where one nucleotide is replaced by one other nucleotide. This is a substitution, and the archetype CLUSTER.genomic_substitution_variant should be used for this purpose.\r\n\r\nNot to be used for recording information about two variants separated by one or more nucleotides, except when the two variants are separated by one nucleotide and they affect only one amino acid.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.genomic_deletion_insertion_variant.v1",
     "differential" : true,
@@ -4372,7 +4626,54 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "84C5AA6AA202ACEE0D0559072D8B207D"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Zur Beschreibung der in einer Sequenz beobachteten \"Duplication variant\" menschlicher DNA.",
+          "keywords" : [ "Duplikation", "Variation", "genetisch", "genomisch", "Variante", "DNA", "Chromosom", "Mutation", "Nukleotid" ],
+          "use" : "Verwenden Sie diesen Archetyp, um die Details einer Duplication Variante menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurde.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann jedoch auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden, sofern dies klinisch angemessen ist.\r\n\r\nIn den Beispielen in diesem Archetyp sollen Nukleotide in Kleinbuchstaben nur die veränderten Positionen der DNA-Sequenz hervorheben.\r\n\r\nAlle Definitionen und Beispiele in diesem Archetyp folgen den HGVS-Standard.",
+          "misuse" : "Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA oder jeglicher Art von RNA oder Protein verwenden.\r\n\r\nNicht zur Darstellung einer Änderung verwenden, wenn keine Beweise dafür vorliegen, dass die zusätzliche Kopie einer erkannten Sequenz im Tandem liegt (direkt 3'-flankierend zur Originalkopie). Verwenden Sie zu diesem Zweck den Archetyp CLUSTER.genomic_insertion_variant.\r\n",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere detaljene om en duplikasjonsvariant i humant DNA, funnet i en genomisk sekvens.",
+          "keywords" : [ "duplisering", "duplication", "duplikasjon", "dup", "variasjon", "gen", "variant", "base", "DNA", "sekvens", "mutasjon", "nukleotid", "nukleinsyrer" ],
+          "use" : "Brukes for å registrere detaljene om en duplikasjonsvariant i humant DNA, funnet i en genomisk sekvens.\r\n\r\nDenne arketypen har blitt laget for å brukes i SLOT'et \"Strukturert variantbeskrivelse\" i arketypen CLUSTER.genomic_variant_result (Genetisk variant resultat). Den kan også brukes i andre ENTRY- eller CLUSTER-arketyper der det er klinisk hensiktsmessig.\r\n\r\nI eksemplene i denne arketypen er det brukt små bokstaver på nukleotidene for å markere endringen/-e i DNA-sekvensen.\r\nAlle definisjoner og eksempler i denne arketypen følger HGVS-nomenklaturen.",
+          "misuse" : "Skal ikke brukes til å registrere informasjon om varianter av ikke-humant DNA, eller noen form for RNA eller protein.\r\n\r\nSkal ikke brukes til å registrere en endring når det ikke er bevis for at den ekstra kopien av sekvensen er en tandem (har blitt satt direkte inn i 3' (-enden) av den originale sekvenskopien). Bruk heller arketypen CLUSTER.insertion_variant (Genetisk variant - insersjon) til dette.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record the details about a duplication variant of human DNA, observed in a genomic sequence.",
+          "keywords" : [ "duplication", "variation", "genetic", "genomic", "variant", "DNA", "chromosome", "mutation", "nucleotide" ],
+          "use" : "Use to record the details about a duplication variant of human DNA, observed in a genomic sequence.\r\n\r\nThis archetype has been specifically designed to be used in the 'Structured variant' SLOT within the CLUSTER.genomic_variant_result archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nIn the examples in this archetype, lower case nucleotides are only intended to highlight the changed positions of the DNA sequence.\r\nAll definitions and examples in this archetype follow the HGVS nomenclature.",
+          "misuse" : "Not to be used to record information about variants of non-human DNA, or any kind of RNA or protein.\r\n\r\nNot to be used to record a change when there is no evidence that the extra copy of a sequence detected is in tandem (directly 3’-flanking the original copy). Use the CLUSTER.genomic_insertion_variant archetype for this purpose.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.genomic_duplication_variant.v1",
     "differential" : true,
@@ -4453,7 +4754,54 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "46FB5ED4B9ABE631DFE655742BFD3417"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Zur Beschreibung der in einer Sequenz beobachteten \"Repeated sequence Variante\" menschlicher DNA.",
+          "keywords" : [ "Wiederholte Sequenz ", "Variation", "genetisch", "genomisch", "Variante", "DNA", "Chromosom", "Mutation", "Nukleotid" ],
+          "use" : "Verwenden Sie diesen Archetyp, um die Details einer \"Repeated sequence Variante\" menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurde.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann jedoch auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden, sofern dies klinisch angemessen ist.\r\n\r\nIn den Beispielen in diesem Archetyp sollen Nukleotide in Kleinbuchstaben nur die veränderten Positionen der DNA-Sequenz hervorheben.\r\n\r\nAlle Definitionen und Beispiele in diesem Archetyp folgen den HGVS-Standard.",
+          "misuse" : "Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA oder jeglicher Art von RNA oder Protein.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere detaljene om en repetert sekvensvariant i humant DNA, funnet i en genomisk sekvens.",
+          "keywords" : [ "repetert sekvens", "variasjon", "gen", "genom", "variant", "DNA", "kromosom", "mutasjon", "nukleotid", "sekvens", "tandem repeat", "trinukleotid repeat" ],
+          "use" : "Brukes for å registrere detaljene om en repetert sekvensvariant i humant DNA, funnet i en genomisk sekvens.\r\n\r\nDenne arketypen har blitt laget for å brukes i SLOT'et \"Strukturert variantbeskrivelse\" i arketypen CLUSTER.genomic_variant_result (Genetisk variant resultat). Den kan også brukes i andre ENTRY- eller CLUSTER-arketyper der det er klinisk hensiktsmessig.\r\n\r\nI eksemplene i denne arketypen er det brukt små bokstaver på nukleotidene for å markere endringen/-e i DNA-sekvensen.\r\nAlle definisjoner og eksempler i denne arketypen følger HGVS-nomenklaturen.",
+          "misuse" : "Skal ikke brukes til å registrere informasjon om varianter av ikke-humant DNA, eller noen form for RNA eller protein",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record the details about a repeated sequence variant of human DNA, observed in a genomic sequence.",
+          "keywords" : [ "repeated sequence", "variation", "genetic", "genomic", "variant", "DNA", "chromosome", "mutation", "nucleotide" ],
+          "use" : "Use to record the details about a repeated sequence variant of human DNA, observed in a genomic sequence.\r\n\r\nThis archetype has been specifically designed to be used in the 'Structured variant' SLOT within the CLUSTER.genomic_variant_result archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nIn the examples in this archetype, lower case nucleotides are only intended to highlight the changed positions of the DNA sequence.\r\nAll definitions and examples in this archetype follow the HGVS nomenclature.",
+          "misuse" : "Not to be used to record information about variants of non-human DNA, or any kind of RNA or protein.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.genomic_repeated_sequence_variant.v1",
     "differential" : true,
@@ -4534,7 +4882,56 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "8123D90C4AE8226BD888C84073372E1F"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Zur Beschreibung der in einer Sequenz beobachteten \"Inversion variante\" menschlicher DNA.",
+          "keywords" : [ "Inversion", "Variation", "genetisch", "genomisch", "Variante", "DNA", "Chromosom", "Mutation", "Nukleotid" ],
+          "use" : "Verwenden Sie diesen Archetyp, um die Details einer Inversion Variante menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurde.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann jedoch auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden, sofern dies klinisch angemessen ist.\r\n\r\nIn den Beispielen in diesem Archetyp sollen Nukleotide in Kleinbuchstaben nur die veränderten Positionen der DNA-Sequenz hervorheben.\r\n\r\nAlle Definitionen und Beispiele in diesem Archetyp folgen den HGVS-Standard.",
+          "misuse" : "Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA oder jeglicher Art von RNA oder Protein verwenden.\r\n\r\nNicht zur Darstellung einer Inversion mit einem Nukleotid verwenden. Verwenden Sie zu diesem Zweck den Archetyp CLUSTER.genomic_substitution_variant.\r\n",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere detaljene om en inversjonsvariant i humant DNA, funnet i en genomisk sekvens.",
+          "keywords" : [ "genetisk variasjon", "genetikk", "genom", "variant", "DNA", "kromosom", "mutasjon", "nukleotid", "sekvens" ],
+          "use" : "Brukes for å registrere detaljene om en inversjonsvariant i humant DNA, funnet i en genomisk sekvens.\r\n\r\nDenne arketypen har blitt laget for å brukes i SLOT'et \"Strukturert variantbeskrivelse\" i arketypen CLUSTER.genomic_variant_result (Genetisk variant resultat). Den kan også brukes i andre ENTRY- eller CLUSTER-arketyper der det er klinisk hensiktsmessig.\r\n\r\nI eksemplene i denne arketypen er det brukt små bokstaver på nukleotidene for å markere endringen/-e i DNA-sekvensen.\r\nAlle definisjoner og eksempler i denne arketypen følger HGVS-nomenklaturen.",
+          "misuse" : "Skal ikke brukes til å registrere informasjon om varianter av ikke-humant DNA, eller noen form for RNA eller protein.\r\n\r\nSkal ikke brukes for å dokumentere en inversjon av et enkelt nukleotid (enkeltbaseforskjell), bruk arketypen CLUSTER.substitution_variant (Genetisk variant - substitusjon) til dette.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record the details about an inversion variant of human DNA, observed in a genomic sequence.",
+          "keywords" : [ "inversion", "variation", "genetic", "genomic", "variant", "DNA", "chromosome", "mutation", "nucleotide" ],
+          "use" : "Use to record the details about an inversion variant of human DNA, observed in a genomic sequence.\r\n\r\nThis archetype has been specifically designed to be used in the ‘Structured variant' SLOT within the CLUSTER.genomic_variant_result archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nIn the examples in this archetype, lower case nucleotides are only intended to highlight the changed positions of the DNA sequence.\r\nAll definitions and examples in this archetype follow the HGVS nomenclature.",
+          "misuse" : "Not to be used to record information about variants of non-human DNA, or any kind of RNA or protein.\r\n\r\nNot to be used to record a one nucleotide inversion. Use the CLUSTER.genomic_substitution_variant archetype for this purpose.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.genomic_inversion_variant.v1",
     "differential" : true,
@@ -4615,7 +5012,54 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "98872A5FB3B08507F48CB34F51A3A8AA"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Zur Beschreibung der in einer Sequenz beobachteten \"Insertion Variante\" menschlicher DNA.",
+          "keywords" : [ "Insertion", "Variation", "genetisch", "genomisch", "Variante", "DNA", "Chromosom", "Mutation", "Nukleotid" ],
+          "use" : "Verwenden Sie diesen Archetyp, um die Details einer Insertion Variante menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurde.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann jedoch auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden, sofern dies klinisch angemessen ist.\r\n\r\nIn den Beispielen in diesem Archetyp sollen Nukleotide in Kleinbuchstaben nur die veränderten Positionen der DNA-Sequenz hervorheben.\r\n\r\nAlle Definitionen und Beispiele in diesem Archetyp folgen den HGVS-Standard.",
+          "misuse" : "Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA oder jeglicher Art von RNA oder Protein verwenden.\r\n\r\nNicht zur Darstellung einer Änderung verwenden, wenn sich die zusätzliche Kopie einer erkannten Sequenz im Tandem befindet (direkt 3'-flankierend zur Originalkopie). Verwenden Sie zu diesem Zweck den Archetyp CLUSTER.genomic_duplication_variant.)",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere detaljene om en insersjonvariant i humant DNA, funnet i en genomisk sekvens.",
+          "keywords" : [ "base", "DNA", "gen", "genetisk", "insersjon", "mutasjon", "nukleinsyrer", "nukleotid", "sekvens", "variant", "variasjon" ],
+          "use" : "Brukes for å registrere detaljene om en insersjonvariant i humant DNA, funnet i en genomisk sekvens.\r\n\r\nDenne arketypen har blitt laget for å brukes i SLOT'et \"Strukturert variantbeskrivelse\" i arketypen CLUSTER.genomic_variant_result (Genetisk variant resultat). Den kan også brukes i andre ENTRY- eller CLUSTER-arketyper der det er klinisk hensiktsmessig.\r\n\r\nI eksemplene i denne arketypen er det brukt små bokstaver på nukleotidene for å markere endringen/-e i DNA-sekvensen.\r\nAlle definisjoner og eksempler i denne arketypen følger HGVS-nomenklaturen.",
+          "misuse" : "Skal ikke brukes til å registrere informasjon om varianter av ikke-humant DNA, eller noen form for RNA eller protein\r\n\r\nSkal ikke brukes for å registrere en endring hvis en ekstra kopi av sekvensen er en tandem (har blitt satt direkte inn i 3' (-enden) av den originale sekvenskopien), bruk da heller arketypen CLUSTER.duplication_variant til dette formålet.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record the details about an insertion variant of human DNA, observed in a genomic sequence.",
+          "keywords" : [ "insertion", "variation", "genetic", "genomic", "variant", "DNA", "chromosome", "mutation", "nucleotide" ],
+          "use" : "Use to record the details about an insertion variant of human DNA, observed in a genomic sequence.\r\n\r\nThis archetype has been specifically designed to be used in the 'Structured variant' SLOT within the CLUSTER.genomic_variant_result archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nIn the examples in this archetype, lower case nucleotides are only intended to highlight the changed positions of the DNA sequence.\r\nAll definitions and examples in this archetype follow the HGVS nomenclature.",
+          "misuse" : "Not to be used to record information about variants of non-human DNA, or any kind of RNA or protein.\r\n\r\nNot to be used to record a change when the extra copy of a sequence detected is in tandem (directly 3’-flanking the original copy). Use the CLUSTER.genomic_duplication_variant archetype for this purpose.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.genomic_insertion_variant.v1",
     "differential" : true,
