@@ -31,13 +31,13 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"cb551a2414a27d1b2fd3431ae0f69492">
+		["MD5-CAM-1.0.1"] = <"ad62933f1dd63a0da3bda7f1a81fd3b2">
 		["build_uid"] = <"e33b4092-0267-4036-bdfc-5c968e1a57e6">
 		["revision"] = <"0.0.1-alpha">
 	>
 
 definition
-	ACTION[at0000] matches {    -- review_genoc
+	ACTION[at0000] matches {    -- Review management
 		ism_transition matches {
 			ISM_TRANSITION[at0003] matches {    -- Review planned
 				current_state matches {
@@ -202,6 +202,10 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
+					allow_archetype CLUSTER[at0021] occurrences matches {0..*} matches {    -- Structured detail
+						include
+							archetype_id/value matches {/.*/}
+					}
 				}
 			}
 		}
@@ -227,7 +231,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"review_genoc">
+					text = <"Review management">
 					description = <"Clinical activity regarding the performance of a formal clinical review of a subject's clinical situation, a specific aspect of their clinical care or a specified part of the health record.">
 				>
 				["at0001"] = <
@@ -298,6 +302,10 @@ ontology
 					text = <"Extension">
 					description = <"Additional information required to capture local content or to align with other reference models/formalisms.">
 					comment = <"For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.">
+				>
+				["at0021"] = <
+					text = <"Structured detail">
+					description = <"">
 				>
 			>
 		>
