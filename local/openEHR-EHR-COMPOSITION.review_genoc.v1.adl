@@ -45,14 +45,14 @@ For eksempel: brukes for å registrere Gjennomgang av legemiddelliste; eller Koo
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 3.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/.">
 		["custodian_organisation"] = <"openEHR Foundation">
+		["references"] = <"Forked from Review, Draft archetype [Internet]. openEHR Foundation, openEHR Clinical Knowledge Manager [cited: 2025-02-03]. Available from: https://ckm.openehr.org/ckm/archetypes/1013.1.1325">
 		["current_contact"] = <"Heather Leslie, Atomica Informatics, heather.leslie@atomicainformatics.com">
 		["original_namespace"] = <"org.genoceanic">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.genoceanic">
-		["MD5-CAM-1.0.1"] = <"4b3ff72a04a896398961d8fe2121724c">
+		["MD5-CAM-1.0.1"] = <"065344013915c38db3083fee28fd1961">
 		["build_uid"] = <"6867e943-e741-45a7-88cd-6f9a4662a77e">
 		["revision"] = <"0.0.1-alpha">
-		["references"] = <"Forked from Review, Draft archetype [Internet]. openEHR Foundation, openEHR Clinical Knowledge Manager [cited: 2025-02-03]. Available from: https://ckm.openehr.org/ckm/archetypes/1013.1.1325">
 	>
 
 definition
