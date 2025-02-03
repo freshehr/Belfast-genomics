@@ -46,16 +46,17 @@ For eksempel: brukes for å registrere Gjennomgang av legemiddelliste; eller Koo
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 3.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/.">
 		["custodian_organisation"] = <"openEHR Foundation">
 		["current_contact"] = <"Heather Leslie, Atomica Informatics, heather.leslie@atomicainformatics.com">
-		["original_namespace"] = <"org.openehr">
+		["original_namespace"] = <"org.genoceanic">
 		["original_publisher"] = <"openEHR Foundation">
-		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"df9db9eeb085aeee9b6a5eb7bdd79f79">
+		["custodian_namespace"] = <"org.genoceanic">
+		["MD5-CAM-1.0.1"] = <"4b3ff72a04a896398961d8fe2121724c">
 		["build_uid"] = <"6867e943-e741-45a7-88cd-6f9a4662a77e">
 		["revision"] = <"0.0.1-alpha">
+		["references"] = <"Forked from Review, Draft archetype [Internet]. openEHR Foundation, openEHR Clinical Knowledge Manager [cited: 2025-02-03]. Available from: https://ckm.openehr.org/ckm/archetypes/1013.1.1325">
 	>
 
 definition
-	COMPOSITION[at0000] matches {    -- review_genoc
+	COMPOSITION[at0000] matches {    -- Review (GenOceanic)
 		category matches {
 			DV_CODED_TEXT matches {
 				defining_code matches {
@@ -64,7 +65,18 @@ definition
 			}
 		}
 		context matches {
-			EVENT_CONTEXT[at0001] matches {*}    -- Event Context
+			EVENT_CONTEXT[at0001] matches {    -- Event Context
+				other_context matches {
+					ITEM_TREE[at0002] matches {    -- Item tree
+						items cardinality matches {0..*; unordered} matches {
+							allow_archetype CLUSTER[at0003] occurrences matches {0..*} matches {    -- CLUSTER_SLOT
+								include
+									archetype_id/value matches {/.*/}
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 
@@ -73,12 +85,20 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"review_genoc">
+					text = <"Review (GenOceanic)">
 					description = <"Composition for the recording of the details of a formal review of a subject's clinical situation or any specific aspect of their clinical care.">
 				>
 				["at0001"] = <
 					text = <"Event Context">
 					description = <"*">
+				>
+				["at0002"] = <
+					text = <"Item tree">
+					description = <"@ internal @">
+				>
+				["at0003"] = <
+					text = <"CLUSTER_SLOT">
+					description = <"">
 				>
 			>
 		>
@@ -91,6 +111,14 @@ ontology
 				["at0001"] = <
 					text = <"Hendelseskontekst">
 					description = <"*">
+				>
+				["at0002"] = <
+					text = <"*Item tree (en)">
+					description = <"@ internal @">
+				>
+				["at0003"] = <
+					text = <"*CLUSTER_SLOT (en)">
+					description = <"">
 				>
 			>
 		>
