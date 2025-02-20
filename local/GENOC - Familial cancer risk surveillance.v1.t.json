@@ -22,10 +22,10 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "2.0.0-alpha.1",
+      "sem_ver" : "2.1.0-alpha.1",
       "PARENT:MD5-CAM-1.0.1" : "065344013915c38db3083fee28fd1961",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "cdcdfd978436959cee6b6c9dbc4ac09d"
+      "MD5-CAM-1.0.1" : "0e5d20b89478c494e94991370f52353c"
     },
     "details" : {
       "nb" : {
@@ -914,7 +914,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "7aa5ad86a39b42dfe706fe57bfa53423"
+        "PARENT:MD5-CAM-1.0.1" : "287a89788ef1e2cc6efc776782c80e41"
       },
       "details" : {
         "en" : {
@@ -996,7 +996,7 @@
             }, {
               "@type" : "C_ARCHETYPE_ROOT",
               "rmTypeName" : "CLUSTER",
-              "occurrences" : "0..*",
+              "occurrences" : "0..0",
               "nodeId" : "at0013.1",
               "attributes" : [ ],
               "attributeTuples" : [ ],
@@ -1996,7 +1996,20 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "12d92f976476f8932673a51b32e187d6"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "keywords" : [ ],
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-EVALUATION.treatment_plan_ka.v1",
     "differential" : true,
