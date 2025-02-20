@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"7aa5ad86a39b42dfe706fe57bfa53423">
+		["MD5-CAM-1.0.1"] = <"287a89788ef1e2cc6efc776782c80e41">
 		["build_uid"] = <"2ce72e57-0856-364e-b1c6-d0d34bad1704">
 	>
 
@@ -55,6 +55,11 @@ definition
 						}
 					}
 					ELEMENT[at0023] occurrences matches {0..*} matches {    -- Gene name
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0025] occurrences matches {0..1} matches {    -- Syndrome name
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -232,6 +237,10 @@ ontology
 				>
 				["at0024"] = <
 					text = <"Significance">
+					description = <"">
+				>
+				["at0025"] = <
+					text = <"Syndrome name">
 					description = <"">
 				>
 			>
