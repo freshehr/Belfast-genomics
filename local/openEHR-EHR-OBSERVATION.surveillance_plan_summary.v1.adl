@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"30300970d9a7b23385bfa431fc02128f">
+		["MD5-CAM-1.0.1"] = <"f8b887c8f983482a7b82718bd4a13475">
 		["build_uid"] = <"2394dc78-ce24-3785-8d51-05f50d74e9ea">
 	>
 
@@ -123,7 +123,7 @@ definition
 															}
 														}
 													}
-													ELEMENT[at0035] occurrences matches {0..1} matches {    -- Prcoedure referred date
+													ELEMENT[at0035] occurrences matches {0..1} matches {    -- Procedure referral date
 														value matches {
 															DV_DATE_TIME matches {*}
 														}
@@ -310,7 +310,7 @@ ontology
 					description = <"">
 				>
 				["at0035"] = <
-					text = <"Prcoedure referred date">
+					text = <"Procedure referral date">
 					description = <"">
 				>
 				["at0036"] = <
