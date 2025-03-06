@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"f44c6a542586283d1c2d21f2530bb035">
+		["MD5-CAM-1.0.1"] = <"9ced4cf25edb13a0af5d7eebd6a74163">
 		["build_uid"] = <"2ce72e57-0856-364e-b1c6-d0d34bad1704">
 	>
 
@@ -49,7 +49,7 @@ definition
 									at0005,    -- Diagnosis
 									at0006,    -- Prognosis
 									at0007,    -- Therapeutic
-									at0016]    -- Familial risk
+									at0016]    -- Inherited risk
 								}
 							}
 						}
@@ -209,7 +209,7 @@ ontology
 					description = <"">
 				>
 				["at0016"] = <
-					text = <"Familial risk">
+					text = <"Inherited risk">
 					description = <"">
 				>
 				["at0017"] = <
