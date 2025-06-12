@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0-beta.4",
+      "sem_ver" : "1.1.0-beta.4",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "a03b4d9915772ed4396e1397e8a34233",
+      "MD5-CAM-1.0.1" : "49d7f14fae7638c75aea6779064dce57",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -3466,8 +3466,8 @@
                             "constraint" : [ {
                               "lowerIncluded" : false,
                               "upperIncluded" : false,
-                              "lowerUnbounded" : true,
-                              "upperUnbounded" : true
+                              "upperUnbounded" : true,
+                              "lowerUnbounded" : true
                             } ]
                           } ]
                         } ]
@@ -3634,8 +3634,8 @@
                         "lower" : 0,
                         "lowerIncluded" : false,
                         "upperIncluded" : false,
-                        "lowerUnbounded" : false,
-                        "upperUnbounded" : true
+                        "upperUnbounded" : true,
+                        "lowerUnbounded" : false
                       } ]
                     } ]
                   } ],
@@ -3680,8 +3680,8 @@
                     "lower" : 0,
                     "lowerIncluded" : true,
                     "upperIncluded" : false,
-                    "lowerUnbounded" : false,
-                    "upperUnbounded" : true
+                    "upperUnbounded" : true,
+                    "lowerUnbounded" : false
                   } ]
                 } ]
               } ],
@@ -3736,8 +3736,8 @@
                       "upper" : 1.0,
                       "lowerIncluded" : true,
                       "upperIncluded" : true,
-                      "lowerUnbounded" : false,
-                      "upperUnbounded" : false
+                      "upperUnbounded" : false,
+                      "lowerUnbounded" : false
                     } ]
                   } ]
                 } ]
@@ -3805,8 +3805,8 @@
                     "constraint" : [ {
                       "lowerIncluded" : false,
                       "upperIncluded" : false,
-                      "lowerUnbounded" : true,
-                      "upperUnbounded" : true
+                      "upperUnbounded" : true,
+                      "lowerUnbounded" : true
                     } ]
                   } ]
                 } ]
@@ -3860,8 +3860,8 @@
                     "constraint" : [ {
                       "lowerIncluded" : false,
                       "upperIncluded" : false,
-                      "lowerUnbounded" : true,
-                      "upperUnbounded" : true
+                      "upperUnbounded" : true,
+                      "lowerUnbounded" : true
                     } ]
                   } ]
                 } ]
@@ -3930,8 +3930,8 @@
                     "lower" : 0,
                     "lowerIncluded" : true,
                     "upperIncluded" : false,
-                    "lowerUnbounded" : false,
-                    "upperUnbounded" : true
+                    "upperUnbounded" : true,
+                    "lowerUnbounded" : false
                   } ]
                 } ]
               } ],
@@ -4629,8 +4629,8 @@
                     "lower" : 0,
                     "lowerIncluded" : true,
                     "upperIncluded" : false,
-                    "lowerUnbounded" : false,
-                    "upperUnbounded" : true
+                    "upperUnbounded" : true,
+                    "lowerUnbounded" : false
                   } ]
                 } ]
               } ],
@@ -5140,8 +5140,8 @@
                     "upper" : 1,
                     "lowerIncluded" : false,
                     "upperIncluded" : true,
-                    "lowerUnbounded" : true,
-                    "upperUnbounded" : false
+                    "upperUnbounded" : false,
+                    "lowerUnbounded" : true
                   } ]
                 } ]
               } ],
@@ -5799,9 +5799,17 @@
         "children" : [ {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
-          "occurrences" : "0..0",
           "nodeId" : "at0001.1",
-          "attributes" : [ ],
+          "attributes" : [ {
+            "@type" : "C_ATTRIBUTE",
+            "rmAttributeName" : "value",
+            "children" : [ {
+              "@type" : "C_COMPLEX_OBJECT",
+              "rmTypeName" : "DV_MULTIMEDIA",
+              "attributes" : [ ],
+              "attributeTuples" : [ ]
+            } ]
+          } ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
