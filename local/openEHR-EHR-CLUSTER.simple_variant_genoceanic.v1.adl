@@ -52,13 +52,13 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"7e0f6a48f640a3a2f486b080d1fd4f08">
+		["MD5-CAM-1.0.1"] = <"4dc985b7ca5a5b9403fffd66bf006f32">
 		["build_uid"] = <"413e04d6-5e97-4671-9155-4cb8f9877c58">
 		["revision"] = <"0.0.1-alpha">
 	>
 
 definition
-	CLUSTER[at0000] matches {    -- simple_variant_genoceanic
+	CLUSTER[at0000] matches {    -- Simple variant
 		items cardinality matches {2..*; ordered} matches {
 			ELEMENT[at0012] matches {    -- Chromosome label
 				value matches {
@@ -126,7 +126,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"simple_variant_genoceanic">
+					text = <"Simple variant">
 					description = <"A sequence change where, compared to a reference sequence, a one or more nucleotides are changed.">
 				>
 				["at0003"] = <
