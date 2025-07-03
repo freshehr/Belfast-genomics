@@ -52,7 +52,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"4dc985b7ca5a5b9403fffd66bf006f32">
+		["MD5-CAM-1.0.1"] = <"87ed21a1584883dd90d1a504fb0f7ae2">
 		["build_uid"] = <"413e04d6-5e97-4671-9155-4cb8f9877c58">
 		["revision"] = <"0.0.1-alpha">
 	>
@@ -94,22 +94,22 @@ definition
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0003] matches {    -- Start position of variant
+			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Start position of variant
 				value matches {
 					DV_COUNT matches {*}
 				}
 			}
-			ELEMENT[at0004] matches {    -- End position of variant
+			ELEMENT[at0004] occurrences matches {0..1} matches {    -- End position of variant
 				value matches {
 					DV_COUNT matches {*}
 				}
 			}
-			ELEMENT[at0009] matches {    -- Alternate nucleotide sequence
+			ELEMENT[at0009] occurrences matches {0..1} matches {    -- Alternate nucleotide sequence
 				value matches {
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0010] matches {    -- Reference nucleotide sequence
+			ELEMENT[at0010] occurrences matches {0..1} matches {    -- Reference nucleotide sequence
 				value matches {
 					DV_TEXT matches {*}
 				}
