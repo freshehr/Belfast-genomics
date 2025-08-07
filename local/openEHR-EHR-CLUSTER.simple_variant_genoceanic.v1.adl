@@ -52,7 +52,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"87ed21a1584883dd90d1a504fb0f7ae2">
+		["MD5-CAM-1.0.1"] = <"86804a6d57e388fda7e739682fdd0b73">
 		["build_uid"] = <"413e04d6-5e97-4671-9155-4cb8f9877c58">
 		["revision"] = <"0.0.1-alpha">
 	>
@@ -110,6 +110,11 @@ definition
 				}
 			}
 			ELEMENT[at0010] occurrences matches {0..1} matches {    -- Reference nucleotide sequence
+				value matches {
+					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0039] occurrences matches {0..1} matches {    -- Variant type
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -249,6 +254,10 @@ ontology
 					text = <"Reference sequence">
 					description = <"The sequence file that has been used as a reference to describe the variant.">
 				>
+				["at0039"] = <
+					text = <"Variant type">
+					description = <"The variant type e.g Snv, indel etc.">
+				>
 			>
 		>
 		["de"] = <
@@ -376,6 +385,10 @@ ontology
 				["at0038"] = <
 					text = <"Referenzsequenz">
 					description = <"Die Sequenzdatei, die als Referenz zur Beschreibung der Variante verwendet wurde.">
+				>
+				["at0039"] = <
+					text = <"*DV_TEXT (en)">
+					description = <"">
 				>
 			>
 		>
