@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0-beta.8",
+      "sem_ver" : "1.0.0-beta.9",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "b4bcbee61420115691dd580ffb73bd75",
+      "MD5-CAM-1.0.1" : "183ee1ce49405c956d941a5dd2187c2a",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -3542,95 +3542,6 @@
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "CLUSTER",
               "occurrences" : "0..1",
-              "nodeId" : "at0015.2",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "items",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "ELEMENT",
-                  "occurrences" : "0..0",
-                  "nodeId" : "at0017.2",
-                  "attributes" : [ {
-                    "@type" : "C_ATTRIBUTE",
-                    "rmAttributeName" : "value",
-                    "children" : [ {
-                      "@type" : "C_COMPLEX_OBJECT",
-                      "rmTypeName" : "DV_QUANTITY",
-                      "attributes" : [ {
-                        "@type" : "C_ATTRIBUTE",
-                        "rmAttributeName" : "property",
-                        "children" : [ {
-                          "@type" : "C_TERMINOLOGY_CODE",
-                          "occurrences" : "0..1",
-                          "terminologyId" : {
-                            "value" : "openehr"
-                          },
-                          "constraint" : [ "380" ]
-                        } ]
-                      } ],
-                      "attributeTuples" : [ {
-                        "@type" : "C_ATTRIBUTE_TUPLE",
-                        "members" : [ {
-                          "@type" : "C_ATTRIBUTE",
-                          "rmAttributeName" : "units",
-                          "children" : [ ]
-                        }, {
-                          "@type" : "C_ATTRIBUTE",
-                          "rmAttributeName" : "magnitude",
-                          "children" : [ ]
-                        } ],
-                        "tuples" : [ {
-                          "@type" : "C_PRIMITIVE_TUPLE",
-                          "members" : [ {
-                            "@type" : "C_STRING",
-                            "rmTypeName" : "STRING",
-                            "constraint" : [ "1" ]
-                          }, {
-                            "@type" : "C_REAL",
-                            "rmTypeName" : "REAL",
-                            "constraint" : [ {
-                              "lowerIncluded" : false,
-                              "upperIncluded" : false,
-                              "upperUnbounded" : true,
-                              "lowerUnbounded" : true
-                            } ]
-                          } ]
-                        } ]
-                      } ]
-                    } ]
-                  } ],
-                  "attributeTuples" : [ ]
-                }, {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "ELEMENT",
-                  "nodeId" : "at0018.2",
-                  "attributes" : [ {
-                    "@type" : "C_ATTRIBUTE",
-                    "rmAttributeName" : "value",
-                    "children" : [ {
-                      "@type" : "C_COMPLEX_OBJECT",
-                      "rmTypeName" : "DV_TEXT",
-                      "attributes" : [ {
-                        "@type" : "C_ATTRIBUTE",
-                        "rmAttributeName" : "value",
-                        "children" : [ {
-                          "@type" : "C_STRING",
-                          "rmTypeName" : "STRING",
-                          "constraint" : [ "Pathological", "Not in Clinvar", "Uncertain" ]
-                        } ]
-                      } ],
-                      "attributeTuples" : [ ]
-                    } ]
-                  } ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            }, {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "CLUSTER",
-              "occurrences" : "0..1",
               "nodeId" : "at0052.1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
@@ -3759,6 +3670,15 @@
                 } ]
               } ],
               "attributeTuples" : [ ]
+            }, {
+              "@type" : "C_ARCHETYPE_ROOT",
+              "rmTypeName" : "CLUSTER",
+              "occurrences" : "0..1",
+              "nodeId" : "at0009.1",
+              "attributes" : [ ],
+              "attributeTuples" : [ ],
+              "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-transcript_extension_genoceanic-001.v1",
+              "referenceType" : "archetypeOverlay"
             } ]
           } ],
           "attributeTuples" : [ ]
@@ -4181,19 +4101,6 @@
             "text" : "(Synthesized)",
             "code" : "ac0.11",
             "description" : ""
-          },
-          "at0015.2" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0015.2",
-            "text" : "Transcript biotype",
-            "description" : "Estimate of the effects that the variant may have on the transcript."
-          },
-          "at0018.2" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018.2",
-            "text" : "Transcript biotype",
-            "description" : "Human readable version of the predicted impact.",
-            "comment" : "For example: 'probably damaging'."
           }
         },
         "nb" : {
@@ -4220,12 +4127,6 @@
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.11",
             "description" : ""
-          },
-          "at0015.2" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0015",
-            "text" : "Predikert betydning (2)",
-            "description" : "Antatt betydning varianten kan ha på transkripsjonen."
           }
         },
         "de" : {
@@ -4252,12 +4153,6 @@
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.11",
             "description" : ""
-          },
-          "at0015.2" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0015",
-            "text" : "Predicted impact (2)",
-            "description" : "Estimate of the effects that the variant may have on the transcript."
           }
         }
       },
@@ -4269,7 +4164,8 @@
           "at0010.1" : "term:LOINC(2.65)::47999-8",
           "at0011.1" : "term:LOINC(2.65)::48004-6",
           "at0012.1" : "term:LOINC(2.65)::48005-3",
-          "at0013.1" : "term:LOINC(2.65)::48006-1"
+          "at0013.1" : "term:LOINC(2.65)::48006-1",
+          "at0009.1" : "term:LOINC(2.65)::51958-7"
         }
       },
       "terminologyExtracts" : { },
@@ -6323,6 +6219,57 @@
       },
       "otherDetails" : { }
     } ]
+  }, {
+    "@type" : "TEMPLATE_OVERLAY",
+    "uid" : "93974ae3-c368-44dc-8dee-ddb536f1196f",
+    "description" : {
+      "@type" : "RESOURCE_DESCRIPTION",
+      "originalAuthor" : { },
+      "otherContributors" : [ ],
+      "ipAcknowledgements" : { },
+      "references" : { },
+      "conversionDetails" : { },
+      "otherDetails" : {
+        "PARENT:MD5-CAM-1.0.1" : "c79e5ba74b90045db1131638827de3f2"
+      },
+      "details" : { }
+    },
+    "parentArchetypeId" : "openEHR-EHR-CLUSTER.transcript_extension_genoceanic.v1",
+    "differential" : true,
+    "archetypeId" : {
+      "@type" : "ARCHETYPE_HRID",
+      "value" : "openEHR-EHR-CLUSTER.ovl-transcript_extension_genoceanic-001.v1"
+    },
+    "definition" : {
+      "@type" : "C_COMPLEX_OBJECT",
+      "rmTypeName" : "CLUSTER",
+      "nodeId" : "at0000.1",
+      "attributes" : [ ],
+      "attributeTuples" : [ ]
+    },
+    "terminology" : {
+      "@type" : "ARCHETYPE_TERMINOLOGY",
+      "conceptCode" : "at0000",
+      "termDefinitions" : {
+        "en" : { }
+      },
+      "termBindings" : { },
+      "terminologyExtracts" : { },
+      "valueSets" : { }
+    },
+    "adlVersion" : "1.4",
+    "buildUid" : "714388b5-1e59-3cff-97e8-f6f5a671cd5b",
+    "rmName" : "openehr",
+    "rmRelease" : "1.1.0",
+    "generated" : true,
+    "otherMetaData" : { },
+    "originalLanguage" : {
+      "terminologyId" : {
+        "value" : "ISO_639-1"
+      },
+      "codeString" : "en"
+    },
+    "translations" : [ ]
   } ],
   "originalLanguage" : {
     "terminologyId" : {
