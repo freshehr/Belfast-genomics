@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0-beta.12",
+      "sem_ver" : "1.0.0-beta.13",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "552f2d69f929a52c2b3e2c52c6573b7a",
+      "MD5-CAM-1.0.1" : "cb98447e8b457a578ef46227e248dcd4",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -6258,7 +6258,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "c79e5ba74b90045db1131638827de3f2"
+        "PARENT:MD5-CAM-1.0.1" : "c587765db21304e2310b5c1f63bfc9b1"
       },
       "details" : {
         "en" : {
@@ -6286,7 +6286,40 @@
       "@type" : "C_COMPLEX_OBJECT",
       "rmTypeName" : "CLUSTER",
       "nodeId" : "at0000.1",
-      "attributes" : [ ],
+      "attributes" : [ {
+        "@type" : "C_ATTRIBUTE",
+        "rmAttributeName" : "items",
+        "children" : [ {
+          "@type" : "C_COMPLEX_OBJECT",
+          "rmTypeName" : "ELEMENT",
+          "nodeId" : "at0002.1",
+          "attributes" : [ {
+            "@type" : "C_ATTRIBUTE",
+            "rmAttributeName" : "value",
+            "children" : [ {
+              "@type" : "C_COMPLEX_OBJECT",
+              "rmTypeName" : "DV_CODED_TEXT",
+              "occurrences" : "1..1",
+              "attributes" : [ {
+                "@type" : "C_ATTRIBUTE",
+                "rmAttributeName" : "defining_code",
+                "children" : [ {
+                  "@type" : "C_TERMINOLOGY_CODE",
+                  "rmTypeName" : "TERMINOLOGY_CODE",
+                  "occurrences" : "0..1",
+                  "terminologyId" : {
+                    "value" : "Ensemble Genomic Variant SO Consequences"
+                  },
+                  "constraint" : [ "ac0.1" ],
+                  "selectedTerminologies" : [ "Ensemble Genomic Variant SO Consequences" ]
+                } ]
+              } ],
+              "attributeTuples" : [ ]
+            } ]
+          } ],
+          "attributeTuples" : [ ]
+        } ]
+      } ],
       "attributeTuples" : [ ]
     },
     "terminology" : {
@@ -6295,7 +6328,11 @@
       "termDefinitions" : {
         "en" : { }
       },
-      "termBindings" : { },
+      "termBindings" : {
+        "Ensemble Genomic Variant SO Consequences" : {
+          "ac0.1" : "terminology://fhir.hl7.org/ValueSet/$expand?url=http://genoceanic.org.uk/fhir/ValueSet/ensembl-sequence-ontology-consequence-terms"
+        }
+      },
       "terminologyExtracts" : { },
       "valueSets" : { }
     },
@@ -6325,7 +6362,20 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "fe5de348cd07e00d29125c7bab5ce315"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "keywords" : [ ],
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.genomic_variant_review.v1",
     "differential" : true,
