@@ -26,12 +26,12 @@ description
 		["original_namespace"] = <"org">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"7e76f437be7fdedd72b9db939c5da5d2">
+		["MD5-CAM-1.0.1"] = <"fe5de348cd07e00d29125c7bab5ce315">
 		["build_uid"] = <"3d5dd7be-8a8b-36ff-a91a-526ae44467ab">
 	>
 
 definition
-	CLUSTER[at0000] matches {    -- genomic_variant review
+	CLUSTER[at0000] matches {    -- Genomic variant review
 		items cardinality matches {1..*; unordered} matches {
 			ELEMENT[at0001] occurrences matches {0..1} matches {    -- Date reviewed
 				value matches {
@@ -56,7 +56,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"genomic_variant review">
+					text = <"Genomic variant review">
 					description = <"To support low-level recording of lab scientist review of specific variant clinical recommendation">
 				>
 				["at0001"] = <
