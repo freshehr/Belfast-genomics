@@ -26,24 +26,39 @@ description
 		["original_namespace"] = <"org">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"fe5de348cd07e00d29125c7bab5ce315">
+		["MD5-CAM-1.0.1"] = <"d8518ecfe15291daa58828a755c54d1f">
 		["build_uid"] = <"3d5dd7be-8a8b-36ff-a91a-526ae44467ab">
 	>
 
 definition
 	CLUSTER[at0000] matches {    -- Genomic variant review
 		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[at0005] occurrences matches {0..1} matches {    -- Variant reference
+				value matches {
+					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0006] occurrences matches {0..1} matches {    -- ESMO eligible
+				value matches {
+					DV_CODED_TEXT matches {*}
+				}
+			}
 			ELEMENT[at0001] occurrences matches {0..1} matches {    -- Date reviewed
 				value matches {
 					DV_DATE_TIME matches {*}
 				}
 			}
-			ELEMENT[at0002] occurrences matches {0..1} matches {    -- Reviewer name
+			ELEMENT[at0008] occurrences matches {0..*} matches {    -- Comment
 				value matches {
 					DV_TEXT matches {*}
 				}
 			}
 			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Review status
+				value matches {
+					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0002] occurrences matches {0..1} matches {    -- Reviewer name
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -69,6 +84,18 @@ ontology
 				>
 				["at0004"] = <
 					text = <"Review status">
+					description = <"">
+				>
+				["at0005"] = <
+					text = <"Variant reference">
+					description = <"">
+				>
+				["at0006"] = <
+					text = <"ESMO eligible">
+					description = <"">
+				>
+				["at0008"] = <
+					text = <"Comment">
 					description = <"">
 				>
 			>
