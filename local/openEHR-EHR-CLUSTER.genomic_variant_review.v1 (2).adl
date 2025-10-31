@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"d8518ecfe15291daa58828a755c54d1f">
+		["MD5-CAM-1.0.1"] = <"bff226cdade2ba2c03cfcd941c2e8bb4">
 		["build_uid"] = <"3d5dd7be-8a8b-36ff-a91a-526ae44467ab">
 	>
 
@@ -38,19 +38,19 @@ definition
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0006] occurrences matches {0..1} matches {    -- ESMO eligible
-				value matches {
-					DV_CODED_TEXT matches {*}
-				}
-			}
 			ELEMENT[at0001] occurrences matches {0..1} matches {    -- Date reviewed
 				value matches {
 					DV_DATE_TIME matches {*}
 				}
 			}
-			ELEMENT[at0008] occurrences matches {0..*} matches {    -- Comment
+			ELEMENT[at0002] occurrences matches {0..1} matches {    -- Reviewer name
 				value matches {
 					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0006] occurrences matches {0..1} matches {    -- ESMO eligible
+				value matches {
+					DV_CODED_TEXT matches {*}
 				}
 			}
 			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Review status
@@ -58,7 +58,7 @@ definition
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0002] occurrences matches {0..1} matches {    -- Reviewer name
+			ELEMENT[at0008] occurrences matches {0..*} matches {    -- Comment
 				value matches {
 					DV_TEXT matches {*}
 				}
