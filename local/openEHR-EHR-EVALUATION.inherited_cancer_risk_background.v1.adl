@@ -1,0 +1,194 @@
+archetype (adl_version=1.4; uid=2f79dc73-9888-4365-981e-df649761a84c)
+	openEHR-EHR-EVALUATION.inherited_cancer_risk_background.v1
+
+concept
+	[at0000]
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	original_author = <
+		["name"] = <"Ian McNicoll">
+		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
+		["email"] = <"ian@freshehr.com">
+		["date"] = <"2025-10-31">
+	>
+	lifecycle_state = <"unmanaged">
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+		>
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["MD5-CAM-1.0.1"] = <"ac27472baad8062dfa43b68478cf0436">
+		["build_uid"] = <"bf9f2e3b-86b0-3020-90a9-bfe8101cc871">
+	>
+
+definition
+	EVALUATION[at0000] matches {    -- Inherited cancer risk background
+		data matches {
+			ITEM_TREE[at0001] matches {    -- Item tree
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[at0003] occurrences matches {0..1} matches {    -- Tumour type
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0008] occurrences matches {0..1} matches {    -- Percent Neoplastic nuclei
+						value matches {
+							C_DV_QUANTITY <
+								property = <[openehr::380]>
+								list = <
+									["1"] = <
+										units = <"%">
+									>
+								>
+							>
+						}
+					}
+					ELEMENT[at0010] occurrences matches {0..1} matches {    -- Previous somatic sample
+						value matches {
+							DV_CODED_TEXT matches {
+								defining_code matches {
+									[local::
+									at0011,    -- Previous somatic sample exists
+									at0012]    -- No previous somatic sample
+								}
+							}
+						}
+					}
+					ELEMENT[at0013] occurrences matches {0..1} matches {    -- Previous IHC results
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0015] occurrences matches {0..1} matches {    -- Other Somatic results
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0014] occurrences matches {0..1} matches {    -- Does pathology meet NHS TD criteria
+						value matches {
+							DV_BOOLEAN matches {*}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[at0004] matches {    -- Item tree
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[at0009] occurrences matches {0..*} matches {    -- Cancer MDT
+						include
+							archetype_id/value matches {/.*/}
+					}
+					ELEMENT[at0005] occurrences matches {0..1} matches {    -- StarLIMS ID
+						value matches {
+							DV_IDENTIFIER matches {
+								type matches {/StarLimsID/}
+							}
+						}
+					}
+					ELEMENT[at0006] occurrences matches {0..1} matches {    -- Sample ID
+						value matches {
+							DV_IDENTIFIER matches {
+								type matches {/Sample ID/}
+							}
+						}
+					}
+					ELEMENT[at0007] occurrences matches {0..1} matches {    -- Run identifier
+						value matches {
+							DV_IDENTIFIER matches {
+								type matches {/Run identifier/}
+							}
+						}
+					}
+					ELEMENT[at0002] occurrences matches {0..1} matches {    -- Pedigree ID
+						value matches {
+							DV_IDENTIFIER matches {
+								type matches {/Pedigree ID/}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+ontology
+	term_definitions = <
+		["en"] = <
+			items = <
+				["at0000"] = <
+					text = <"Inherited cancer risk background">
+					description = <"Inherited cancer risk background">
+				>
+				["at0001"] = <
+					text = <"Item tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"Pedigree ID">
+					description = <"">
+				>
+				["at0003"] = <
+					text = <"Tumour type">
+					description = <"">
+				>
+				["at0004"] = <
+					text = <"Item tree">
+					description = <"@ internal @">
+				>
+				["at0005"] = <
+					text = <"StarLIMS ID">
+					description = <"">
+				>
+				["at0006"] = <
+					text = <"Sample ID">
+					description = <"">
+				>
+				["at0007"] = <
+					text = <"Run identifier">
+					description = <"">
+				>
+				["at0008"] = <
+					text = <"Percent Neoplastic nuclei">
+					description = <"">
+				>
+				["at0009"] = <
+					text = <"Cancer MDT">
+					description = <"">
+				>
+				["at0010"] = <
+					text = <"Previous somatic sample">
+					description = <"">
+				>
+				["at0011"] = <
+					text = <"Previous somatic sample exists">
+					description = <"">
+				>
+				["at0012"] = <
+					text = <"No previous somatic sample">
+					description = <"">
+				>
+				["at0013"] = <
+					text = <"Previous IHC results">
+					description = <"">
+				>
+				["at0014"] = <
+					text = <"Does pathology meet NHS TD criteria">
+					description = <"">
+				>
+				["at0015"] = <
+					text = <"Other Somatic results">
+					description = <"">
+				>
+			>
+		>
+	>
