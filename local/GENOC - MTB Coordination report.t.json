@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.1.0-alpha.2",
+      "sem_ver" : "1.2.0-alpha.2",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "618126d73d101a9dafea74ff9d2f4e27",
+      "MD5-CAM-1.0.1" : "3a38bd6231d53c87e15fe7b3ea4ffa15",
       "PARENT:MD5-CAM-1.0.1" : "A60D0B7F52F1F9C3C9B3518DB83ACDAE"
     },
     "details" : {
@@ -847,7 +847,7 @@
                     }, {
                       "@type" : "C_ARCHETYPE_ROOT",
                       "rmTypeName" : "CLUSTER",
-                      "occurrences" : "0..1",
+                      "occurrences" : "0..*",
                       "nodeId" : "at0097.1",
                       "attributes" : [ ],
                       "attributeTuples" : [ ],
