@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"bff226cdade2ba2c03cfcd941c2e8bb4">
+		["MD5-CAM-1.0.1"] = <"441291b3b27b2992e43c1a169e37892f">
 		["build_uid"] = <"3d5dd7be-8a8b-36ff-a91a-526ae44467ab">
 	>
 
@@ -50,7 +50,14 @@ definition
 			}
 			ELEMENT[at0006] occurrences matches {0..1} matches {    -- ESMO eligible
 				value matches {
-					DV_CODED_TEXT matches {*}
+					DV_CODED_TEXT matches {
+						defining_code matches {
+							[local::
+							at0009,    -- Yes - Meets ESMO standard
+							at0010,    -- MAG Gene
+							at0011]    -- No - Does not meet ESMS standard
+						}
+					}
 				}
 			}
 			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Review status
@@ -97,6 +104,18 @@ ontology
 				["at0008"] = <
 					text = <"Comment">
 					description = <"">
+				>
+				["at0009"] = <
+					text = <"Yes - Meets ESMO standard">
+					description = <"Meets ESMO standard">
+				>
+				["at0010"] = <
+					text = <"MAG Gene">
+					description = <"Mag Gene detected">
+				>
+				["at0011"] = <
+					text = <"No - Does not meet ESMS standard">
+					description = <"Does not meet ESMS standard">
 				>
 			>
 		>
