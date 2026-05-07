@@ -24,7 +24,7 @@
       "custodian_namespace" : "",
       "sem_ver" : "3.3.0-alpha.2",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "e1b5d235f5e8aaffb96c66cf50a9efb1",
+      "MD5-CAM-1.0.1" : "9351f66c2131e2b4bb097cf77b7f01ae",
       "PARENT:MD5-CAM-1.0.1" : "A60D0B7F52F1F9C3C9B3518DB83ACDAE"
     },
     "details" : {
@@ -9149,7 +9149,14 @@
       "@type" : "ARCHETYPE_TERMINOLOGY",
       "conceptCode" : "at0000",
       "termDefinitions" : {
-        "en" : { },
+        "en" : {
+          "at0000.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0000.1",
+            "text" : "Test tracker",
+            "description" : "A simple health-related service or activity delivered by a clinician, organisation or agency."
+          }
+        },
         "pt-br" : { },
         "de" : { },
         "nb" : { },
