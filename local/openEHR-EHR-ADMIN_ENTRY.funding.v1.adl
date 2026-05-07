@@ -1,0 +1,67 @@
+archetype (adl_version=1.4; uid=f7b0d22e-ece4-4016-b4c8-033110177afa)
+	openEHR-EHR-ADMIN_ENTRY.funding.v1
+
+concept
+	[at0000]
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	original_author = <
+		["date"] = <"2026-05-07">
+		["name"] = <"Ian McNicoll">
+		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
+		["email"] = <"ian@freshehr.com">
+	>
+	lifecycle_state = <"in_development">
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+		>
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"freshEHR Clinical Informatics">
+		["original_namespace"] = <"com.freshehr">
+		["original_publisher"] = <"freshEHR Clinical Informatics">
+		["custodian_namespace"] = <"org.openehr">
+		["build_uid"] = <"36d6c74e-a4a3-3ff0-ba19-cd79b63dab4c">
+		["revision"] = <"1.0.0-alpha.1">
+		["MD5-CAM-1.0.1"] = <"c3263c734c4d0d49c2a0d5f66fb073ee">
+	>
+
+definition
+	ADMIN_ENTRY[at0000] matches {    -- Funding arrangements
+		data matches {
+			ITEM_TREE[at0001] matches {    -- Item tree
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[at0002] occurrences matches {0..1} matches {    -- Funding source
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+				}
+			}
+		}
+	}
+
+ontology
+	term_definitions = <
+		["en"] = <
+			items = <
+				["at0000"] = <
+					text = <"Funding arrangements">
+					description = <"Details of funding arrangements for delivery of a service.">
+				>
+				["at0001"] = <
+					text = <"Item tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"Funding source">
+					description = <"">
+				>
+			>
+		>
+	>
