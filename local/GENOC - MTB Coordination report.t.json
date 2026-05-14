@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "3.3.2-alpha.4",
+      "sem_ver" : "4.0.0-alpha.4",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "2a8960f1c299950ef2637766a1fb5089",
+      "MD5-CAM-1.0.1" : "f66b1dfe05d676d755e1f3cbed060c49",
       "PARENT:MD5-CAM-1.0.1" : "A60D0B7F52F1F9C3C9B3518DB83ACDAE"
     },
     "details" : {
@@ -5106,6 +5106,12 @@
             "text" : "Scheduled clinic date",
             "description" : "The date and/or time on which the service is intended to be performed.",
             "comment" : "Only for use in association with the 'Service scheduled' pathway step."
+          },
+          "at0000.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0000.1",
+            "text" : "Clinic referral tracker",
+            "description" : "A simple health-related service or activity delivered by a clinician, organisation or agency."
           }
         },
         "pt-br" : { },
