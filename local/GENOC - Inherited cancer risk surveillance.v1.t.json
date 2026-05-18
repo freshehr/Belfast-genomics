@@ -22,10 +22,10 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.2.0-alpha.1",
+      "sem_ver" : "1.3.0-alpha.1",
       "PARENT:MD5-CAM-1.0.1" : "065344013915c38db3083fee28fd1961",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "2eb62898b0bd822c3f21d8dd6fcb8d90"
+      "MD5-CAM-1.0.1" : "507b2661c16fe39d9879c4ab3c3545b9"
     },
     "details" : {
       "nb" : {
@@ -3161,7 +3161,7 @@
                 }, {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "ELEMENT",
-                  "occurrences" : "0..0",
+                  "occurrences" : "0..1",
                   "nodeId" : "at0153.1",
                   "attributes" : [ ],
                   "attributeTuples" : [ ]
@@ -3363,6 +3363,13 @@
             "code" : "at0000.1",
             "text" : "Task request",
             "description" : "Request for a health-related service or activity to be delivered by a clinician, organisation or agency."
+          },
+          "at0153.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0153.1",
+            "text" : "Start condition",
+            "description" : "Additional details and instructions about how the services are to be delivered.",
+            "comment" : "Coding of the 'Order detail' with an external terminology is desirable, if available. This data element allows multiple occurrences to enable the user to record a multiple responses, if required."
           }
         },
         "nb" : { },
