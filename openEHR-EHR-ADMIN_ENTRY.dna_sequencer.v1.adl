@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"38e841b5424bd5578f3099fc2d8be097">
+		["MD5-CAM-1.0.1"] = <"4857c973214ad65ea786f4d918b0f375">
 		["build_uid"] = <"0dfab5fc-4fa7-3a5f-a3c7-4255163c66a4">
 	>
 
@@ -54,6 +54,10 @@ definition
 						value matches {
 							DV_TEXT matches {*}
 						}
+					}
+					allow_archetype CLUSTER[at0006] occurrences matches {0..*} matches {    -- Media file
+						include
+							archetype_id/value matches {/.*/}
 					}
 				}
 			}
@@ -86,6 +90,10 @@ ontology
 				>
 				["at0005"] = <
 					text = <"MTB identifier">
+					description = <"">
+				>
+				["at0006"] = <
+					text = <"Media file">
 					description = <"">
 				>
 			>
