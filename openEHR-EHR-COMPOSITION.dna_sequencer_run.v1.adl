@@ -1,0 +1,57 @@
+archetype (adl_version=1.4; uid=b8c90958-b2d6-4fc2-bd20-0f7d940cd58e)
+	openEHR-EHR-COMPOSITION.dna_sequencer_run.v1
+
+concept
+	[at0000]
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	original_author = <
+		["name"] = <"Ian McNicoll">
+		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
+		["email"] = <"ian@freshehr.com">
+		["date"] = <"2026-06-01">
+	>
+	lifecycle_state = <"unmanaged">
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+		>
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["MD5-CAM-1.0.1"] = <"1dc125bd1f2a2be7cfe9bc57dbf845dc">
+		["build_uid"] = <"8e38949b-8c9e-3b85-a8cb-723488de7d0e">
+	>
+
+definition
+	COMPOSITION[at0000] matches {    -- DNA Sequencer Run
+		category matches {
+			DV_CODED_TEXT matches {
+				defining_code matches {
+					[openehr::433]
+				}
+			}
+		}
+		context matches {
+			EVENT_CONTEXT matches {*}
+		}
+	}
+
+ontology
+	term_definitions = <
+		["en"] = <
+			items = <
+				["at0000"] = <
+					text = <"DNA Sequencer Run">
+					description = <"DNA Sequencer Run">
+				>
+			>
+		>
+	>
