@@ -28,7 +28,7 @@ description
 		["original_namespace"] = <"org.genoceanic">
 		["original_publisher"] = <"GenOceanic, Belfast">
 		["custodian_namespace"] = <"org.genoceanic">
-		["MD5-CAM-1.0.1"] = <"751c2c8ea7341c40e7d0043bf1b0d016">
+		["MD5-CAM-1.0.1"] = <"768cde216afe582799ba1e2ccd29d7de">
 		["build_uid"] = <"714388b5-1e59-3cff-97e8-f6f5a671cd5b">
 		["revision"] = <"1.0.0-beta.1">
 	>
@@ -64,18 +64,6 @@ definition
 							at0006,    -- Most actionable
 							at0007,    -- High actionable
 							at0008]    -- Standard actionable
-						}
-					}
-				}
-			}
-			ELEMENT[at0009] occurrences matches {0..1} matches {    -- ESMO result
-				value matches {
-					DV_CODED_TEXT matches {
-						defining_code matches {
-							[local::
-							at0010,    -- On
-							at0011,    -- Off
-							at0012]    -- No
 						}
 					}
 				}
@@ -122,22 +110,6 @@ ontology
 				["at0008"] = <
 					text = <"Standard actionable">
 					description = <"">
-				>
-				["at0009"] = <
-					text = <"ESMO result">
-					description = <"">
-				>
-				["at0010"] = <
-					text = <"On">
-					description = <"On tumour">
-				>
-				["at0011"] = <
-					text = <"Off">
-					description = <"Off tumour">
-				>
-				["at0012"] = <
-					text = <"No">
-					description = <"ESMO no">
 				>
 			>
 		>
