@@ -28,7 +28,7 @@ description
 		["original_namespace"] = <"org.genoceanic">
 		["original_publisher"] = <"GenOceanic, Belfast">
 		["custodian_namespace"] = <"org.genoceanic">
-		["MD5-CAM-1.0.1"] = <"c587765db21304e2310b5c1f63bfc9b1">
+		["MD5-CAM-1.0.1"] = <"751c2c8ea7341c40e7d0043bf1b0d016">
 		["build_uid"] = <"714388b5-1e59-3cff-97e8-f6f5a671cd5b">
 		["revision"] = <"1.0.0-beta.1">
 	>
@@ -44,6 +44,40 @@ definition
 			ELEMENT[at0002] occurrences matches {0..*} matches {    -- Consequence
 				value matches {
 					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Germline yield
+				value matches {
+					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Classification
+				value matches {
+					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0005] occurrences matches {0..1} matches {    -- Actionable status
+				value matches {
+					DV_CODED_TEXT matches {
+						defining_code matches {
+							[local::
+							at0006,    -- Most actionable
+							at0007,    -- High actionable
+							at0008]    -- Standard actionable
+						}
+					}
+				}
+			}
+			ELEMENT[at0009] occurrences matches {0..1} matches {    -- ESMO result
+				value matches {
+					DV_CODED_TEXT matches {
+						defining_code matches {
+							[local::
+							at0010,    -- On
+							at0011,    -- Off
+							at0012]    -- No
+						}
+					}
 				}
 			}
 		}
@@ -64,6 +98,46 @@ ontology
 				["at0002"] = <
 					text = <"Consequence">
 					description = <"">
+				>
+				["at0003"] = <
+					text = <"Germline yield">
+					description = <"">
+				>
+				["at0004"] = <
+					text = <"Classification">
+					description = <"">
+				>
+				["at0005"] = <
+					text = <"Actionable status">
+					description = <"">
+				>
+				["at0006"] = <
+					text = <"Most actionable">
+					description = <"">
+				>
+				["at0007"] = <
+					text = <"High actionable">
+					description = <"">
+				>
+				["at0008"] = <
+					text = <"Standard actionable">
+					description = <"">
+				>
+				["at0009"] = <
+					text = <"ESMO result">
+					description = <"">
+				>
+				["at0010"] = <
+					text = <"On">
+					description = <"On tumour">
+				>
+				["at0011"] = <
+					text = <"Off">
+					description = <"Off tumour">
+				>
+				["at0012"] = <
+					text = <"No">
+					description = <"ESMO no">
 				>
 			>
 		>
