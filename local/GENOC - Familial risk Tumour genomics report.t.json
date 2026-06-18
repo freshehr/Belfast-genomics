@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.6.0-beta.17",
+      "sem_ver" : "1.7.0-beta.18",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "47d9d4988ddc87218b0ff161094adb7b",
+      "MD5-CAM-1.0.1" : "cbbad112aca9eddeaf74253d1b7c8e73",
       "PARENT:MD5-CAM-1.0.1" : "BE2AEBDC39DE11BA8D850895A05B34B5"
     },
     "details" : {
@@ -3283,6 +3283,12 @@
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "items",
                 "children" : [ {
+                  "@type" : "C_COMPLEX_OBJECT",
+                  "rmTypeName" : "ELEMENT",
+                  "nodeId" : "at0054.1",
+                  "attributes" : [ ],
+                  "attributeTuples" : [ ]
+                }, {
                   "@type" : "C_ARCHETYPE_ROOT",
                   "rmTypeName" : "CLUSTER",
                   "occurrences" : "0..1",
@@ -3825,6 +3831,13 @@
             "text" : "(Synthesized)",
             "code" : "ac0.11",
             "description" : ""
+          },
+          "at0054.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0054.1",
+            "text" : "ESMO result",
+            "description" : "Single word or phrase describing the reported impact of the specific variant.",
+            "comment" : "For example: 'activating', 'deactivating', 'dysfunction', 'gain of function'. Coding with a terminology is preferred, where possible."
           }
         },
         "nb" : {
@@ -5721,7 +5734,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "c587765db21304e2310b5c1f63bfc9b1"
+        "PARENT:MD5-CAM-1.0.1" : "768cde216afe582799ba1e2ccd29d7de"
       },
       "details" : {
         "en" : {
@@ -5825,7 +5838,65 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "96CF5AA5A83A89FF4CCD34E3278102D1"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Zur Darstellung von Details zur Referenzsequenz, die zur Beschreibung von Varianten verwendet wird.",
+          "keywords" : [ "genetische Befunde", "Referenzsequenz", "Gentest", "Identifikation von Varianten", "genomisch", "Variation" ],
+          "use" : "Dieser Archetyp wurde speziell für die Verwendung in den SLOTs \"Reference Genome\" und \"Transcript reference sequence\" innerhalb des Archetyps CLUSTER.genomic_variant_result und in den SLOTs \"Reference sequence\" innerhalb der anderen spezifischen Genetischen Varianten-Archetypen (z. B. CLUSTER.genomic_insertion_variant, CLUSTER.genomic_deletion_variant, usw.), kann aber auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden, sofern dies klinisch angemessen ist.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "sv" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "sv"
+          },
+          "purpose" : "Att registrera detaljer om referenssekvensen som används för att beskriva varianter.",
+          "keywords" : [ ],
+          "use" : "Denna arketyp har utformats speciellt för att användas i 'Referensgenom' och i 'Transkriptionsreferenssekvens' SLOTS inom CLUSTER.genomic_variant_result-arketypen och i 'Referenssekvens' SLOT inom andra specifika genetiska variantarketyper, såsom CLUSTER. genomic_insertion_variant och CLUSTER.genomic_deletion_variant. Det kan också användas inom andra ENTRY- eller CLUSTER-arketyper, där det är kliniskt lämpligt.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere detaljer om referansesekvensen som brukes for å beskrive varianter.",
+          "keywords" : [ "genetiske funn", "referansesekvens", "genetisk testing", "gentester", "variant", "genetikk", "variasjon", "mutasjon", "sekvensering", "mutasjon" ],
+          "use" : "Denne arketypen har blitt laget for å brukes i SLOT'et \"Referansegenom\" og i \"Transkriptreferansesekvens\" i arketypen CLUSTER.genomic_variant_result arketypen (Genetisk variant resultat) og SLOT'et \"Referansesekvens\" i de spesifikke genetisk variant arketypene (f.eks. CLUSTER.genomic_insertion_variant, CLUSTER.genomic_deletion_variant. osv). Den kan også brukes i andre ENTRY- eller CLUSTER-arketyper der det er klinisk hensiktsmessig.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record details about the reference sequence used to describe variants.",
+          "keywords" : [ "genetic findings", "reference sequence", "Genetic test", "variant calling", "genomic", "variation" ],
+          "use" : "This archetype has been specifically designed to be used in the 'Reference Genome' and in the 'Transcript reference sequence' SLOTs within the CLUSTER.genomic_variant_result archetype and in the 'Reference sequence' SLOT within other specific genetic variant archetypes, such as the CLUSTER.genomic_insertion_variant and the CLUSTER.genomic_deletion_variant. Itt can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.reference_sequence.v1",
     "differential" : true,
@@ -5872,16 +5943,7 @@
           "rmTypeName" : "ELEMENT",
           "occurrences" : "0..0",
           "nodeId" : "at0022.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_URI",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
+          "attributes" : [ ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
