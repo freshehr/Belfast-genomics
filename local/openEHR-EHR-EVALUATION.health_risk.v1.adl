@@ -107,18 +107,6 @@ Die Absicht dieses Archetyps besteht darin, potentielle Risiken zu einem bestimm
 
 Da Risikofaktoren im Laufe der Zeit schrittweise identifiziert werden und das Gesamtrisiko infolgedessen neu bewertet wird, wird der \"Identifizierungszeitpunkt\" das Datum erfassen, an dem der Risikofaktor identifiziert wurde. Das Datenelement \"Letzte Aktualisierung\" gibt an, wann die gesamte Bewertung zuletzt aktualisiert wurde.">
 		>
-		["sv"] = <
-			language = <[ISO_639-1::sv]>
-			purpose = <"Att registrera kända riskfaktorer för en identifierad sjukdom, tillstånd eller annat potentiellt skadligt hälsotillstånd, och / eller en utvärdering av sannolikheten för att personen upplever det i framtiden.
-
-Denna arketyp har medvetet lämnats öppen och omfattande. Risken kan bestämmas av riskfaktorer från någon eller alla följande domäner: medicinska; biomarkör; livsstil; social; yrkesrisk; eller miljödomäner.
-
-Avsikten med denna arketyp är att dokumentera potentiell risk vid en tidpunkt och att stödja beslutsfattande som kan minska den identifierade risken, vare sig av kliniker eller individen själva.">
-			keywords = <"Bedömning","Risk","Utvärdering","Negativ","Faktor","Hälsa","Fråga","Beräknad","Förvaltning","Riskfaktor","Risklagstiftning","Hälsorisk">
-			use = <"Används för att registrera kända riskfaktorer för en identifierad sjukdom, tillstånd eller annat potentiellt skadligt hälsotillstånd, och / eller en utvärdering av sannolikheten för att personen drabbas av det i framtiden.
-
-Eftersom riskfaktorer kan identifieras gradvis över tiden och den övergripande risken omvärderas som ett resultat kommer den \"identifierade Datum\" att registrera det datum då varje riskfaktor har identifierats och \"Senast uppdaterad\" dataelement registrerar sista gången att hela utvärderingen uppdaterades.">
-		>
 		["fi"] = <
 			language = <[ISO_639-1::fi]>
 			purpose = <"*To record known risk factors for an identified disease, condition, or other potentially adverse health issue, and/or an evaluation of the likelihood of the individual experiencing it in the future.
@@ -131,15 +119,17 @@ The intent of this archetype is to document potential risk at a point in time, a
 
 As risk factors may be gradually identified over time and the overall risk reassessed as a result, the 'Date identified' will record the date on which each risk factor has been identified and the 'Last updated' data element will record the last time that the whole assessment was updated.(en)">
 		>
-		["es-ar"] = <
-			language = <[ISO_639-1::es-ar]>
-			purpose = <"Para el registro de factores de riesgo para una enfermedad, condición u otro problema potencialmente adverso para la salud, y/o para la evaluación de la probabilidad de que el individuo experimente estas situaciones en el futuro.
-Este arquetipo se mantiene deliberadamente abierto y amplio en su alcance. El 'Riesgo para la Salud' puede ser determinado a partir de todos o algunos de los factores de riesgo: médicos, marcadores biológicos, estilo de vidas, sociales, riesgo ocupacional o cuestiones ambientales.
-El propósito de este arquetipo es la documentación de un riesgo potencial en un punto en el tiempo, y para asistir en la toma de decisiones que puedan reducir el mencionado riesgo, ya sea por parte de los médicos o del/de los individuo/s mismo/s.">
-			keywords = <"evaluación","riesgo","adverso","factor","salud","problema","estimado","manejo","factor de riesgo","estratificación de riesgo">
-			use = <"*Use to record known risk factors for an identified disease, condition, or other potentially adverse health issue, and/or an evaluation of the likelihood of the individual experiencing it in the future.
+		["sv"] = <
+			language = <[ISO_639-1::sv]>
+			purpose = <"Att registrera kända riskfaktorer för en identifierad sjukdom, tillstånd eller annat potentiellt skadligt hälsotillstånd, och / eller en utvärdering av sannolikheten för att personen upplever det i framtiden.
 
-As risk factors may be gradually identified over time and the overall risk reassessed as a result, the 'Date identified' will record the date on which each risk factor has been identified and the 'Last updated' data element will record the last time that the whole assessment was updated.(en)">
+Denna arketyp har medvetet lämnats öppen och omfattande. Risken kan bestämmas av riskfaktorer från någon eller alla följande domäner: medicinska; biomarkör; livsstil; social; yrkesrisk; eller miljödomäner.
+
+Avsikten med denna arketyp är att dokumentera potentiell risk vid en tidpunkt och att stödja beslutsfattande som kan minska den identifierade risken, vare sig av kliniker eller individen själva.">
+			keywords = <"Bedömning","Risk","Utvärdering","Negativ","Faktor","Hälsa","Fråga","Beräknad","Förvaltning","Riskfaktor","Risklagstiftning","Hälsorisk">
+			use = <"Används för att registrera kända riskfaktorer för en identifierad sjukdom, tillstånd eller annat potentiellt skadligt hälsotillstånd, och / eller en utvärdering av sannolikheten för att personen drabbas av det i framtiden.
+
+Eftersom riskfaktorer kan identifieras gradvis över tiden och den övergripande risken omvärderas som ett resultat kommer den \"identifierade Datum\" att registrera det datum då varje riskfaktor har identifierats och \"Senast uppdaterad\" dataelement registrerar sista gången att hela utvärderingen uppdaterades.">
 		>
 		["nb"] = <
 			language = <[ISO_639-1::nb]>
@@ -153,6 +143,16 @@ Intensjonen med arketypen er å dokumentere en potensiell risiko ved et gitt tid
 
 Siden risikofaktorer gradvis kan identifiseres over tid og den generelle risikoen revurderes som et resultat, vil 'Dato identifisert' registrere datoen hvor hver risikofaktor er identifisert og dataelementet 'Sist oppdatert' registrerer siste gang hele vurderingen ble oppdatert.">
 		>
+		["es-ar"] = <
+			language = <[ISO_639-1::es-ar]>
+			purpose = <"Para el registro de factores de riesgo para una enfermedad, condición u otro problema potencialmente adverso para la salud, y/o para la evaluación de la probabilidad de que el individuo experimente estas situaciones en el futuro.
+Este arquetipo se mantiene deliberadamente abierto y amplio en su alcance. El 'Riesgo para la Salud' puede ser determinado a partir de todos o algunos de los factores de riesgo: médicos, marcadores biológicos, estilo de vidas, sociales, riesgo ocupacional o cuestiones ambientales.
+El propósito de este arquetipo es la documentación de un riesgo potencial en un punto en el tiempo, y para asistir en la toma de decisiones que puedan reducir el mencionado riesgo, ya sea por parte de los médicos o del/de los individuo/s mismo/s.">
+			keywords = <"evaluación","riesgo","adverso","factor","salud","problema","estimado","manejo","factor de riesgo","estratificación de riesgo">
+			use = <"*Use to record known risk factors for an identified disease, condition, or other potentially adverse health issue, and/or an evaluation of the likelihood of the individual experiencing it in the future.
+
+As risk factors may be gradually identified over time and the overall risk reassessed as a result, the 'Date identified' will record the date on which each risk factor has been identified and the 'Last updated' data element will record the last time that the whole assessment was updated.(en)">
+		>
 		["el"] = <
 			language = <[ISO_639-1::el]>
 			purpose = <"Για την καταγραφή γνωστών παραγόντων κινδύνου για μια αναγνωρισμένη ασθένεια, πάθηση ή άλλο δυνητικά δυσμενές πρόβλημα υγείας ή/και αξιολόγηση της πιθανότητας να το βιώσει το άτομο στο μέλλον.
@@ -164,15 +164,6 @@ Siden risikofaktorer gradvis kan identifiseres over tid og den generelle risikoe
 			use = <"Χρησιμοποιείται για την καταγραφή γνωστών παραγόντων κινδύνου για μια αναγνωρισμένη ασθένεια, κατάσταση ή άλλο δυνητικά δυσμενές πρόβλημα υγείας ή/και αξιολόγηση της πιθανότητας να το βιώσει το άτομο στο μέλλον.
 
 Δεδομένου ότι οι παράγοντες κινδύνου μπορούν να προσδιοριστούν σταδιακά με την πάροδο του χρόνου και, ως εκ τούτου, ο συνολικός κίνδυνος να επανεκτιμηθεί, η «ημερομηνία που προσδιορίστηκε» θα καταγράψει την ημερομηνία κατά την οποία προσδιορίστηκε κάθε παράγοντας κινδύνου και το στοιχείο δεδομένων «Τελευταία ενημέρωση» θα καταγράψει την τελευταία φορά που επικαιροποιήθηκε ολόκληρη η αξιολόγηση.">
-		>
-		["ar-sy"] = <
-			language = <[ISO_639-1::ar-sy]>
-			purpose = <"لتسجيل التخاطر/احتمالية الخطر لظرف صحي قد يحدث في المستقبل">
-			keywords = <"تقييم", ...>
-			copyright = <"© openEHR Foundation">
-			use = <"*Use to record known risk factors for an identified disease, condition, or other potentially adverse health issue, and/or an evaluation of the likelihood of the individual experiencing it in the future.
-
-As risk factors may be gradually identified over time and the overall risk reassessed as a result, the 'Date identified' will record the date on which each risk factor has been identified and the 'Last updated' data element will record the last time that the whole assessment was updated.(en)">
 		>
 		["en"] = <
 			language = <[ISO_639-1::en]>
@@ -187,6 +178,15 @@ The intent of this archetype is to document potential risk at a point in time, a
 
 As risk factors may be gradually identified over time and the overall risk reassessed as a result, the 'Date identified' will record the date on which each risk factor has been identified and the 'Last updated' data element will record the last time that the whole assessment was updated.">
 		>
+		["ar-sy"] = <
+			language = <[ISO_639-1::ar-sy]>
+			purpose = <"لتسجيل التخاطر/احتمالية الخطر لظرف صحي قد يحدث في المستقبل">
+			keywords = <"تقييم", ...>
+			copyright = <"© openEHR Foundation">
+			use = <"*Use to record known risk factors for an identified disease, condition, or other potentially adverse health issue, and/or an evaluation of the likelihood of the individual experiencing it in the future.
+
+As risk factors may be gradually identified over time and the overall risk reassessed as a result, the 'Date identified' will record the date on which each risk factor has been identified and the 'Last updated' data element will record the last time that the whole assessment was updated.(en)">
+		>
 		["it"] = <
 			language = <[ISO_639-1::it]>
 			purpose = <"Registrare i fattori di rischio noti per una malattia, una condizione o un altro problema di salute potenzialmente avverso e/o una valutazione della probabilità che l'individuo ne sia colpito in futuro.
@@ -199,18 +199,6 @@ L'intento di questo archetipo è quello di documentare il rischio potenziale in 
 
 Poiché i fattori di rischio possono essere identificati gradualmente nel tempo e il rischio complessivo può essere rivalutato di conseguenza, la \"Data identificata\" registrerà la data in cui ciascun fattore di rischio è stato identificato e l'elemento di dati \"Ultimo aggiornamento\" registrerà l'ultima volta che l'intera valutazione è stata aggiornata.">
 		>
-		["es"] = <
-			language = <[ISO_639-1::es]>
-			purpose = <"Para registrar los factores de riesgo conocidos para una enfermedad, condición u otro problema de salud potencialmente adverso, y/o una evaluación de la probabilidad de que el individuo lo experimente en el futuro.
-
-Este arquetipo se ha dejado deliberadamente abierto y de amplio alcance. El 'Riesgo para la salud' podría determinarse a partir de factores de riesgo de cualquiera o de todos: médicos; biomarcadores; estilo de vida; sociales; riesgos laborales; o dominios ambientales.
-
-La intención de este arquetipo es documentar el riesgo potencial en un momento dado, y apoyar la toma de decisiones que pueden reducir el riesgo identificado, ya sea por los médicos o por el propio paciente.">
-			keywords = <"evaluación","riesgo","adverso","factor","salud","asunto","estimado","gestión","factor de riesgo","estratificación de riesgo">
-			use = <"Se utiliza para registrar los factores de riesgo conocidos de una enfermedad, condición u otro problema de salud potencialmente adverso, y/o una evaluación de la probabilidad de que el individuo lo experimente en el futuro.
-
-Dado que los factores de riesgo pueden identificarse gradualmente con el tiempo y el riesgo global reevaluado como resultado, \"Fecha de identificación\" registrará la fecha en que se haya identificado cada factor de riesgo y el elemento de datos \"Última actualización\" registrará la última vez que se haya actualizado toda la evaluación.">
-		>
 		["ca"] = <
 			language = <[ISO_639-1::ca]>
 			purpose = <"Per registrar els factors de risc coneguts per a una malaltia, condició o un altre problema de salut potencialment advers, i/o una avaluació de la probabilitat que l'individu l'experimenti en el futur.
@@ -222,6 +210,18 @@ La intenció d'aquest arquetip és documentar el risc potencial en un moment don
 			use = <"S'utilitza per registrar els factors de risc coneguts d'una malaltia, condició o un altre problema de salut potencialment advers, i/o una avaluació de la probabilitat que l'individu l'experimenti en el futur.
 
 Com que els factors de risc es poden identificar gradualment amb el temps i el risc global reavaluat com a resultat, el \"Data identificat\" registrarà la data en què s'hagi identificat cada factor de risc i l'element de dades \"Darrera actualització\" registrarà l'última vegada que s'hagi actualitzat tota l'avaluació.">
+		>
+		["es"] = <
+			language = <[ISO_639-1::es]>
+			purpose = <"Para registrar los factores de riesgo conocidos para una enfermedad, condición u otro problema de salud potencialmente adverso, y/o una evaluación de la probabilidad de que el individuo lo experimente en el futuro.
+
+Este arquetipo se ha dejado deliberadamente abierto y de amplio alcance. El 'Riesgo para la salud' podría determinarse a partir de factores de riesgo de cualquiera o de todos: médicos; biomarcadores; estilo de vida; sociales; riesgos laborales; o dominios ambientales.
+
+La intención de este arquetipo es documentar el riesgo potencial en un momento dado, y apoyar la toma de decisiones que pueden reducir el riesgo identificado, ya sea por los médicos o por el propio paciente.">
+			keywords = <"evaluación","riesgo","adverso","factor","salud","asunto","estimado","gestión","factor de riesgo","estratificación de riesgo">
+			use = <"Se utiliza para registrar los factores de riesgo conocidos de una enfermedad, condición u otro problema de salud potencialmente adverso, y/o una evaluación de la probabilidad de que el individuo lo experimente en el futuro.
+
+Dado que los factores de riesgo pueden identificarse gradualmente con el tiempo y el riesgo global reevaluado como resultado, \"Fecha de identificación\" registrará la fecha en que se haya identificado cada factor de riesgo y el elemento de datos \"Última actualización\" registrará la última vez que se haya actualizado toda la evaluación.">
 		>
 	>
 	other_details = <
@@ -1681,7 +1681,7 @@ Tradotto con www.DeepL.com/Translator (versione gratuita)">
 			>
 		>
 	>
-	term_binding = <
+	term_bindings = <
 		["SNOMED-CT"] = <
 			items = <
 				["at0018"] = <[SNOMED-CT::52101004]>
