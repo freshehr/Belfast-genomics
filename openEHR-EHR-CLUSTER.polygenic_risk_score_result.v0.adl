@@ -26,19 +26,19 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"3407545f67713eb19284458b71ff45ab">
+		["MD5-CAM-1.0.1"] = <"ebb6eb0299dd9cea03e1a1d08839433e">
 		["build_uid"] = <"0610133f-0d87-34b4-9587-bd167420a71f">
 	>
 
 definition
 	CLUSTER[at0000] matches {    -- Polygenic risk score result
 		items cardinality matches {1..*; unordered} matches {
-			ELEMENT[at0001] occurrences matches {0..1} matches {    -- PRS method
+			ELEMENT[at0001] occurrences matches {0..1} matches {    -- Method
 				value matches {
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Associated phenotype
+			ELEMENT[at0003] occurrences matches {0..*} matches {    -- Associated phenotype
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -122,7 +122,7 @@ ontology
 					description = <"Polygenic risk score result">
 				>
 				["at0001"] = <
-					text = <"PRS method">
+					text = <"Method">
 					description = <"">
 				>
 				["at0002"] = <
