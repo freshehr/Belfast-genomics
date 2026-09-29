@@ -18,8 +18,8 @@
     "conversionDetails" : { },
     "otherDetails" : {
       "PARENT:MD5-CAM-1.0.1" : "E6D7C2B61BD261C40AFF4E8D445F9FC6",
-      "MD5-CAM-1.0.1" : "403f20249c1b5bdf5b24c71b9162bbec",
-      "sem_ver" : "1.0.0-alpha.3",
+      "MD5-CAM-1.0.1" : "f3b09db10386700d41a42c436a3bc9fe",
+      "sem_ver" : "1.1.0-alpha.3",
       "build_uid" : ""
     },
     "details" : {
@@ -347,7 +347,7 @@
       }, {
         "@type" : "C_ARCHETYPE_ROOT",
         "rmTypeName" : "ACTION",
-        "occurrences" : "0..1",
+        "occurrences" : "0..*",
         "nodeId" : "at0.0.11",
         "attributes" : [ ],
         "attributeTuples" : [ ],
