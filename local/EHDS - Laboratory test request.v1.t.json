@@ -22,9 +22,9 @@
       "original_namespace" : "org.genoceanic",
       "original_publisher" : "Gen Oceanic",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0-alpha.4",
+      "sem_ver" : "1.1.0-alpha.5",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "71a6b6c1ee21dfd993ad18edc7bb8045",
+      "MD5-CAM-1.0.1" : "42c79635b48e9bf2b351cfcc6dad4db0",
       "PARENT:MD5-CAM-1.0.1" : "B8AD0C7EB492491CE6F7968C1AFFB40C"
     },
     "details" : {
@@ -103,7 +103,7 @@
     }
   },
   "parentArchetypeId" : "openEHR-EHR-COMPOSITION.request.v1",
-  "differential" : false,
+  "differential" : true,
   "archetypeId" : {
     "@type" : "ARCHETYPE_HRID",
     "value" : "openEHR-EHR-COMPOSITION.t_request.v1"
@@ -111,95 +111,24 @@
   "definition" : {
     "@type" : "C_COMPLEX_OBJECT",
     "rmTypeName" : "COMPOSITION",
-    "occurrences" : "1..1",
     "nodeId" : "at0000.1",
     "attributes" : [ {
       "@type" : "C_ATTRIBUTE",
-      "rmAttributeName" : "category",
-      "existence" : "1..1",
-      "children" : [ {
-        "@type" : "C_COMPLEX_OBJECT",
-        "rmTypeName" : "DV_CODED_TEXT",
-        "occurrences" : "1..1",
-        "attributes" : [ {
-          "@type" : "C_ATTRIBUTE",
-          "rmAttributeName" : "defining_code",
-          "existence" : "1..1",
-          "children" : [ {
-            "@type" : "C_TERMINOLOGY_CODE",
-            "rmTypeName" : "CODE_PHRASE",
-            "occurrences" : "1..1",
-            "terminologyId" : {
-              "value" : "openehr"
-            },
-            "constraint" : [ "433" ]
-          } ]
-        } ],
-        "attributeTuples" : [ ]
-      } ]
-    }, {
-      "@type" : "C_ATTRIBUTE",
       "rmAttributeName" : "context",
-      "existence" : "0..1",
       "children" : [ {
         "@type" : "C_COMPLEX_OBJECT",
         "rmTypeName" : "EVENT_CONTEXT",
-        "occurrences" : "1..1",
         "attributes" : [ {
           "@type" : "C_ATTRIBUTE",
           "rmAttributeName" : "other_context",
-          "existence" : "0..1",
           "children" : [ {
             "@type" : "C_COMPLEX_OBJECT",
             "rmTypeName" : "ITEM_TREE",
-            "occurrences" : "1..1",
             "nodeId" : "at0001",
             "attributes" : [ {
               "@type" : "C_ATTRIBUTE",
               "rmAttributeName" : "items",
-              "existence" : "0..1",
-              "cardinality" : {
-                "@type" : "CARDINALITY",
-                "interval" : "0..*",
-                "ordered" : false,
-                "unique" : false
-              },
               "children" : [ {
-                "@type" : "ARCHETYPE_SLOT",
-                "rmTypeName" : "CLUSTER",
-                "occurrences" : "0..*",
-                "nodeId" : "at0042",
-                "includes" : [ {
-                  "@type" : "ASSERTION",
-                  "stringExpression" : "archetype_id/value matches {/.*/}",
-                  "expression" : {
-                    "@type" : "BINARY_OPERATOR",
-                    "type" : "BOOLEAN",
-                    "operator" : "matches",
-                    "leftOperand" : {
-                      "@type" : "MODEL_REFERENCE",
-                      "type" : "STRING",
-                      "precedenceOverriden" : false,
-                      "referenceType" : "Attribute",
-                      "path" : "archetype_id/value"
-                    },
-                    "rightOperand" : {
-                      "@type" : "CONSTRAINT",
-                      "type" : "STRING",
-                      "precedenceOverriden" : false,
-                      "referenceType" : "Constraint",
-                      "item" : {
-                        "@type" : "C_STRING",
-                        "constraint" : [ "/.*/" ]
-                      }
-                    },
-                    "precedenceOverriden" : false
-                  },
-                  "variables" : [ ]
-                } ],
-                "excludes" : [ ],
-                "closed" : false
-              }, {
                 "@type" : "C_ARCHETYPE_ROOT",
                 "rmTypeName" : "CLUSTER",
                 "occurrences" : "0..1",
@@ -246,7 +175,7 @@
       }, {
         "@type" : "C_ARCHETYPE_ROOT",
         "rmTypeName" : "ACTION",
-        "occurrences" : "0..*",
+        "occurrences" : "0..0",
         "nodeId" : "at0.10",
         "attributes" : [ ],
         "attributeTuples" : [ ],
@@ -266,32 +195,6 @@
           "code" : "at0000.1",
           "text" : "Laboratory test request",
           "description" : "Document sent from one treating healthcare provider or organisation to another, for the purpose of requesting advice, a service or transfer of care."
-        },
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Request for service",
-          "description" : "Document sent from one treating healthcare provider or organisation to another, for the purpose of requesting advice, a service or transfer of care."
-        },
-        "at0001" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0001",
-          "text" : "Tree",
-          "description" : "@ internal @"
-        },
-        "at0042" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "Extension",
-          "description" : "Additional information required to capture local context or to align with other reference models/formalisms.",
-          "comment" : "For example: Local hospital departmental information or additional metadata to align with FHIR or CIMI equivalents."
-        },
-        "at0042.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "Extension",
-          "description" : "Additional information required to capture local context or to align with other reference models/formalisms.",
-          "comment" : "For example: Local hospital departmental information or additional metadata to align with FHIR or CIMI equivalents."
         }
       },
       "ar-sy" : {
@@ -300,32 +203,6 @@
           "code" : "at0000.1",
           "text" : "GENOC - Clinical Genomics support request",
           "description" : "*Document sent from one treating healthcare provider or organisation to another, for the purpose of requesting advice, a service or transfer of care.(en)"
-        },
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "*Request for service(en)",
-          "description" : "*Document sent from one treating healthcare provider or organisation to another, for the purpose of requesting advice, a service or transfer of care.(en)"
-        },
-        "at0001" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0001",
-          "text" : "*Tree(en)",
-          "description" : "*@ internal @(en)"
-        },
-        "at0042" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "*Extension(en)",
-          "description" : "*Additional information required to capture local context or to align with other reference models/formalisms.(en)",
-          "comment" : "*For example: Local hospital departmental information or additional metadata to align with FHIR or CIMI equivalents.(en)"
-        },
-        "at0042.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "*Extension(en)",
-          "description" : "*Additional information required to capture local context or to align with other reference models/formalisms.(en)",
-          "comment" : "*For example: Local hospital departmental information or additional metadata to align with FHIR or CIMI equivalents.(en)"
         }
       },
       "nb" : {
@@ -334,32 +211,6 @@
           "code" : "at0000.1",
           "text" : "GENOC - Clinical Genomics support request",
           "description" : "Dokument som sendes fra en helsetjenesteyter til en annen, med hensikt om å forespørre om råd, en tjeneste eller overføring av ansvar."
-        },
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Tjenesteforespørsel",
-          "description" : "Dokument som sendes fra en helsetjenesteyter til en annen, med hensikt om å forespørre om råd, en tjeneste eller overføring av ansvar."
-        },
-        "at0001" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0001",
-          "text" : "Tree",
-          "description" : "@ internal @"
-        },
-        "at0042" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "Tilleggsinformasjon",
-          "description" : "Ytterligere informasjon som er nødvendig for å registrere lokalt innhold/kontekst, eller for å sammenstille med andre referansemodeller/formalismer.",
-          "comment" : "F.eks lokale informasjonskrav eller ekstra metadata for å tilpasse med FHIR eller CIMI ekvivalenter."
-        },
-        "at0042.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "Tilleggsinformasjon",
-          "description" : "Ytterligere informasjon som er nødvendig for å registrere lokalt innhold/kontekst, eller for å sammenstille med andre referansemodeller/formalismer.",
-          "comment" : "F.eks lokale informasjonskrav eller ekstra metadata for å tilpasse med FHIR eller CIMI ekvivalenter."
         }
       },
       "nl" : {
@@ -368,32 +219,6 @@
           "code" : "at0000.1",
           "text" : "GENOC - Clinical Genomics support request",
           "description" : "Document verstuurd van de ene behandelende zorgaanbieder of organisatie naar een andere, met als doel het vragen van advies, een dienst of overdracht van zorg."
-        },
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Verzoek voor een dienst",
-          "description" : "Document verstuurd van de ene behandelende zorgaanbieder of organisatie naar een andere, met als doel het vragen van advies, een dienst of overdracht van zorg."
-        },
-        "at0001" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0001",
-          "text" : "Tree",
-          "description" : "@ internal @"
-        },
-        "at0042" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "Extensie",
-          "description" : "Aanvullende informatie vereist om de lokale context te vatten of om te verbinden met andere referentie modellen/formalismen.",
-          "comment" : "Bijvoorbeeld: Informatie van lokale ziekenhuis afdelingen of aanvullende metagegevens verbinden met FHIR of CIMI equivalenten."
-        },
-        "at0042.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "Extensie",
-          "description" : "Aanvullende informatie vereist om de lokale context te vatten of om te verbinden met andere referentie modellen/formalismen.",
-          "comment" : "Bijvoorbeeld: Informatie van lokale ziekenhuis afdelingen of aanvullende metagegevens verbinden met FHIR of CIMI equivalenten."
         }
       },
       "sv" : {
@@ -402,32 +227,6 @@
           "code" : "at0000.1",
           "text" : "GENOC - Clinical Genomics support request",
           "description" : "Dokument som skickas från en vårdgivare eller organisation till en annan, i syfte att be om råd, begära en tjänst eller att begära vårdöverföring."
-        },
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Tjänstebegäran",
-          "description" : "Dokument som skickas från en vårdgivare eller organisation till en annan, i syfte att be om råd, begära en tjänst eller att begära vårdöverföring."
-        },
-        "at0001" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0001",
-          "text" : "Tree",
-          "description" : "@ internal @"
-        },
-        "at0042" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "Tilläggsinformation",
-          "description" : "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
-          "comment" : "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter."
-        },
-        "at0042.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "Tilläggsinformation",
-          "description" : "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
-          "comment" : "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter."
         }
       },
       "de" : {
@@ -436,32 +235,6 @@
           "code" : "at0000.1",
           "text" : "GENOC - Clinical Genomics support request",
           "description" : "Das Dokument, das von einem behandelnden Gesundheitsdienstleister oder einer behandelnden Organisation an einen anderen gesendet wird, um Beratung, eine Dienstleistung oder Übertragung der Versorgung anzufordern."
-        },
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Leistungsanforderung",
-          "description" : "Das Dokument, das von einem behandelnden Gesundheitsdienstleister oder einer behandelnden Organisation an einen anderen gesendet wird, um Beratung, eine Dienstleistung oder Übertragung der Versorgung anzufordern."
-        },
-        "at0001" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0001",
-          "text" : "Tree",
-          "description" : "@ internal @"
-        },
-        "at0042" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "Erweiterung",
-          "description" : "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
-          "comment" : "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle."
-        },
-        "at0042.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0042",
-          "text" : "Erweiterung",
-          "description" : "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
-          "comment" : "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle."
         }
       }
     },
@@ -508,7 +281,7 @@
       }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.xds_metadata.v0",
-    "differential" : false,
+    "differential" : true,
     "archetypeId" : {
       "@type" : "ARCHETYPE_HRID",
       "value" : "openEHR-EHR-CLUSTER.ovl-xds_metadata-001.v0"
@@ -516,143 +289,56 @@
     "definition" : {
       "@type" : "C_COMPLEX_OBJECT",
       "rmTypeName" : "CLUSTER",
-      "occurrences" : "1..1",
       "nodeId" : "at0000.1",
       "attributes" : [ {
         "@type" : "C_ATTRIBUTE",
         "rmAttributeName" : "items",
-        "existence" : "1..1",
-        "cardinality" : {
-          "@type" : "CARDINALITY",
-          "interval" : "1..*",
-          "ordered" : false,
-          "unique" : false
-        },
         "children" : [ {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
-          "occurrences" : "0..1",
           "nodeId" : "at0001.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
+          "attributes" : [ ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
           "occurrences" : "0..0",
           "nodeId" : "at0002.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
+          "attributes" : [ ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
-          "occurrences" : "0..1",
           "nodeId" : "at0003.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
+          "attributes" : [ ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
           "occurrences" : "0..0",
           "nodeId" : "at0004.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
+          "attributes" : [ ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
           "occurrences" : "0..0",
           "nodeId" : "at0007.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
+          "attributes" : [ ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
           "occurrences" : "0..0",
           "nodeId" : "at0009.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
+          "attributes" : [ ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
           "occurrences" : "0..0",
           "nodeId" : "at0011.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
+          "attributes" : [ ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
@@ -662,15 +348,12 @@
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "value",
-            "existence" : "0..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_MULTIMEDIA",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "media_type",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -693,128 +376,7 @@
       "@type" : "ARCHETYPE_TERMINOLOGY",
       "conceptCode" : "at0000",
       "termDefinitions" : {
-        "en" : {
-          "at0000" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "XDS Metadata",
-            "description" : "Additional composition metadata aligned with IHE-XDS which is not already available from the Reference Model COMPOSITION class."
-          },
-          "at0001" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Author specialty",
-            "description" : "The speciality of the author/composer of the document."
-          },
-          "at0002" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Class code",
-            "description" : "A high-level document class code, normally selected from a valueset provided by the IHE-XDS Affinity Domain.",
-            "comment" : "For example: Report, Summary, Images, Plan, Patient Preferences, Workflow.\r\nThese codes are specific to an XDS Affinity Domain."
-          },
-          "at0003" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "Document type",
-            "description" : "The code specifying the precise type of document from the user perspective. Normally selected from a valueset provided by the local IHE-XDS Affinity Domain or national standard.",
-            "comment" : "for example:  Pulmonary History and Physical, Discharge Summary, Ultrasound Report.\r\nThese codes are specific to an XDS Affinity Domain."
-          },
-          "at0004" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0004",
-            "text" : "Confidentiality code",
-            "description" : "A term specifying the level of confidentiality of the XDS Document.",
-            "comment" : "Coded text is preferred, normally specific to an XDS Affinity Domain."
-          },
-          "at0007" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0007",
-            "text" : "Health care facility type",
-            "description" : "A term defining the healthcare facility type.",
-            "comment" : "Coded text is preferred. The codes are specific to an XDS Affinity Domain."
-          },
-          "at0009" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Practice setting code",
-            "description" : "The code specifying the clinical specialty where the act that resulted in the document was performed.",
-            "comment" : "For example: Family Practice, Laboratory, Radiology.\r\nCoded text is preferred, normally specific to an XDS Affinity Domain."
-          },
-          "at0010" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Document_media",
-            "description" : "Additional metadata about the document itself, including size, url."
-          },
-          "at0011" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Event code",
-            "description" : "This list of codes represents the main clinical acts.",
-            "comment" : "For example: Colonoscopy or appendicectomy."
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Class code",
-            "description" : "A high-level document class code, normally selected from a valueset provided by the IHE-XDS Affinity Domain.",
-            "comment" : "For example: Report, Summary, Images, Plan, Patient Preferences, Workflow.\r\nThese codes are specific to an XDS Affinity Domain."
-          },
-          "at0003.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "Document type",
-            "description" : "The code specifying the precise type of document from the user perspective. Normally selected from a valueset provided by the local IHE-XDS Affinity Domain or national standard.",
-            "comment" : "for example:  Pulmonary History and Physical, Discharge Summary, Ultrasound Report.\r\nThese codes are specific to an XDS Affinity Domain."
-          },
-          "at0004.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0004",
-            "text" : "Confidentiality code",
-            "description" : "A term specifying the level of confidentiality of the XDS Document.",
-            "comment" : "Coded text is preferred, normally specific to an XDS Affinity Domain."
-          },
-          "at0007.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0007",
-            "text" : "Health care facility type",
-            "description" : "A term defining the healthcare facility type.",
-            "comment" : "Coded text is preferred. The codes are specific to an XDS Affinity Domain."
-          },
-          "at0009.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Practice setting code",
-            "description" : "The code specifying the clinical specialty where the act that resulted in the document was performed.",
-            "comment" : "For example: Family Practice, Laboratory, Radiology.\r\nCoded text is preferred, normally specific to an XDS Affinity Domain."
-          },
-          "at0010.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Document_media",
-            "description" : "Additional metadata about the document itself, including size, url."
-          },
-          "at0000.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "XDS Metadata",
-            "description" : "Additional composition metadata aligned with IHE-XDS which is not already available from the Reference Model COMPOSITION class."
-          },
-          "at0011.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Event code",
-            "description" : "This list of codes represents the main clinical acts.",
-            "comment" : "For example: Colonoscopy or appendicectomy."
-          },
-          "at0001.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Author specialty",
-            "description" : "The speciality of the author/composer of the document."
-          }
-        }
+        "en" : { }
       },
       "termBindings" : { },
       "terminologyExtracts" : { },
@@ -941,7 +503,7 @@
       }
     },
     "parentArchetypeId" : "openEHR-EHR-ACTION.service.v1",
-    "differential" : false,
+    "differential" : true,
     "archetypeId" : {
       "@type" : "ARCHETYPE_HRID",
       "value" : "openEHR-EHR-ACTION.ovl-service-002.v1"
@@ -949,12 +511,10 @@
     "definition" : {
       "@type" : "C_COMPLEX_OBJECT",
       "rmTypeName" : "ACTION",
-      "occurrences" : "1..1",
       "nodeId" : "at0000.1",
       "attributes" : [ {
         "@type" : "C_ATTRIBUTE",
         "rmAttributeName" : "ism_transition",
-        "existence" : "1..1",
         "children" : [ {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ISM_TRANSITION",
@@ -963,15 +523,12 @@
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "current_state",
-            "existence" : "1..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -987,15 +544,12 @@
           }, {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "careflow_step",
-            "existence" : "0..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -1018,15 +572,12 @@
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "current_state",
-            "existence" : "1..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -1042,15 +593,12 @@
           }, {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "careflow_step",
-            "existence" : "0..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -1068,75 +616,17 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ISM_TRANSITION",
-          "occurrences" : "1..1",
-          "nodeId" : "at0035",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "current_state",
-            "existence" : "1..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "CODE_PHRASE",
-                  "occurrences" : "1..1",
-                  "terminologyId" : {
-                    "value" : "openehr"
-                  },
-                  "constraint" : [ "526" ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            } ]
-          }, {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "careflow_step",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "CODE_PHRASE",
-                  "occurrences" : "1..1",
-                  "terminologyId" : {
-                    "value" : "local"
-                  },
-                  "constraint" : [ "at0035" ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ISM_TRANSITION",
           "occurrences" : "0..0",
           "nodeId" : "at0008.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "current_state",
-            "existence" : "1..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -1152,15 +642,12 @@
           }, {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "careflow_step",
-            "existence" : "0..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -1183,15 +670,12 @@
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "current_state",
-            "existence" : "1..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -1207,15 +691,12 @@
           }, {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "careflow_step",
-            "existence" : "0..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -1233,130 +714,17 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ISM_TRANSITION",
-          "occurrences" : "1..1",
-          "nodeId" : "at0003",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "current_state",
-            "existence" : "1..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "CODE_PHRASE",
-                  "occurrences" : "1..1",
-                  "terminologyId" : {
-                    "value" : "openehr"
-                  },
-                  "constraint" : [ "529" ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            } ]
-          }, {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "careflow_step",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "CODE_PHRASE",
-                  "occurrences" : "1..1",
-                  "terminologyId" : {
-                    "value" : "local"
-                  },
-                  "constraint" : [ "at0003" ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ISM_TRANSITION",
-          "occurrences" : "1..1",
-          "nodeId" : "at0004",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "current_state",
-            "existence" : "1..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "CODE_PHRASE",
-                  "occurrences" : "1..1",
-                  "terminologyId" : {
-                    "value" : "openehr"
-                  },
-                  "constraint" : [ "245" ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            } ]
-          }, {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "careflow_step",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "CODE_PHRASE",
-                  "occurrences" : "1..1",
-                  "terminologyId" : {
-                    "value" : "local"
-                  },
-                  "constraint" : [ "at0004" ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ISM_TRANSITION",
           "occurrences" : "0..0",
           "nodeId" : "at0010.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "current_state",
-            "existence" : "1..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -1372,15 +740,12 @@
           }, {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "careflow_step",
-            "existence" : "0..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -1398,75 +763,17 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ISM_TRANSITION",
-          "occurrences" : "1..1",
-          "nodeId" : "at0006",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "current_state",
-            "existence" : "1..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "CODE_PHRASE",
-                  "occurrences" : "1..1",
-                  "terminologyId" : {
-                    "value" : "openehr"
-                  },
-                  "constraint" : [ "531" ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            } ]
-          }, {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "careflow_step",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "CODE_PHRASE",
-                  "occurrences" : "1..1",
-                  "terminologyId" : {
-                    "value" : "local"
-                  },
-                  "constraint" : [ "at0006" ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ISM_TRANSITION",
           "occurrences" : "0..0",
           "nodeId" : "at0023.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "current_state",
-            "existence" : "1..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -1482,15 +789,12 @@
           }, {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "careflow_step",
-            "existence" : "0..1",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
                 "children" : [ {
                   "@type" : "C_TERMINOLOGY_CODE",
                   "rmTypeName" : "CODE_PHRASE",
@@ -1505,94 +809,27 @@
             } ]
           } ],
           "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ISM_TRANSITION",
-          "occurrences" : "1..1",
-          "nodeId" : "at0005",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "current_state",
-            "existence" : "1..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "CODE_PHRASE",
-                  "occurrences" : "1..1",
-                  "terminologyId" : {
-                    "value" : "openehr"
-                  },
-                  "constraint" : [ "532" ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            } ]
-          }, {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "careflow_step",
-            "existence" : "0..1",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "existence" : "1..1",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "CODE_PHRASE",
-                  "occurrences" : "1..1",
-                  "terminologyId" : {
-                    "value" : "local"
-                  },
-                  "constraint" : [ "at0005" ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
-          "attributeTuples" : [ ]
         } ]
       }, {
         "@type" : "C_ATTRIBUTE",
         "rmAttributeName" : "description",
-        "existence" : "1..1",
         "children" : [ {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ITEM_TREE",
-          "occurrences" : "1..1",
           "nodeId" : "at0001",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "items",
-            "existence" : "0..1",
-            "cardinality" : {
-              "@type" : "CARDINALITY",
-              "interval" : "0..*",
-              "ordered" : false,
-              "unique" : false
-            },
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
-              "occurrences" : "0..1",
               "nodeId" : "at0011.1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "value",
-                "existence" : "0..1",
                 "children" : [ {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "DV_TEXT",
-                  "occurrences" : "1..1",
                   "defaultValue" : {
                     "value" : "Laboratory specimen collection tracking",
                     "@type" : "DV_TEXT"
@@ -1607,72 +844,15 @@
               "rmTypeName" : "ELEMENT",
               "occurrences" : "0..0",
               "nodeId" : "at0014.1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "value",
-                "existence" : "0..1",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "DV_TEXT",
-                  "occurrences" : "1..1",
-                  "attributes" : [ ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
+              "attributes" : [ ],
               "attributeTuples" : [ ]
             }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
               "occurrences" : "0..0",
               "nodeId" : "at0013.1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "value",
-                "existence" : "0..1",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "DV_TEXT",
-                  "occurrences" : "1..1",
-                  "attributes" : [ ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
+              "attributes" : [ ],
               "attributeTuples" : [ ]
-            }, {
-              "@type" : "ARCHETYPE_SLOT",
-              "rmTypeName" : "CLUSTER",
-              "occurrences" : "0..*",
-              "nodeId" : "at0027",
-              "includes" : [ {
-                "@type" : "ASSERTION",
-                "stringExpression" : "archetype_id/value matches {/.*/}",
-                "expression" : {
-                  "@type" : "BINARY_OPERATOR",
-                  "type" : "BOOLEAN",
-                  "operator" : "matches",
-                  "leftOperand" : {
-                    "@type" : "MODEL_REFERENCE",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Attribute",
-                    "path" : "archetype_id/value"
-                  },
-                  "rightOperand" : {
-                    "@type" : "CONSTRAINT",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Constraint",
-                    "item" : {
-                      "@type" : "C_STRING",
-                      "constraint" : [ "/.*/" ]
-                    }
-                  },
-                  "precedenceOverriden" : false
-                },
-                "variables" : [ ]
-              } ],
-              "excludes" : [ ],
-              "closed" : false
             }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
@@ -1681,35 +861,29 @@
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "value",
-                "existence" : "0..1",
                 "children" : [ {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "DV_DATE_TIME",
-                  "occurrences" : "1..1",
                   "attributes" : [ ],
                   "attributeTuples" : [ ]
                 }, {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "DV_INTERVAL<DV_DATE_TIME>",
-                  "occurrences" : "1..1",
                   "attributes" : [ ],
                   "attributeTuples" : [ ]
                 }, {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "DV_DURATION",
-                  "occurrences" : "1..1",
                   "attributes" : [ ],
                   "attributeTuples" : [ ]
                 }, {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "DV_INTERVAL<DV_DURATION>",
-                  "occurrences" : "1..1",
                   "attributes" : [ ],
                   "attributeTuples" : [ ]
                 }, {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "DV_TEXT",
-                  "occurrences" : "1..1",
                   "attributes" : [ ],
                   "attributeTuples" : [ ]
                 } ]
@@ -1720,18 +894,7 @@
               "rmTypeName" : "ELEMENT",
               "occurrences" : "0..0",
               "nodeId" : "at0025.1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "value",
-                "existence" : "0..1",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "DV_DATE_TIME",
-                  "occurrences" : "1..1",
-                  "attributes" : [ ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
+              "attributes" : [ ],
               "attributeTuples" : [ ]
             }, {
               "@type" : "C_COMPLEX_OBJECT",
@@ -1741,15 +904,12 @@
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "value",
-                "existence" : "0..1",
                 "children" : [ {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "DV_COUNT",
-                  "occurrences" : "1..1",
                   "attributes" : [ {
                     "@type" : "C_ATTRIBUTE",
                     "rmAttributeName" : "magnitude",
-                    "existence" : "1..1",
                     "children" : [ {
                       "@type" : "C_INTEGER",
                       "rmTypeName" : "Integer",
@@ -1768,110 +928,18 @@
               } ],
               "attributeTuples" : [ ]
             }, {
-              "@type" : "ARCHETYPE_SLOT",
-              "rmTypeName" : "CLUSTER",
-              "occurrences" : "0..*",
-              "nodeId" : "at0029",
-              "includes" : [ {
-                "@type" : "ASSERTION",
-                "stringExpression" : "archetype_id/value matches {/openEHR-EHR-CLUSTER\\.media_file(-[a-zA-Z0-9_]+)*\\.v1/}",
-                "expression" : {
-                  "@type" : "BINARY_OPERATOR",
-                  "type" : "BOOLEAN",
-                  "operator" : "matches",
-                  "leftOperand" : {
-                    "@type" : "MODEL_REFERENCE",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Attribute",
-                    "path" : "archetype_id/value"
-                  },
-                  "rightOperand" : {
-                    "@type" : "CONSTRAINT",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Constraint",
-                    "item" : {
-                      "@type" : "C_STRING",
-                      "constraint" : [ "/openEHR-EHR-CLUSTER\\.media_file(-[a-zA-Z0-9_]+)*\\.v1/" ]
-                    }
-                  },
-                  "precedenceOverriden" : false
-                },
-                "variables" : [ ]
-              } ],
-              "excludes" : [ ],
-              "closed" : false
-            }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
               "occurrences" : "0..0",
               "nodeId" : "at0012.1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "value",
-                "existence" : "0..1",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "DV_TEXT",
-                  "occurrences" : "1..1",
-                  "attributes" : [ ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
+              "attributes" : [ ],
               "attributeTuples" : [ ]
-            }, {
-              "@type" : "ARCHETYPE_SLOT",
-              "rmTypeName" : "CLUSTER",
-              "occurrences" : "0..*",
-              "nodeId" : "at0036",
-              "includes" : [ {
-                "@type" : "ASSERTION",
-                "stringExpression" : "archetype_id/value matches {/.*/}",
-                "expression" : {
-                  "@type" : "BINARY_OPERATOR",
-                  "type" : "BOOLEAN",
-                  "operator" : "matches",
-                  "leftOperand" : {
-                    "@type" : "MODEL_REFERENCE",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Attribute",
-                    "path" : "archetype_id/value"
-                  },
-                  "rightOperand" : {
-                    "@type" : "CONSTRAINT",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Constraint",
-                    "item" : {
-                      "@type" : "C_STRING",
-                      "constraint" : [ "/.*/" ]
-                    }
-                  },
-                  "precedenceOverriden" : false
-                },
-                "variables" : [ ]
-              } ],
-              "excludes" : [ ],
-              "closed" : false
             }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
               "occurrences" : "0..0",
               "nodeId" : "at0028.1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "value",
-                "existence" : "0..1",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "DV_TEXT",
-                  "occurrences" : "1..1",
-                  "attributes" : [ ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
+              "attributes" : [ ],
               "attributeTuples" : [ ]
             } ]
           } ],
@@ -1880,35 +948,23 @@
       }, {
         "@type" : "C_ATTRIBUTE",
         "rmAttributeName" : "protocol",
-        "existence" : "0..1",
         "children" : [ {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ITEM_TREE",
-          "occurrences" : "1..1",
           "nodeId" : "at0015",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "items",
-            "existence" : "0..1",
-            "cardinality" : {
-              "@type" : "CARDINALITY",
-              "interval" : "0..*",
-              "ordered" : false,
-              "unique" : false
-            },
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
-              "occurrences" : "0..1",
               "nodeId" : "at0016.1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "value",
-                "existence" : "0..1",
                 "children" : [ {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "DV_IDENTIFIER",
-                  "occurrences" : "1..1",
                   "defaultValue" : {
                     "@type" : "DV_IDENTIFIER"
                   },
@@ -1918,53 +974,15 @@
               } ],
               "attributeTuples" : [ ]
             }, {
-              "@type" : "ARCHETYPE_SLOT",
-              "rmTypeName" : "CLUSTER",
-              "occurrences" : "0..*",
-              "nodeId" : "at0017",
-              "includes" : [ {
-                "@type" : "ASSERTION",
-                "stringExpression" : "archetype_id/value matches {/openEHR-EHR-CLUSTER\\.person(-[a-zA-Z0-9_]+)*\\.v1|openEHR-EHR-CLUSTER\\.organisation(-[a-zA-Z0-9_]+)*\\.v1/}",
-                "expression" : {
-                  "@type" : "BINARY_OPERATOR",
-                  "type" : "BOOLEAN",
-                  "operator" : "matches",
-                  "leftOperand" : {
-                    "@type" : "MODEL_REFERENCE",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Attribute",
-                    "path" : "archetype_id/value"
-                  },
-                  "rightOperand" : {
-                    "@type" : "CONSTRAINT",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Constraint",
-                    "item" : {
-                      "@type" : "C_STRING",
-                      "constraint" : [ "/openEHR-EHR-CLUSTER\\.person(-[a-zA-Z0-9_]+)*\\.v1|openEHR-EHR-CLUSTER\\.organisation(-[a-zA-Z0-9_]+)*\\.v1/" ]
-                    }
-                  },
-                  "precedenceOverriden" : false
-                },
-                "variables" : [ ]
-              } ],
-              "excludes" : [ ],
-              "closed" : false
-            }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
-              "occurrences" : "0..1",
               "nodeId" : "at0018.1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "value",
-                "existence" : "0..1",
                 "children" : [ {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "DV_IDENTIFIER",
-                  "occurrences" : "1..1",
                   "defaultValue" : {
                     "@type" : "DV_IDENTIFIER"
                   },
@@ -1973,76 +991,6 @@
                 } ]
               } ],
               "attributeTuples" : [ ]
-            }, {
-              "@type" : "ARCHETYPE_SLOT",
-              "rmTypeName" : "CLUSTER",
-              "occurrences" : "0..*",
-              "nodeId" : "at0019",
-              "includes" : [ {
-                "@type" : "ASSERTION",
-                "stringExpression" : "archetype_id/value matches {/openEHR-EHR-CLUSTER\\.person(-[a-zA-Z0-9_]+)*\\.v1|openEHR-EHR-CLUSTER\\.organisation(-[a-zA-Z0-9_]+)*\\.v1/}",
-                "expression" : {
-                  "@type" : "BINARY_OPERATOR",
-                  "type" : "BOOLEAN",
-                  "operator" : "matches",
-                  "leftOperand" : {
-                    "@type" : "MODEL_REFERENCE",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Attribute",
-                    "path" : "archetype_id/value"
-                  },
-                  "rightOperand" : {
-                    "@type" : "CONSTRAINT",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Constraint",
-                    "item" : {
-                      "@type" : "C_STRING",
-                      "constraint" : [ "/openEHR-EHR-CLUSTER\\.person(-[a-zA-Z0-9_]+)*\\.v1|openEHR-EHR-CLUSTER\\.organisation(-[a-zA-Z0-9_]+)*\\.v1/" ]
-                    }
-                  },
-                  "precedenceOverriden" : false
-                },
-                "variables" : [ ]
-              } ],
-              "excludes" : [ ],
-              "closed" : false
-            }, {
-              "@type" : "ARCHETYPE_SLOT",
-              "rmTypeName" : "CLUSTER",
-              "occurrences" : "0..*",
-              "nodeId" : "at0031",
-              "includes" : [ {
-                "@type" : "ASSERTION",
-                "stringExpression" : "archetype_id/value matches {/.*/}",
-                "expression" : {
-                  "@type" : "BINARY_OPERATOR",
-                  "type" : "BOOLEAN",
-                  "operator" : "matches",
-                  "leftOperand" : {
-                    "@type" : "MODEL_REFERENCE",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Attribute",
-                    "path" : "archetype_id/value"
-                  },
-                  "rightOperand" : {
-                    "@type" : "CONSTRAINT",
-                    "type" : "STRING",
-                    "precedenceOverriden" : false,
-                    "referenceType" : "Constraint",
-                    "item" : {
-                      "@type" : "C_STRING",
-                      "constraint" : [ "/.*/" ]
-                    }
-                  },
-                  "precedenceOverriden" : false
-                },
-                "variables" : [ ]
-              } ],
-              "excludes" : [ ],
-              "closed" : false
             } ]
           } ],
           "attributeTuples" : [ ]
@@ -2060,300 +1008,6 @@
             "code" : "at0000.1",
             "text" : "Laboratory specimen collection tracking",
             "description" : "A simple health-related service or activity delivered by a clinician, organisation or agency."
-          },
-          "at0000" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "Service",
-            "description" : "A simple health-related service or activity delivered by a clinician, organisation or agency."
-          },
-          "at0001" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0002" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Service planned",
-            "description" : "Service request to healthcare provider is planned."
-          },
-          "at0003" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "Service scheduled",
-            "description" : "An appointment for the service has been made."
-          },
-          "at0004" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0004",
-            "text" : "Service carried out",
-            "description" : "The service, or a single activity in a sequence of recurring service activities, has been carried out."
-          },
-          "at0005" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0005",
-            "text" : "Service activity complete",
-            "description" : "All service activities have been completed."
-          },
-          "at0006" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0006",
-            "text" : "Service abandoned",
-            "description" : "The referral has been ceased before the service has been completed."
-          },
-          "at0008" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "Service postponed",
-            "description" : "The planned service has been postponed."
-          },
-          "at0009" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Service cancelled",
-            "description" : "The planned service has been cancelled prior to commencement."
-          },
-          "at0010" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Service suspended",
-            "description" : "The service has been suspended without completion."
-          },
-          "at0011" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Service name",
-            "description" : "Identification of the clinical service carried out.",
-            "comment" : "For example: 'Sarcoma MDT meeting' or 'Physiotherapy referral'. Coding of the specific service name with a terminology is preferred, where possible."
-          },
-          "at0012" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "Reason",
-            "description" : "Reason that the activity or care pathway step for the identified service was carried out.",
-            "comment" : "For example: the reason for the cancellation or suspension of the service. It is not necessary to record the reason for each pathway step that is expected. Rather this data element is intended to capture the reason for any divergence from a typical service provision process, such as 'Postponed' due to 'Patient had a fever', or a scheduled provision as part of a series may be 'Cancelled' due to 'Patient changed their mind'. Note: The clinical indication for triggering the service provision process may be recorded using the INSTRUCTION.service_request archetype."
-          },
-          "at0013" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "Description",
-            "description" : "Narrative description about the service, as appropriate for the pathway step."
-          },
-          "at0014" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "Service type",
-            "description" : "Type of service carried out.",
-            "comment" : "For example: 'MDT meeting' or 'Referral'"
-          },
-          "at0015" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0015",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0016" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "Requestor identifier",
-            "description" : "The local ID assigned to the order by the healthcare provider or organisation requesting the service.",
-            "comment" : "This is equivalent to Placer Identifier in FHIR."
-          },
-          "at0017" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0017",
-            "text" : "Requestor",
-            "description" : "Details about the healthcare provider or organisation requesting the service."
-          },
-          "at0018" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "Service provider identifier",
-            "description" : "The ID assigned to the order by the provider fulfilling the service.",
-            "comment" : "This is equivalent to Filler Identifier in FHIR."
-          },
-          "at0019" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "Receiver",
-            "description" : "Details about the healthcare provider or organisation receiving the service request."
-          },
-          "at0021" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Sequence",
-            "description" : "The sequence of the specified clinical service.",
-            "comment" : "Only for use in association with the 'Service delivered' pathway step. For example: record that this is the 3rd physiotherapy appointment in a planned sequence."
-          },
-          "at0023" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "Service expired",
-            "description" : "The referral has expired before the referral episode has been completed."
-          },
-          "at0025" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "Scheduled date/time",
-            "description" : "The date and/or time on which the service is intended to be performed.",
-            "comment" : "Only for use in association with the 'Service scheduled' pathway step."
-          },
-          "at0026" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "Service request sent",
-            "description" : "Request for service sent."
-          },
-          "at0027" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0027",
-            "text" : "Service detail",
-            "description" : "Structured information about the service.",
-            "comment" : "Use to capture detailed, structured information about specified aspects of the service."
-          },
-          "at0028" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Comment",
-            "description" : "Additional narrative about the activity or care pathway step not captured in other fields."
-          },
-          "at0029" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0029",
-            "text" : "Multimedia representation",
-            "description" : "Digital image, video, diagram or other media representing the service."
-          },
-          "at0031" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0031",
-            "text" : "Extension",
-            "description" : "Additional information required to capture local content or to align with other reference models/formalisms.",
-            "comment" : "For example: local information requirements or additional metadata to align with FHIR equivalents."
-          },
-          "at0032" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "Planned date/time",
-            "description" : "The estimated date and/or time on which the service is intended to be performed.",
-            "comment" : "The planned date/time can be expressed as a date/time, interval of date/time, duration or interval of duration from the time of planning, or free or coded text. Only for use in association with the 'Service planned' pathway step."
-          },
-          "at0035" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0035",
-            "text" : "Service request received",
-            "description" : "Request for service received by the service provider."
-          },
-          "at0036" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0036",
-            "text" : "Additional details",
-            "description" : "Additional structured details about the service."
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Service planned",
-            "description" : "Service request to healthcare provider is planned."
-          },
-          "at0013.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "Description",
-            "description" : "Narrative description about the service, as appropriate for the pathway step."
-          },
-          "at0025.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "Scheduled date/time",
-            "description" : "The date and/or time on which the service is intended to be performed.",
-            "comment" : "Only for use in association with the 'Service scheduled' pathway step."
-          },
-          "at0014.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "Service type",
-            "description" : "Type of service carried out.",
-            "comment" : "For example: 'MDT meeting' or 'Referral'"
-          },
-          "at0026.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "Service request sent",
-            "description" : "Request for service sent."
-          },
-          "at0016.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "Requestor identifier",
-            "description" : "The local ID assigned to the order by the healthcare provider or organisation requesting the service.",
-            "comment" : "This is equivalent to Placer Identifier in FHIR."
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Comment",
-            "description" : "Additional narrative about the activity or care pathway step not captured in other fields."
-          },
-          "at0018.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "Service provider identifier",
-            "description" : "The ID assigned to the order by the provider fulfilling the service.",
-            "comment" : "This is equivalent to Filler Identifier in FHIR."
-          },
-          "at0008.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "Service postponed",
-            "description" : "The planned service has been postponed."
-          },
-          "at0009.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Service cancelled",
-            "description" : "The planned service has been cancelled prior to commencement."
-          },
-          "at0032.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "Planned date/time",
-            "description" : "The estimated date and/or time on which the service is intended to be performed.",
-            "comment" : "The planned date/time can be expressed as a date/time, interval of date/time, duration or interval of duration from the time of planning, or free or coded text. Only for use in association with the 'Service planned' pathway step."
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Sequence",
-            "description" : "The sequence of the specified clinical service.",
-            "comment" : "Only for use in association with the 'Service delivered' pathway step. For example: record that this is the 3rd physiotherapy appointment in a planned sequence."
-          },
-          "at0010.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Service suspended",
-            "description" : "The service has been suspended without completion."
-          },
-          "at0023.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "Service expired",
-            "description" : "The referral has expired before the referral episode has been completed."
-          },
-          "at0011.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Service name",
-            "description" : "Identification of the clinical service carried out.",
-            "comment" : "For example: 'Sarcoma MDT meeting' or 'Physiotherapy referral'. Coding of the specific service name with a terminology is preferred, where possible."
-          },
-          "at0012.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "Reason",
-            "description" : "Reason that the activity or care pathway step for the identified service was carried out.",
-            "comment" : "For example: the reason for the cancellation or suspension of the service. It is not necessary to record the reason for each pathway step that is expected. Rather this data element is intended to capture the reason for any divergence from a typical service provision process, such as 'Postponed' due to 'Patient had a fever', or a scheduled provision as part of a series may be 'Cancelled' due to 'Patient changed their mind'. Note: The clinical indication for triggering the service provision process may be recorded using the INSTRUCTION.service_request archetype."
           }
         },
         "pt-br" : {
@@ -2362,300 +1016,6 @@
             "code" : "at0000",
             "text" : "Serviço (2)",
             "description" : "*A health-related service or activity delivered by a clinician, organisation or agency. (en)"
-          },
-          "at0000" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "Serviço",
-            "description" : "*A health-related service or activity delivered by a clinician, organisation or agency. (en)"
-          },
-          "at0001" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0002" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Serviço planejado",
-            "description" : "A solicitação de serviço para o provedor de serviços de saúde está planejada."
-          },
-          "at0003" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "Serviço agendado",
-            "description" : "*An appointment for the service has been made. (en)"
-          },
-          "at0004" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0004",
-            "text" : "Serviço prestado",
-            "description" : "*The service, or a subactivity in a multicomponent service, has been delivered. (en)"
-          },
-          "at0005" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0005",
-            "text" : "Atividade de serviço concluída",
-            "description" : "Todas as atividades de serviço foram concluídas."
-          },
-          "at0006" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0006",
-            "text" : "Serviço abandonado",
-            "description" : "O encaminhamento foi encerrado antes que o serviço estivesse concluído."
-          },
-          "at0008" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "Serviço adiado",
-            "description" : "O serviço planejado foi adiado."
-          },
-          "at0009" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Serviço cancelado",
-            "description" : "O serviço planejado foi cancelado antes do início."
-          },
-          "at0010" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Serviço suspenso",
-            "description" : "O serviço foi suspenso sem conclusão."
-          },
-          "at0011" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Nome do serviço",
-            "description" : "*Identification of the clinical service carried out. (en)",
-            "comment" : "*For example: 'Sarcoma MDT meeting' or 'Physiotherapy referral'. Coding of the specific service name with a terminology is preferred, where possible. (en)"
-          },
-          "at0012" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "Razão",
-            "description" : "Motivo pelo qual a atividade ou a etapa do caminho do cuidado para o serviço identificado foi realizada.\r\n\r\n",
-            "comment" : "*For example: the reason for the cancellation or suspension of the service. It is not necessary to record the reason for each pathway step that is expected. Rather this data element is intended to capture the reason for any divergence from a typical service provision process, such as 'Postponed' due to 'Patient had a fever', or a scheduled provision as part of a series may be 'Cancelled' due to 'Patient changed their mind'. Note: The clinical indication for triggering the service provision process may be recorded using the INSTRUCTION.service_request archetype. (en)"
-          },
-          "at0013" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "Descrição",
-            "description" : "Descrição narrativa sobre o serviço, conforme apropriado para a etapa do percurso."
-          },
-          "at0014" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "Tipo do serviço",
-            "description" : "*Type of service carried out. (en)",
-            "comment" : "*For example: 'MDT meeting' or 'Referral' (en)"
-          },
-          "at0015" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0015",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0016" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "Identificador do solicitante",
-            "description" : "*The local ID assigned to the order by the healthcare provider or organisation requesting the service. (en)",
-            "comment" : "*This is equivalent to Placer Identifier in FHIR. (en)"
-          },
-          "at0017" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0017",
-            "text" : "Solicitante",
-            "description" : "Detalhes sobre o prestador de cuidados de saúde ou organização que solicita o serviço."
-          },
-          "at0018" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "*Service provider identifier (en)",
-            "description" : "*The ID assigned to the order by the provider fulfilling the service. (en)",
-            "comment" : "*This is equivalent to Filler Identifier in FHIR. (en)"
-          },
-          "at0019" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "Receptor",
-            "description" : "*Details about the healthcare provider or organisation receiving the service request. (en)"
-          },
-          "at0021" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Sequência",
-            "description" : "A sequência do serviço clínico especificado.",
-            "comment" : "Apenas para uso em associação com a etapa 'Serviço entregue'. Por exemplo: registre que esta é a terceira consulta de fisioterapia em uma seqüência planejada."
-          },
-          "at0023" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "Serviço expirado",
-            "description" : "O encaminhamento expirou antes do episódio de encaminhamento ter sido concluído."
-          },
-          "at0025" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "Data/hora agendada",
-            "description" : "A data e/ou hora em que o serviço deve ser executado.",
-            "comment" : "Apenas para uso em associação com a etapa 'Serviço agendado'."
-          },
-          "at0026" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "Solicitação de serviço enviada",
-            "description" : "Solicitação de serviço enviada."
-          },
-          "at0027" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0027",
-            "text" : "Detalhes do serviço",
-            "description" : "Informações estruturadas sobre o serviço.",
-            "comment" : "Use para capturar informações detalhadas e estruturadas sobre aspectos específicos do serviço."
-          },
-          "at0028" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Comentário",
-            "description" : "Narrativa adicional sobre a atividade ou o caminho da assistência não capturado em outros campos."
-          },
-          "at0029" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0029",
-            "text" : "*Multimedia representation (en)",
-            "description" : "*Digital image, video, diagram or other media representing the service. (en)"
-          },
-          "at0031" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0031",
-            "text" : "*Extension (en)",
-            "description" : "*Additional information required to capture local content or to align with other reference models/formalisms. (en)",
-            "comment" : "*For example: local information requirements or additional metadata to align with FHIR equivalents. (en)"
-          },
-          "at0032" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "*Planned date/time (en)",
-            "description" : "*The estimated date and/or time on which the service is intended to be performed. (en)",
-            "comment" : "*The planned date/time can be expressed as a date/time, interval of date/time, duration or interval of duration from the time of planning, or free or coded text. Only for use in association with the 'Service planned' pathway step. (en)"
-          },
-          "at0035" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0035",
-            "text" : "*Service request received (en)",
-            "description" : "*Request for service received by the service provider. (en)"
-          },
-          "at0036" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0036",
-            "text" : "*Additional details (en)",
-            "description" : "*Additional structured details about the service. (en)"
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Serviço planejado",
-            "description" : "A solicitação de serviço para o provedor de serviços de saúde está planejada."
-          },
-          "at0013.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "Descrição",
-            "description" : "Descrição narrativa sobre o serviço, conforme apropriado para a etapa do percurso."
-          },
-          "at0025.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "Data/hora agendada",
-            "description" : "A data e/ou hora em que o serviço deve ser executado.",
-            "comment" : "Apenas para uso em associação com a etapa 'Serviço agendado'."
-          },
-          "at0014.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "Tipo do serviço",
-            "description" : "*Type of service carried out. (en)",
-            "comment" : "*For example: 'MDT meeting' or 'Referral' (en)"
-          },
-          "at0026.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "Solicitação de serviço enviada",
-            "description" : "Solicitação de serviço enviada."
-          },
-          "at0016.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "Identificador do solicitante",
-            "description" : "*The local ID assigned to the order by the healthcare provider or organisation requesting the service. (en)",
-            "comment" : "*This is equivalent to Placer Identifier in FHIR. (en)"
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Comentário",
-            "description" : "Narrativa adicional sobre a atividade ou o caminho da assistência não capturado em outros campos."
-          },
-          "at0018.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "*Service provider identifier (en)",
-            "description" : "*The ID assigned to the order by the provider fulfilling the service. (en)",
-            "comment" : "*This is equivalent to Filler Identifier in FHIR. (en)"
-          },
-          "at0008.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "Serviço adiado",
-            "description" : "O serviço planejado foi adiado."
-          },
-          "at0009.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Serviço cancelado",
-            "description" : "O serviço planejado foi cancelado antes do início."
-          },
-          "at0032.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "*Planned date/time (en)",
-            "description" : "*The estimated date and/or time on which the service is intended to be performed. (en)",
-            "comment" : "*The planned date/time can be expressed as a date/time, interval of date/time, duration or interval of duration from the time of planning, or free or coded text. Only for use in association with the 'Service planned' pathway step. (en)"
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Sequência",
-            "description" : "A sequência do serviço clínico especificado.",
-            "comment" : "Apenas para uso em associação com a etapa 'Serviço entregue'. Por exemplo: registre que esta é a terceira consulta de fisioterapia em uma seqüência planejada."
-          },
-          "at0010.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Serviço suspenso",
-            "description" : "O serviço foi suspenso sem conclusão."
-          },
-          "at0023.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "Serviço expirado",
-            "description" : "O encaminhamento expirou antes do episódio de encaminhamento ter sido concluído."
-          },
-          "at0011.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Nome do serviço",
-            "description" : "*Identification of the clinical service carried out. (en)",
-            "comment" : "*For example: 'Sarcoma MDT meeting' or 'Physiotherapy referral'. Coding of the specific service name with a terminology is preferred, where possible. (en)"
-          },
-          "at0012.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "Razão",
-            "description" : "Motivo pelo qual a atividade ou a etapa do caminho do cuidado para o serviço identificado foi realizada.\r\n\r\n",
-            "comment" : "*For example: the reason for the cancellation or suspension of the service. It is not necessary to record the reason for each pathway step that is expected. Rather this data element is intended to capture the reason for any divergence from a typical service provision process, such as 'Postponed' due to 'Patient had a fever', or a scheduled provision as part of a series may be 'Cancelled' due to 'Patient changed their mind'. Note: The clinical indication for triggering the service provision process may be recorded using the INSTRUCTION.service_request archetype. (en)"
           }
         },
         "de" : {
@@ -2664,300 +1024,6 @@
             "code" : "at0000",
             "text" : "Dienstleistung (2)",
             "description" : "Eine einfache gesundheitsbezogene Dienstleistung oder Aktivität, die von einem Kliniker, einer Organisation oder einer Behörde bereitgestellt wird."
-          },
-          "at0000" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "Dienstleistung",
-            "description" : "Eine einfache gesundheitsbezogene Dienstleistung oder Aktivität, die von einem Kliniker, einer Organisation oder einer Behörde bereitgestellt wird."
-          },
-          "at0001" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0002" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Dienstleistung geplant",
-            "description" : "Eine Dienstleistungsanforderung an den Gesundheitsdienstleister ist geplant."
-          },
-          "at0003" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "Dienstleistung angesetzt",
-            "description" : "Ein Termin für die Dienstleistung wurde vereinbart."
-          },
-          "at0004" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0004",
-            "text" : "Dienstleistung erbracht",
-            "description" : "Die Dienstleistung oder eine Teilaktivität in einer mehrkomponentigen Dienstleistung wurde durchgeführt."
-          },
-          "at0005" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0005",
-            "text" : "Dienstleistung abgeschlossen",
-            "description" : "Alle Dienstleistungsaktivitäten wurden abgeschlossen."
-          },
-          "at0006" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0006",
-            "text" : "Dienstleistung eingestellt",
-            "description" : "Die Überweisung wurde vor Abschluss der Dienstleistung beendet."
-          },
-          "at0008" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "Dienstleistung verschoben",
-            "description" : "Die geplante Dienstleistung wurde verschoben."
-          },
-          "at0009" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Dienstleistung storniert",
-            "description" : "Die geplante Dienstleistung wurde vor ihrem Beginn storniert."
-          },
-          "at0010" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Dienstleistung ausgesetzt",
-            "description" : "Die Dienstleistung wurde ohne Fertigstellung ausgesetzt."
-          },
-          "at0011" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Name der Dienstleistung",
-            "description" : "Identifikation der erbrachten klinischen Leistung.",
-            "comment" : "Beispiel: \"Sarkom-MDT-Meeting\" oder \"Physiotherapie-Überweisung\". Die Kodierung des spezifischen Namens der Dienstleistung mit einer Terminologie ist, wo möglich, bevorzugt."
-          },
-          "at0012" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "Grund",
-            "description" : "Grund, warum die Aktivität oder der Pfadschritt für die identifizierte Dienstleistung durchgeführt wurde.",
-            "comment" : "Beispiel: Der Grund für die Stornierung oder Unterbrechung der Dienstleistung. Es ist nicht erforderlich, den Grund für jeden erwarteten Pfadschritt aufzuzeichnen. Vielmehr soll dieses Datenelement den Grund für jede Abweichung vom typischen Servicebereitstellungsprozess erfassen, wie z.B. \"Verschoben\" aufgrund von \"Patient hatte Fieber\", oder eine geplante Bereitstellung als Teil einer Serie kann \"Storniert\" werden, aufgrund von \"Patient hat seine Meinung geändert\". Hinweis: Die klinische Indikation zur Auslösung des Bereitstellungsprozesses der Dienstleistung kann mithilfe des INSTRUCTION.service_request Archetyps aufgezeichnet werden."
-          },
-          "at0013" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "Beschreibung",
-            "description" : "Beschreibung der Dienstleistung entsprechend dem jeweiligen Schritt im Pfad."
-          },
-          "at0014" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "Art der Dienstleistung",
-            "description" : "Art der durchgeführten Dienstleistung.",
-            "comment" : "Beispiel: \"MDT-Meeting\" oder \"Überweisung\"."
-          },
-          "at0015" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0015",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0016" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "Anforderer ID",
-            "description" : "Die lokale ID, die der Anforderung vom Gesundheitsdienstleister oder der Organisation zugewiesen wurde, die den Service anfordert.",
-            "comment" : "Dies entspricht dem \"Placer Identifier\" in FHIR."
-          },
-          "at0017" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0017",
-            "text" : "Antragsteller",
-            "description" : "Angaben über den Gesundheitsdienstleister oder die Organisation, die die Dienstleistung anfordert."
-          },
-          "at0018" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "Service Provider Identifier",
-            "description" : "Die ID, die dem Auftrag vom Dienstleister zugewiesen wird, der die Dienstleistung erfüllt.",
-            "comment" : "Dies entspricht dem \"Filler Identifier\" in FHIR."
-          },
-          "at0019" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "Empfänger",
-            "description" : "Details über den Gesundheitsdienstleister oder die Organisation, die den Dienstleistungsantrag erhalten hat."
-          },
-          "at0021" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Abfolge",
-            "description" : "Die Reihenfolge der angegebenen klinischen Dienstleistung.",
-            "comment" : "Nur in Verbindung mit \"Dienstleistung erbracht\" verwenden. Zum Beispiel: Aufzeichnung, dass es sich um den 3. Physiotherapietermin einer geplanten Abfolge handelt."
-          },
-          "at0023" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "Dienstleistung abgelaufen",
-            "description" : "Die Überweisung ist abgelaufen, bevor der Überweisungs-Zeitraum beendet war."
-          },
-          "at0025" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "Angesetztes Datum/angesetzte Uhrzeit",
-            "description" : "Das Datum und/oder die Uhrzeit, zu der die Dienstleistung durchgeführt werden soll.",
-            "comment" : "Nur zusammen mit dem Schritt \"Dienstleistung angesetzt\" verwenden."
-          },
-          "at0026" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "Dienstleistungsanforderung versendet",
-            "description" : "Dienstleistungsanforderung an den Gesundheitsdienstleister ist versendet."
-          },
-          "at0027" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0027",
-            "text" : "Dienstleistungsdetails",
-            "description" : "Strukturierte Informationen über die Dienstleistung.",
-            "comment" : "Verwenden um ausführliche, strukturierte Informationen über spezielle Aspekte der Dienstleistung festzuhalten."
-          },
-          "at0028" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Kommentar",
-            "description" : "Zusätzliche Beschreibung über die Aktivität oder den Pfadschritt, die in anderen Feldern nicht erfasst wurde."
-          },
-          "at0029" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0029",
-            "text" : "Multimediale Darstellung",
-            "description" : "Digitales Bild, Video, Diagramm oder andere Medien, die die Dienstleistung darstellen."
-          },
-          "at0031" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0031",
-            "text" : "Erweiterung",
-            "description" : "Zusätzliche Informationen, die zur Erfassung lokaler Inhalte oder zur Anpassung an andere Referenzmodelle/Formalismen erforderlich sind.",
-            "comment" : "Zum Beispiel: Lokale Informationsanforderungen oder zusätzliche Metadaten, um Verknüpfungen mit FHIR herzustellen."
-          },
-          "at0032" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "Geplantes Datum/geplante Uhrzeit",
-            "description" : "Das geschätzte Datum und/oder die geschätzte Uhrzeit, zu der die Dienstleistung durchgeführt werden soll.",
-            "comment" : "Das geplante Datum/Uhrzeit kann als Datum/Uhrzeit, Intervall von Datum/Uhrzeit, Dauer oder Intervall von Dauer ab dem Zeitpunkt der Planung oder als freier oder codierter Text ausgedrückt werden. Nur in Verbindung mit dem Schritt \"Dienstleistung geplant\" zu verwenden."
-          },
-          "at0035" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0035",
-            "text" : "Dienstleistungsanforderung erhalten",
-            "description" : "Anfrage für eine Dienstleistung wurde vom Gesundheitsdienstleister erhalten."
-          },
-          "at0036" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0036",
-            "text" : "Zusätzliche Angaben",
-            "description" : "Zusätzliche strukturierte Details zur Dienstleistung."
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Dienstleistung geplant",
-            "description" : "Eine Dienstleistungsanforderung an den Gesundheitsdienstleister ist geplant."
-          },
-          "at0013.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "Beschreibung",
-            "description" : "Beschreibung der Dienstleistung entsprechend dem jeweiligen Schritt im Pfad."
-          },
-          "at0025.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "Angesetztes Datum/angesetzte Uhrzeit",
-            "description" : "Das Datum und/oder die Uhrzeit, zu der die Dienstleistung durchgeführt werden soll.",
-            "comment" : "Nur zusammen mit dem Schritt \"Dienstleistung angesetzt\" verwenden."
-          },
-          "at0014.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "Art der Dienstleistung",
-            "description" : "Art der durchgeführten Dienstleistung.",
-            "comment" : "Beispiel: \"MDT-Meeting\" oder \"Überweisung\"."
-          },
-          "at0026.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "Dienstleistungsanforderung versendet",
-            "description" : "Dienstleistungsanforderung an den Gesundheitsdienstleister ist versendet."
-          },
-          "at0016.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "Anforderer ID",
-            "description" : "Die lokale ID, die der Anforderung vom Gesundheitsdienstleister oder der Organisation zugewiesen wurde, die den Service anfordert.",
-            "comment" : "Dies entspricht dem \"Placer Identifier\" in FHIR."
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Kommentar",
-            "description" : "Zusätzliche Beschreibung über die Aktivität oder den Pfadschritt, die in anderen Feldern nicht erfasst wurde."
-          },
-          "at0018.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "Service Provider Identifier",
-            "description" : "Die ID, die dem Auftrag vom Dienstleister zugewiesen wird, der die Dienstleistung erfüllt.",
-            "comment" : "Dies entspricht dem \"Filler Identifier\" in FHIR."
-          },
-          "at0008.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "Dienstleistung verschoben",
-            "description" : "Die geplante Dienstleistung wurde verschoben."
-          },
-          "at0009.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Dienstleistung storniert",
-            "description" : "Die geplante Dienstleistung wurde vor ihrem Beginn storniert."
-          },
-          "at0032.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "Geplantes Datum/geplante Uhrzeit",
-            "description" : "Das geschätzte Datum und/oder die geschätzte Uhrzeit, zu der die Dienstleistung durchgeführt werden soll.",
-            "comment" : "Das geplante Datum/Uhrzeit kann als Datum/Uhrzeit, Intervall von Datum/Uhrzeit, Dauer oder Intervall von Dauer ab dem Zeitpunkt der Planung oder als freier oder codierter Text ausgedrückt werden. Nur in Verbindung mit dem Schritt \"Dienstleistung geplant\" zu verwenden."
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Abfolge",
-            "description" : "Die Reihenfolge der angegebenen klinischen Dienstleistung.",
-            "comment" : "Nur in Verbindung mit \"Dienstleistung erbracht\" verwenden. Zum Beispiel: Aufzeichnung, dass es sich um den 3. Physiotherapietermin einer geplanten Abfolge handelt."
-          },
-          "at0010.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Dienstleistung ausgesetzt",
-            "description" : "Die Dienstleistung wurde ohne Fertigstellung ausgesetzt."
-          },
-          "at0023.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "Dienstleistung abgelaufen",
-            "description" : "Die Überweisung ist abgelaufen, bevor der Überweisungs-Zeitraum beendet war."
-          },
-          "at0011.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Name der Dienstleistung",
-            "description" : "Identifikation der erbrachten klinischen Leistung.",
-            "comment" : "Beispiel: \"Sarkom-MDT-Meeting\" oder \"Physiotherapie-Überweisung\". Die Kodierung des spezifischen Namens der Dienstleistung mit einer Terminologie ist, wo möglich, bevorzugt."
-          },
-          "at0012.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "Grund",
-            "description" : "Grund, warum die Aktivität oder der Pfadschritt für die identifizierte Dienstleistung durchgeführt wurde.",
-            "comment" : "Beispiel: Der Grund für die Stornierung oder Unterbrechung der Dienstleistung. Es ist nicht erforderlich, den Grund für jeden erwarteten Pfadschritt aufzuzeichnen. Vielmehr soll dieses Datenelement den Grund für jede Abweichung vom typischen Servicebereitstellungsprozess erfassen, wie z.B. \"Verschoben\" aufgrund von \"Patient hatte Fieber\", oder eine geplante Bereitstellung als Teil einer Serie kann \"Storniert\" werden, aufgrund von \"Patient hat seine Meinung geändert\". Hinweis: Die klinische Indikation zur Auslösung des Bereitstellungsprozesses der Dienstleistung kann mithilfe des INSTRUCTION.service_request Archetyps aufgezeichnet werden."
           }
         },
         "nb" : {
@@ -2966,300 +1032,6 @@
             "code" : "at0000",
             "text" : "Helsetjenesteaktivitet (2)",
             "description" : "En helserelatert tjeneste eller aktivitet utført av en kliniker, organisasjon eller virksomhet."
-          },
-          "at0000" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "Helsetjenesteaktivitet",
-            "description" : "En helserelatert tjeneste eller aktivitet utført av en kliniker, organisasjon eller virksomhet."
-          },
-          "at0001" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0002" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Tjeneste planlagt",
-            "description" : "Tjenesteforespørsel er planlagt."
-          },
-          "at0003" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "Tjeneste tidfestet",
-            "description" : "Tjenesten er tidfestet, for eksempel ved timebestilling."
-          },
-          "at0004" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0004",
-            "text" : "Tjeneste utført",
-            "description" : "Helsetjenesteaktiviteten, eller én enkelt aktivitet av en serie gjentagende tjenesteaktiviteter, er utført."
-          },
-          "at0005" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0005",
-            "text" : "Tjeneste fullført",
-            "description" : "Alle aktivitetene i tjenesteforespørselen er fullført."
-          },
-          "at0006" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0006",
-            "text" : "Tjeneste avbrutt",
-            "description" : "Tjenesten har blitt avbrutt før fullføring."
-          },
-          "at0008" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "Tjeneste utsatt",
-            "description" : "Den planlagte tjenesten er utsatt."
-          },
-          "at0009" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Tjeneste avlyst",
-            "description" : "Den planlagte tjenesten har blitt avlyst før den startet."
-          },
-          "at0010" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Tjeneste midlertidig stanset",
-            "description" : "Tjenesten er suspendert/midlertidig satt på vent."
-          },
-          "at0011" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Tjenestenavn",
-            "description" : "Den kliniske tjenesten som utføres.",
-            "comment" : "For eksempel \"Sarkom MDT-møte\" eller \"Henvisning til fysioterapi\". Koding av det spesifikke tjenestenavnet med en terminologi foretrekkes, der det er mulig."
-          },
-          "at0012" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "Årsak",
-            "description" : "Begrunnelse for at aktiviteten eller prosesstrinnet for den aktuelle tjenesten ble utført.",
-            "comment" : "For eksempel årsaken til at tjenesten ble avlyst eller satt på vent. Det er ikke nødvendig å registrere en årsak for hvert prosesstrinn når forløpet går som planlagt. Dette dataelementet er ment for å kunne registrere årsaken til avvik fra et typisk forløp, som for eksempel \"Utsatt\" med årsaken \"Pasienten hadde feber\", eller \"Avlyst\" med årsaken \"Pasienten ombestemte seg\". Merk: Den kliniske indikasjonen for at tjenesten er ordinert kan registreres i arketypen INSTRUCTION.service_request (Helsetjenesteforespørsel)."
-          },
-          "at0013" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "Beskrivelse",
-            "description" : "Fritekstbeskrivelse av tjenesten, som passer for prosesstrinnet."
-          },
-          "at0014" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "Tjenestetype",
-            "description" : "Typen tjeneste som utføres.",
-            "comment" : "For eksempel \"MDT-møte\" eller \"Henvisning\"."
-          },
-          "at0015" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0015",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0016" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "Rekvisisjonsidentifikator",
-            "description" : "Den lokale IDen tilordnet rekvisisjonen av helsepersonellet eller organisasjonen som rekvirerer helsetjenesteaktiviteten.",
-            "comment" : "Dette tilsvarer \"Placer Identifier\" i FHIR."
-          },
-          "at0017" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0017",
-            "text" : "Rekvirent",
-            "description" : "Detaljer om helsepersonellet eller organisasjonen som har rekvirert helsetjenesteaktiviteten."
-          },
-          "at0018" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "Utførers identifikator",
-            "description" : "IDen tilordnet rekvisisjonen av helsepersonellet eller organisasjonen som utfører tjenesten.",
-            "comment" : "Dette tilsvarer \"Filler Identifier\" i FHIR."
-          },
-          "at0019" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "Mottaker",
-            "description" : "Detaljer om helsepersonellet eller organisasjonen som mottar helsetjenesteforespørselen."
-          },
-          "at0021" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Sekvens",
-            "description" : "Sekvensen av den kliniske tjenesten.",
-            "comment" : "Kun for bruk i forbindelse med prosesstrinnet \"Tjeneste utført\". For eksempel: angi at dette er 3. fysioterapitime i planlagt sekvens."
-          },
-          "at0023" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "Tjeneste utløpt",
-            "description" : "Tjenesteforespørselen har utløpt før tjenesten var fullført."
-          },
-          "at0025" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "Planlagt dato/tid",
-            "description" : "Dato og/eller klokkeslett tjenesten er ment å utføres på.",
-            "comment" : "Elementet skal kun brukes i forbindelse med prosesstrinnet \"Tjeneste tidfestet\"."
-          },
-          "at0026" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "Tjenesteforespørsel sendt",
-            "description" : "Tjenesteforespørsel sendt."
-          },
-          "at0027" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0027",
-            "text" : "Tjenestedetaljer",
-            "description" : "Strukturert informasjon om tjenesten.",
-            "comment" : "Bruk for å registrere detaljert, strukturert informasjon om spesifikke aspekter av tjenesten."
-          },
-          "at0028" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Kommentar",
-            "description" : "Ytterligere fritekst om helsetjenesteaktiviteten eller prosesstrinnet som ikke fanges opp i andre felt."
-          },
-          "at0029" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0029",
-            "text" : "Multimediarepresentasjon",
-            "description" : "Digitalt bilde, video, diagram eller andre media som representerer helsetjenesten."
-          },
-          "at0031" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0031",
-            "text" : "Tilleggsinformasjon",
-            "description" : "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
-            "comment" : "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR."
-          },
-          "at0032" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "Ønsket dato/tid",
-            "description" : "Den estimerte datoen og/eller tidspunktet for når tjenesten ønskes utført.",
-            "comment" : "Den ønskede dato/tiden kan uttrykkes som en dato/tid, et intervall av dato/tid, varighet eller intervall av varighet fra planleggingstidspunktet, eller fri eller kodet tekst. Elementet skal kun brukes i forbindelse med prosesstrinnet \"Tjeneste planlagt\"."
-          },
-          "at0035" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0035",
-            "text" : "Tjenesteforespørsel mottatt",
-            "description" : "Tjenesteforespørsel mottatt av tjenesteutføreren."
-          },
-          "at0036" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0036",
-            "text" : "Ytterligere detaljer",
-            "description" : "Ytterligere strukturerte detaljer om tjenesten."
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Tjeneste planlagt",
-            "description" : "Tjenesteforespørsel er planlagt."
-          },
-          "at0013.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "Beskrivelse",
-            "description" : "Fritekstbeskrivelse av tjenesten, som passer for prosesstrinnet."
-          },
-          "at0025.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "Planlagt dato/tid",
-            "description" : "Dato og/eller klokkeslett tjenesten er ment å utføres på.",
-            "comment" : "Elementet skal kun brukes i forbindelse med prosesstrinnet \"Tjeneste tidfestet\"."
-          },
-          "at0014.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "Tjenestetype",
-            "description" : "Typen tjeneste som utføres.",
-            "comment" : "For eksempel \"MDT-møte\" eller \"Henvisning\"."
-          },
-          "at0026.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "Tjenesteforespørsel sendt",
-            "description" : "Tjenesteforespørsel sendt."
-          },
-          "at0016.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "Rekvisisjonsidentifikator",
-            "description" : "Den lokale IDen tilordnet rekvisisjonen av helsepersonellet eller organisasjonen som rekvirerer helsetjenesteaktiviteten.",
-            "comment" : "Dette tilsvarer \"Placer Identifier\" i FHIR."
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Kommentar",
-            "description" : "Ytterligere fritekst om helsetjenesteaktiviteten eller prosesstrinnet som ikke fanges opp i andre felt."
-          },
-          "at0018.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "Utførers identifikator",
-            "description" : "IDen tilordnet rekvisisjonen av helsepersonellet eller organisasjonen som utfører tjenesten.",
-            "comment" : "Dette tilsvarer \"Filler Identifier\" i FHIR."
-          },
-          "at0008.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "Tjeneste utsatt",
-            "description" : "Den planlagte tjenesten er utsatt."
-          },
-          "at0009.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Tjeneste avlyst",
-            "description" : "Den planlagte tjenesten har blitt avlyst før den startet."
-          },
-          "at0032.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "Ønsket dato/tid",
-            "description" : "Den estimerte datoen og/eller tidspunktet for når tjenesten ønskes utført.",
-            "comment" : "Den ønskede dato/tiden kan uttrykkes som en dato/tid, et intervall av dato/tid, varighet eller intervall av varighet fra planleggingstidspunktet, eller fri eller kodet tekst. Elementet skal kun brukes i forbindelse med prosesstrinnet \"Tjeneste planlagt\"."
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Sekvens",
-            "description" : "Sekvensen av den kliniske tjenesten.",
-            "comment" : "Kun for bruk i forbindelse med prosesstrinnet \"Tjeneste utført\". For eksempel: angi at dette er 3. fysioterapitime i planlagt sekvens."
-          },
-          "at0010.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Tjeneste midlertidig stanset",
-            "description" : "Tjenesten er suspendert/midlertidig satt på vent."
-          },
-          "at0023.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "Tjeneste utløpt",
-            "description" : "Tjenesteforespørselen har utløpt før tjenesten var fullført."
-          },
-          "at0011.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Tjenestenavn",
-            "description" : "Den kliniske tjenesten som utføres.",
-            "comment" : "For eksempel \"Sarkom MDT-møte\" eller \"Henvisning til fysioterapi\". Koding av det spesifikke tjenestenavnet med en terminologi foretrekkes, der det er mulig."
-          },
-          "at0012.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "Årsak",
-            "description" : "Begrunnelse for at aktiviteten eller prosesstrinnet for den aktuelle tjenesten ble utført.",
-            "comment" : "For eksempel årsaken til at tjenesten ble avlyst eller satt på vent. Det er ikke nødvendig å registrere en årsak for hvert prosesstrinn når forløpet går som planlagt. Dette dataelementet er ment for å kunne registrere årsaken til avvik fra et typisk forløp, som for eksempel \"Utsatt\" med årsaken \"Pasienten hadde feber\", eller \"Avlyst\" med årsaken \"Pasienten ombestemte seg\". Merk: Den kliniske indikasjonen for at tjenesten er ordinert kan registreres i arketypen INSTRUCTION.service_request (Helsetjenesteforespørsel)."
           }
         },
         "nl" : {
@@ -3268,300 +1040,6 @@
             "code" : "at0000",
             "text" : "Dienst (2)",
             "description" : "Een eenvoudige gezondheidsgerelateerde dienst of activiteit geleverd door een arts, organisatie of instantie."
-          },
-          "at0000" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "Dienst",
-            "description" : "Een eenvoudige gezondheidsgerelateerde dienst of activiteit geleverd door een arts, organisatie of instantie."
-          },
-          "at0001" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0002" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Dienst gepland",
-            "description" : "Dienstverzoek aan zorgverlener is gepland."
-          },
-          "at0003" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "Dienstafspraak gemaakt",
-            "description" : "Een afspraak voor het uitvoeren van de dienst is gemaakt."
-          },
-          "at0004" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0004",
-            "text" : "Dienst geleverd",
-            "description" : "De service, of een enkele activiteit in een reeks terugkerende serviceactiviteiten, is uitgevoerd."
-          },
-          "at0005" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0005",
-            "text" : "Dienstenactiviteit voltooid",
-            "description" : "Alle diensten zijn voltooid."
-          },
-          "at0006" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0006",
-            "text" : "Dienst stopgezet",
-            "description" : "De verwijzing is stopgezet voordat de dienst is voltooid."
-          },
-          "at0008" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "Dienst uitgesteld",
-            "description" : "De geplande dienst is uitgesteld."
-          },
-          "at0009" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Dienst geannuleerd",
-            "description" : "De geplande dienst is voor de aanvang geannuleerd."
-          },
-          "at0010" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Dienst opgeschort",
-            "description" : "De dienst is opgeschort zonder voltooiing."
-          },
-          "at0011" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Naam van de dienst",
-            "description" : "Identificatie van de uitgevoerde klinische dienst.",
-            "comment" : "Bijvoorbeeld: 'Fysiotherapie verwijzing'. Waar mogelijk wordt de voorkeur gegeven aan het coderen van de specifieke servicenaam met een terminologie."
-          },
-          "at0012" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "Reden",
-            "description" : "Reden dat de activiteit of zorgpadstap voor de geïdentificeerde dienst is uitgevoerd.",
-            "comment" : "Bijvoorbeeld: de reden voor de annulering of opschorting van de dienst. Het is niet nodig om de reden vast te leggen voor elke stap in het traject dat verwacht wordt. Dit gegevenselement is eerder bedoeld om de reden vast te leggen voor elke afwijking van een typisch dienstverleningsproces, zoals 'Uitgesteld' vanwege 'De patiënt had koorts', of een geplande voorziening als onderdeel van een reeks kan 'Geannuleerd' zijn vanwege 'De patiënt is van gedachten veranderd'. NB: De klinische indicatie voor het triggeren van het dienstverleningsproces kan worden vastgelegd met behulp van het archetype INSTRUCTION.service_request."
-          },
-          "at0013" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "Beschrijving",
-            "description" : "Verhalende beschrijving over de dienst, zoals passend bij de stap van het traject."
-          },
-          "at0014" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "Type dienst",
-            "description" : "Type dienst die is uitgevoerd.",
-            "comment" : "Bijvoorbeeld: \"Verwijzing\"."
-          },
-          "at0015" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0015",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0016" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "Identificatiecode aanvrager",
-            "description" : "De lokale ID die aan de opdracht is toegewezen door de zorgverlener of organisatie die de dienst aanvraagt.",
-            "comment" : "Dit is gelijkwaardig aan Placer Identifier in FHIR."
-          },
-          "at0017" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0017",
-            "text" : "Aanvrager",
-            "description" : "Gegevens over de zorgverlener of organisatie die de dienst aanvraagt."
-          },
-          "at0018" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "Identificatiecode serviceprovider",
-            "description" : "Het ID dat aan de bestelling is toegewezen door de dienstverlener die de dienst uitvoert.",
-            "comment" : "Dit is gelijkwaardig aan Filler Identifier in FHIR."
-          },
-          "at0019" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "Ontvanger",
-            "description" : "Gegevens over de zorgverlener of organisatie die de dienstaanvraag ontvangt."
-          },
-          "at0021" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Volgorde",
-            "description" : "De volgorde van de gespecificeerde klinische dienst.",
-            "comment" : "Alleen te gebruiken in combinatie met de stap \"Dienst geleverd\". Bijvoorbeeld: Registreer dat dit de 3de fysiotherapie afspraak is in een geplande reeks."
-          },
-          "at0023" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "Dienst verlopen",
-            "description" : "De verwijzing is verlopen voordat de verwijzingsepisode is afgerond."
-          },
-          "at0025" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "Geplande datum/tijd",
-            "description" : "De datum en/of het tijdstip waarop de dienst zal worden verricht.",
-            "comment" : "Alleen te gebruiken in combinatie met de stap \"Dienstafspraak gemaakt\"."
-          },
-          "at0026" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "Dienstverzoek verzonden",
-            "description" : "Verzoek om dienst verstuurd."
-          },
-          "at0027" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0027",
-            "text" : "Details over dienst",
-            "description" : "Gestructureerde informatie over de dienst.",
-            "comment" : "Voor het vastleggen van gedetailleerde, gestructureerde informatie over specifieke aspecten van de dienst."
-          },
-          "at0028" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Opmerking",
-            "description" : "Aanvullende informatie over de activiteit of zorgtrajectstap die niet in andere velden is opgenomen."
-          },
-          "at0029" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0029",
-            "text" : "Multimedia-representatie",
-            "description" : "Digitale afbeelding, video, diagram of andere media die de service weergeven."
-          },
-          "at0031" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0031",
-            "text" : "Uitbreiding",
-            "description" : "Aanvullende informatie die nodig is om lokale inhoud vast te leggen of om aan te sluiten bij andere referentiemodellen/formaliseringen.",
-            "comment" : "Bijvoorbeeld: lokale informatievereisten of aanvullende metadata om aan te sluiten bij FHIR-equivalenten."
-          },
-          "at0032" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "Geplande datum/tijd",
-            "description" : "De geschatte datum en/of tijd waarop de dienst zal worden uitgevoerd.",
-            "comment" : "De geplande datum/tijd kan worden uitgedrukt als een datum/tijd, datum/tijd interval, duur of interval van duur vanaf het moment van planning, of vrije of gecodeerde tekst. Alleen te gebruiken in combinatie met de stap \"Dienst gepland\"."
-          },
-          "at0035" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0035",
-            "text" : "Dienstverzoek ontvangen",
-            "description" : "Verzoek om dienst ontvangen door de uitvoerder."
-          },
-          "at0036" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0036",
-            "text" : "Extra details",
-            "description" : "Extra gestructureerde details over de service."
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Dienst gepland",
-            "description" : "Dienstverzoek aan zorgverlener is gepland."
-          },
-          "at0013.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "Beschrijving",
-            "description" : "Verhalende beschrijving over de dienst, zoals passend bij de stap van het traject."
-          },
-          "at0025.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "Geplande datum/tijd",
-            "description" : "De datum en/of het tijdstip waarop de dienst zal worden verricht.",
-            "comment" : "Alleen te gebruiken in combinatie met de stap \"Dienstafspraak gemaakt\"."
-          },
-          "at0014.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "Type dienst",
-            "description" : "Type dienst die is uitgevoerd.",
-            "comment" : "Bijvoorbeeld: \"Verwijzing\"."
-          },
-          "at0026.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "Dienstverzoek verzonden",
-            "description" : "Verzoek om dienst verstuurd."
-          },
-          "at0016.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "Identificatiecode aanvrager",
-            "description" : "De lokale ID die aan de opdracht is toegewezen door de zorgverlener of organisatie die de dienst aanvraagt.",
-            "comment" : "Dit is gelijkwaardig aan Placer Identifier in FHIR."
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Opmerking",
-            "description" : "Aanvullende informatie over de activiteit of zorgtrajectstap die niet in andere velden is opgenomen."
-          },
-          "at0018.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "Identificatiecode serviceprovider",
-            "description" : "Het ID dat aan de bestelling is toegewezen door de dienstverlener die de dienst uitvoert.",
-            "comment" : "Dit is gelijkwaardig aan Filler Identifier in FHIR."
-          },
-          "at0008.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "Dienst uitgesteld",
-            "description" : "De geplande dienst is uitgesteld."
-          },
-          "at0009.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "Dienst geannuleerd",
-            "description" : "De geplande dienst is voor de aanvang geannuleerd."
-          },
-          "at0032.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "Geplande datum/tijd",
-            "description" : "De geschatte datum en/of tijd waarop de dienst zal worden uitgevoerd.",
-            "comment" : "De geplande datum/tijd kan worden uitgedrukt als een datum/tijd, datum/tijd interval, duur of interval van duur vanaf het moment van planning, of vrije of gecodeerde tekst. Alleen te gebruiken in combinatie met de stap \"Dienst gepland\"."
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Volgorde",
-            "description" : "De volgorde van de gespecificeerde klinische dienst.",
-            "comment" : "Alleen te gebruiken in combinatie met de stap \"Dienst geleverd\". Bijvoorbeeld: Registreer dat dit de 3de fysiotherapie afspraak is in een geplande reeks."
-          },
-          "at0010.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "Dienst opgeschort",
-            "description" : "De dienst is opgeschort zonder voltooiing."
-          },
-          "at0023.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "Dienst verlopen",
-            "description" : "De verwijzing is verlopen voordat de verwijzingsepisode is afgerond."
-          },
-          "at0011.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "Naam van de dienst",
-            "description" : "Identificatie van de uitgevoerde klinische dienst.",
-            "comment" : "Bijvoorbeeld: 'Fysiotherapie verwijzing'. Waar mogelijk wordt de voorkeur gegeven aan het coderen van de specifieke servicenaam met een terminologie."
-          },
-          "at0012.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "Reden",
-            "description" : "Reden dat de activiteit of zorgpadstap voor de geïdentificeerde dienst is uitgevoerd.",
-            "comment" : "Bijvoorbeeld: de reden voor de annulering of opschorting van de dienst. Het is niet nodig om de reden vast te leggen voor elke stap in het traject dat verwacht wordt. Dit gegevenselement is eerder bedoeld om de reden vast te leggen voor elke afwijking van een typisch dienstverleningsproces, zoals 'Uitgesteld' vanwege 'De patiënt had koorts', of een geplande voorziening als onderdeel van een reeks kan 'Geannuleerd' zijn vanwege 'De patiënt is van gedachten veranderd'. NB: De klinische indicatie voor het triggeren van het dienstverleningsproces kan worden vastgelegd met behulp van het archetype INSTRUCTION.service_request."
           }
         },
         "zh-cn" : {
@@ -3570,300 +1048,6 @@
             "code" : "at0000",
             "text" : "服务 (2)",
             "description" : "临床医务人员、组织机构或代理机构/服务机构所提供的，简单的，与健康相关的服务或活动。"
-          },
-          "at0000" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "服务",
-            "description" : "临床医务人员、组织机构或代理机构/服务机构所提供的，简单的，与健康相关的服务或活动。"
-          },
-          "at0001" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0002" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "服务已编制计划",
-            "description" : "目前已经为针对健康医疗服务提供者提出的服务请求编制了计划。"
-          },
-          "at0003" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "服务已排程",
-            "description" : "目前已经为此项服务安排了预约。"
-          },
-          "at0004" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0004",
-            "text" : "服务已执行",
-            "description" : "目前已经开展/执行此项服务（或一系列定期重复服务之中的某次单项服务）。"
-          },
-          "at0005" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0005",
-            "text" : "服务活动已完成",
-            "description" : "所有的服务活动目前均已完成。"
-          },
-          "at0006" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0006",
-            "text" : "服务已终止",
-            "description" : "在完成此项服务之前已停止了相应的转诊介绍。"
-          },
-          "at0008" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "服务已延期",
-            "description" : "所计划的服务已推迟。"
-          },
-          "at0009" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "服务已取消",
-            "description" : "所计划的服务在开始前已被取消。"
-          },
-          "at0010" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "服务已暂停",
-            "description" : "目前已经中止了此项尚未完成的服务。"
-          },
-          "at0011" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "服务名称",
-            "description" : "对所执行临床服务的标识。",
-            "comment" : "例如：“肉瘤多学科团队（MDT）会诊” 或 “物理治疗转诊”。尽可能优先采用指定的术语标准对具体的服务名称加以编码。"
-          },
-          "at0012" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "原因",
-            "description" : "关于当时开展/执行针对所标识服务的活动或诊疗/照护服务路径步骤的原因。",
-            "comment" : "例如：关于取消或暂停此项服务的原因。并不一定要为预期的每个路径步骤记录相应的原因。本数据元旨在记录偏离典型服务提供流程的原因，例如：因 “患者发烧” 导致服务 “延期”，或系列服务之中的某次已排程的服务因 “患者改变主意” 而 遭到“取消”。注：可以利用指令类服务请求原始型（INSTRUCTION.service_request）来记录触发服务提供流程的临床适应证/指征。"
-          },
-          "at0013" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "描述",
-            "description" : "适合于相应路径步骤的，关于此项服务的叙述性说明。"
-          },
-          "at0014" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "服务类型",
-            "description" : "所执行服务的类型。",
-            "comment" : "例如：“多学科团队（MDT）会诊” 或 “转诊”。"
-          },
-          "at0015" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0015",
-            "text" : "Tree",
-            "description" : "@ internal @"
-          },
-          "at0016" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "请求方标识符",
-            "description" : "请求此项服务的健康医疗服务提供者或机构为其医嘱所分配的本地标识符。",
-            "comment" : "该标识符等同于健康医疗服务互操作型资源规范（FHIR）之中的 “申请方/委托方标识符”（Placer Identifier）。"
-          },
-          "at0017" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0017",
-            "text" : "请求方",
-            "description" : "关于请求此项服务的健康医疗服务提供者或机构的相关详情。"
-          },
-          "at0018" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "服务提供方标识符",
-            "description" : "提供此项服务的机构为其医嘱所分配的标识符。",
-            "comment" : "该标识符等同于健康医疗服务互操作型资源规范（FHIR）之中的 “执行方标识符”（Filler Identifier）。"
-          },
-          "at0019" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "接收方",
-            "description" : "关于接收此项服务请求的健康医疗服务提供者或机构的相关详情。"
-          },
-          "at0021" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "序号",
-            "description" : "此项指定临床服务的序号。",
-            "comment" : "仅仅旨在与 “服务已提供” 路径步骤联合运用。例如：记录本次为所计划序列之中的第 3 次物理治疗预约。"
-          },
-          "at0023" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "服务已过期",
-            "description" : "在转诊流程/服务节段（referral episode）完成之前相应的转诊介绍已失效。"
-          },
-          "at0025" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "所排程的日期/时间",
-            "description" : "预定执行此项服务的日期和/或时间。",
-            "comment" : "仅仅旨在与 “服务已排程” 路径步骤联合运用。"
-          },
-          "at0026" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "服务请求已发送",
-            "description" : "目前已经发送了服务请求。"
-          },
-          "at0027" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0027",
-            "text" : "服务详情",
-            "description" : "关于服务的结构化信息。",
-            "comment" : "用于记录此项服务特定方面的结构化详情。"
-          },
-          "at0028" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "注释",
-            "description" : "未在其他字段中记录的、与相关活动或诊疗路径步骤有关的补充文字说明。"
-          },
-          "at0029" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0029",
-            "text" : "多媒体表现形式",
-            "description" : "用于呈现此项服务的数字图像、视频、图表或其他媒体资料。"
-          },
-          "at0031" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0031",
-            "text" : "扩展",
-            "description" : "采集本地内容或者实现与其他参考模型/形式化体系之间进行协调统一所额外需的其他信息。",
-            "comment" : "例如：旨在满足本地信息需求或实现与FHIR或CIMI等效项进行协调统一的额外元数据。"
-          },
-          "at0032" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "所计划的日期/时间",
-            "description" : "预定执行服务的预计日期和/或时间。",
-            "comment" : "所计划的日期 / 时间可表示为具体日期/时间、日期/时间区间、自计划编制之时起的持续时长或持续时长区间，或自由文本型/编码型文本。仅可结合 “服务计划中” 路径步骤使用。"
-          },
-          "at0035" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0035",
-            "text" : "服务请求已接收",
-            "description" : "相应的服务提供者已收到服务请求。"
-          },
-          "at0036" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0036",
-            "text" : "其他详情",
-            "description" : "关于此项服务的其他结构化详情。"
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "服务已编制计划",
-            "description" : "目前已经为针对健康医疗服务提供者提出的服务请求编制了计划。"
-          },
-          "at0013.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0013",
-            "text" : "描述",
-            "description" : "适合于相应路径步骤的，关于此项服务的叙述性说明。"
-          },
-          "at0025.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0025",
-            "text" : "所排程的日期/时间",
-            "description" : "预定执行此项服务的日期和/或时间。",
-            "comment" : "仅仅旨在与 “服务已排程” 路径步骤联合运用。"
-          },
-          "at0014.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0014",
-            "text" : "服务类型",
-            "description" : "所执行服务的类型。",
-            "comment" : "例如：“多学科团队（MDT）会诊” 或 “转诊”。"
-          },
-          "at0026.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0026",
-            "text" : "服务请求已发送",
-            "description" : "目前已经发送了服务请求。"
-          },
-          "at0016.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0016",
-            "text" : "请求方标识符",
-            "description" : "请求此项服务的健康医疗服务提供者或机构为其医嘱所分配的本地标识符。",
-            "comment" : "该标识符等同于健康医疗服务互操作型资源规范（FHIR）之中的 “申请方/委托方标识符”（Placer Identifier）。"
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "注释",
-            "description" : "未在其他字段中记录的、与相关活动或诊疗路径步骤有关的补充文字说明。"
-          },
-          "at0018.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "服务提供方标识符",
-            "description" : "提供此项服务的机构为其医嘱所分配的标识符。",
-            "comment" : "该标识符等同于健康医疗服务互操作型资源规范（FHIR）之中的 “执行方标识符”（Filler Identifier）。"
-          },
-          "at0008.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0008",
-            "text" : "服务已延期",
-            "description" : "所计划的服务已推迟。"
-          },
-          "at0009.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0009",
-            "text" : "服务已取消",
-            "description" : "所计划的服务在开始前已被取消。"
-          },
-          "at0032.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0032",
-            "text" : "所计划的日期/时间",
-            "description" : "预定执行服务的预计日期和/或时间。",
-            "comment" : "所计划的日期 / 时间可表示为具体日期/时间、日期/时间区间、自计划编制之时起的持续时长或持续时长区间，或自由文本型/编码型文本。仅可结合 “服务计划中” 路径步骤使用。"
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "序号",
-            "description" : "此项指定临床服务的序号。",
-            "comment" : "仅仅旨在与 “服务已提供” 路径步骤联合运用。例如：记录本次为所计划序列之中的第 3 次物理治疗预约。"
-          },
-          "at0010.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0010",
-            "text" : "服务已暂停",
-            "description" : "目前已经中止了此项尚未完成的服务。"
-          },
-          "at0023.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0023",
-            "text" : "服务已过期",
-            "description" : "在转诊流程/服务节段（referral episode）完成之前相应的转诊介绍已失效。"
-          },
-          "at0011.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0011",
-            "text" : "服务名称",
-            "description" : "对所执行临床服务的标识。",
-            "comment" : "例如：“肉瘤多学科团队（MDT）会诊” 或 “物理治疗转诊”。尽可能优先采用指定的术语标准对具体的服务名称加以编码。"
-          },
-          "at0012.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0012",
-            "text" : "原因",
-            "description" : "关于当时开展/执行针对所标识服务的活动或诊疗/照护服务路径步骤的原因。",
-            "comment" : "例如：关于取消或暂停此项服务的原因。并不一定要为预期的每个路径步骤记录相应的原因。本数据元旨在记录偏离典型服务提供流程的原因，例如：因 “患者发烧” 导致服务 “延期”，或系列服务之中的某次已排程的服务因 “患者改变主意” 而 遭到“取消”。注：可以利用指令类服务请求原始型（INSTRUCTION.service_request）来记录触发服务提供流程的临床适应证/指征。"
           }
         }
       },
