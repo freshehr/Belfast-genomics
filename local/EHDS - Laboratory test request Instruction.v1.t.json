@@ -21,7 +21,7 @@
       "custodian_namespace" : "org.openehr",
       "MD5-CAM-1.0.1" : "722baea0a0c7c14c873b9c3c844569db",
       "PARENT:MD5-CAM-1.0.1" : "552568349490A2FA815607DD29B53F55",
-      "sem_ver" : "0.4.0",
+      "sem_ver" : "1.0.0-alpha.1",
       "build_uid" : ""
     },
     "details" : {
