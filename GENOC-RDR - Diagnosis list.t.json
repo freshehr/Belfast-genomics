@@ -25,7 +25,7 @@
       "sem_ver" : "1.0.0-alpha.1",
       "build_uid" : "",
       "PARENT:MD5-CAM-1.0.1" : "45E854C074D1195F3280B279C265B7C7",
-      "MD5-CAM-1.0.1" : "619b2002165dc96359612b0bfa554dee"
+      "MD5-CAM-1.0.1" : "c9f6fce6f7567b73a8437e56f94f8469"
     },
     "details" : {
       "de" : {
@@ -205,7 +205,7 @@
         "at0000.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1",
-          "text" : "Diagnosis list",
+          "text" : "Clinical diagnosis list",
           "description" : "A persistent and managed list of any combination of diagnoses, problems and/or procedures that may influence clinical decision-making and care provision for the subject of care."
         }
       },
