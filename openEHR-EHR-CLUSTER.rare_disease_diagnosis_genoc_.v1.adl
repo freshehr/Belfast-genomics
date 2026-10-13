@@ -26,12 +26,12 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"fd722faa852201bbb6723296aebffe10">
+		["MD5-CAM-1.0.1"] = <"faa634e5b372531db662ad36ea460ebd">
 		["build_uid"] = <"45294a22-9602-3ccc-9282-cde35c84525b">
 	>
 
 definition
-	CLUSTER[at0000] matches {    -- Rare disease diagnosis_genoc
+	CLUSTER[at0000] matches {    -- Rare disease diagnosis
 		items cardinality matches {1..*; unordered} matches {
 			ELEMENT[at0001] occurrences matches {0..1} matches {    -- Ascertainment route
 				value matches {
@@ -64,7 +64,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"Rare disease diagnosis_genoc">
+					text = <"Rare disease diagnosis">
 					description = <"Rare disease diagnosis_genoc ">
 				>
 				["at0001"] = <
