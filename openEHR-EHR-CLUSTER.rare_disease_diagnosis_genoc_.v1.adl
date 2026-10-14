@@ -9,10 +9,10 @@ language
 
 description
 	original_author = <
+		["date"] = <"2026-10-13">
 		["name"] = <"Ian McNicoll">
 		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
 		["email"] = <"ian@freshehr.com">
-		["date"] = <"2026-10-13">
 	>
 	lifecycle_state = <"unmanaged">
 	details = <
@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"faa634e5b372531db662ad36ea460ebd">
+		["MD5-CAM-1.0.1"] = <"2da2af935be8b78e452867e7f6a1cbb6">
 		["build_uid"] = <"45294a22-9602-3ccc-9282-cde35c84525b">
 	>
 
@@ -54,6 +54,18 @@ definition
 							at0007]    -- Carrier
 						}
 					}
+				}
+			}
+			ELEMENT[at0008] occurrences matches {0..1} matches {    -- Age at onset
+				value matches {
+					DV_TEXT matches {*}
+					DV_DURATION matches {*}
+				}
+			}
+			ELEMENT[at0009] occurrences matches {0..1} matches {    -- Age at diagnosis
+				value matches {
+					DV_TEXT matches {*}
+					DV_DURATION matches {*}
 				}
 			}
 		}
@@ -94,6 +106,14 @@ ontology
 				["at0007"] = <
 					text = <"Carrier">
 					description = <"The person is a carrier of the condition.">
+				>
+				["at0008"] = <
+					text = <"Age at onset">
+					description = <"">
+				>
+				["at0009"] = <
+					text = <"Age at diagnosis">
+					description = <"">
 				>
 			>
 		>
