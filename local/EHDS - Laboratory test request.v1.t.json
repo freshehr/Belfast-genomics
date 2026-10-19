@@ -24,7 +24,7 @@
       "custodian_namespace" : "",
       "sem_ver" : "1.0.0-alpha.5",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "39a2dfb3736e6449d0e7584f13801c2c",
+      "MD5-CAM-1.0.1" : "aed90ff374fd1bcdfd2b076d4e9a8e74",
       "PARENT:MD5-CAM-1.0.1" : "B8AD0C7EB492491CE6F7968C1AFFB40C"
     },
     "details" : {
@@ -157,7 +157,7 @@
       "children" : [ {
         "@type" : "C_ARCHETYPE_ROOT",
         "rmTypeName" : "INSTRUCTION",
-        "occurrences" : "0..*",
+        "occurrences" : "0..1",
         "nodeId" : "at0.6",
         "attributes" : [ ],
         "attributeTuples" : [ ],
@@ -166,7 +166,7 @@
       }, {
         "@type" : "C_ARCHETYPE_ROOT",
         "rmTypeName" : "ACTION",
-        "occurrences" : "0..1",
+        "occurrences" : "0..*",
         "nodeId" : "at0.21",
         "attributes" : [ ],
         "attributeTuples" : [ ],
@@ -183,27 +183,9 @@
         "referenceType" : "templateId"
       }, {
         "@type" : "C_ARCHETYPE_ROOT",
-        "rmTypeName" : "INSTRUCTION",
-        "occurrences" : "0..*",
-        "nodeId" : "at0.15",
-        "attributes" : [ ],
-        "attributeTuples" : [ ],
-        "archetypeRef" : "EHDS - Laboratory test request Instruction.v1",
-        "referenceType" : "templateId"
-      }, {
-        "@type" : "C_ARCHETYPE_ROOT",
-        "rmTypeName" : "INSTRUCTION",
-        "occurrences" : "0..1",
-        "nodeId" : "at0.18",
-        "attributes" : [ ],
-        "attributeTuples" : [ ],
-        "archetypeRef" : "EHDS - Laboratory test request Instruction.v1",
-        "referenceType" : "templateId"
-      }, {
-        "@type" : "C_ARCHETYPE_ROOT",
         "rmTypeName" : "ACTION",
-        "occurrences" : "0..*",
-        "nodeId" : "at0.12",
+        "occurrences" : "0..1",
+        "nodeId" : "at0.23",
         "attributes" : [ ],
         "attributeTuples" : [ ],
         "archetypeRef" : "EHDS Laboratory test request tracking Action.v1",
@@ -2970,7 +2952,6 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
-          "occurrences" : "0..0",
           "nodeId" : "at0088.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
@@ -2978,6 +2959,9 @@
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_IDENTIFIER",
+              "defaultValue" : {
+                "@type" : "DV_IDENTIFIER"
+              },
               "attributes" : [ ],
               "attributeTuples" : [ ]
             }, {
@@ -3230,7 +3214,16 @@
       "conceptCode" : "at0000",
       "termDefinitions" : {
         "ar-sy" : { },
-        "en" : { },
+        "en" : {
+          "at0088.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0088.1",
+            "text" : "Requester specimen identifier",
+            "description" : "A unique identifier of the specimen, assigned by a party external to the laboratory.",
+            "comment" : "For example: 'Requester ID', 'Archive ID, 'Biobank ID'.",
+            "fhir_mapping" : "Specimen.identifier"
+          }
+        },
         "pt-br" : { },
         "nb" : { },
         "de" : { },
