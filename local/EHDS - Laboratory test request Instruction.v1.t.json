@@ -19,9 +19,9 @@
       "original_namespace" : "org.openehr",
       "original_publisher" : "openEHR Foundation",
       "custodian_namespace" : "org.openehr",
-      "MD5-CAM-1.0.1" : "2124b83535ee260d5efaabda10a8ff11",
+      "MD5-CAM-1.0.1" : "1bc229e32edb18487b24dee7a41916c6",
       "PARENT:MD5-CAM-1.0.1" : "552568349490A2FA815607DD29B53F55",
-      "sem_ver" : "1.0.0-alpha.2",
+      "sem_ver" : "1.0.0-alpha.3",
       "build_uid" : ""
     },
     "details" : {
@@ -767,7 +767,7 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
-          "occurrences" : "0..0",
+          "occurrences" : "0..1",
           "nodeId" : "at0088.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
@@ -775,6 +775,9 @@
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "DV_IDENTIFIER",
+              "defaultValue" : {
+                "@type" : "DV_IDENTIFIER"
+              },
               "attributes" : [ ],
               "attributeTuples" : [ ]
             }, {
@@ -1027,7 +1030,16 @@
       "conceptCode" : "at0000",
       "termDefinitions" : {
         "ar-sy" : { },
-        "en" : { },
+        "en" : {
+          "at0088.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0088.1",
+            "text" : "Requester specimen identifier",
+            "description" : "A unique identifier of the specimen, assigned by a party external to the laboratory.",
+            "comment" : "For example: 'Requester ID', 'Archive ID, 'Biobank ID'.",
+            "fhir_mapping" : "Specimen.identifier"
+          }
+        },
         "pt-br" : { },
         "nb" : { },
         "de" : { },
