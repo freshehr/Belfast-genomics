@@ -24,8 +24,8 @@
       "custodian_namespace" : "",
       "sem_ver" : "1.1.0-alpha.6",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "bbf1efe2d1763df244ae65079847bcc7",
-      "PARENT:MD5-CAM-1.0.1" : "B8AD0C7EB492491CE6F7968C1AFFB40C"
+      "MD5-CAM-1.0.1" : "7850a2996225090f56ea08957eef994c",
+      "PARENT:MD5-CAM-1.0.1" : "1AE1CE5FEEA2C7BF49E562CF8F9521EA"
     },
     "details" : {
       "de" : {
@@ -97,6 +97,36 @@
           "codeString" : "nl"
         },
         "keywords" : [ ],
+        "originalResourceUri" : { },
+        "otherDetails" : { }
+      },
+      "pt-pt" : {
+        "@type" : "RESOURCE_DESCRIPTION_ITEM",
+        "language" : {
+          "terminologyId" : {
+            "value" : "ISO_639-1"
+          },
+          "codeString" : "pt-pt"
+        },
+        "purpose" : "Para pedir aconselhamento, um serviço específico ou a transferência dos cuidados de um sujeito de uma organização ou prestador de cuidados de saúde para outra.",
+        "keywords" : [ "orientação", "pedido", "serviço" ],
+        "use" : "Utilizar como base para um pedido de aconselhamento, um serviço ou a transferência dos cuidados de um sujeito de uma organização ou prestador de cuidados de saúde. Normalmente, este documento incluirá detalhes sobre o âmbito e a duração da validade do pedido, bem como informações clínicas relevantes sobre o sujeito. Os pedidos podem variar desde um simples pedido de consulta, procura de recomendações sobre ações futuras, pedido de um procedimento específico ou um teste de diagnóstico, até à transferência total dos cuidados e responsabilidade clínica para o prestador de cuidados de saúde recetor.\r\n\r\nOs casos de uso incluem, mas não estão limitados a, um pedido de:\r\n- uma consulta, segunda opinião ou aconselhamento de gestão de um especialista;\r\n- um teste de diagnóstico;\r\n- atendimento domiciliário de enfermeiros de visita;\r\n- transferência de cuidados para uma instalação de reabilitação;\r\n- para avaliação de cuidados a idosos;\r\n- para revisão de medicamentos por um farmacêutico;\r\n- e para a prestação de fisioterapia ou terapia ocupacional.\r\n\r\nOs pedidos podem ser direcionados (identificando um prestador de cuidados de saúde ou organização específica para realizar o pedido) ou não direcionados (identificando apenas o tipo de cuidados pretendidos).",
+        "misuse" : "Não deve ser utilizado para representar o documento registado como parte de um encontro ou visita clínica única. Utilize COMPOSITION.encounter para esta finalidade.\r\n\r\nNão deve ser utilizado para fornecer um resumo de transferência de cuidados para outra organização ou prestador - utilize COMPOSITION.transfer_summary para esta finalidade.",
+        "originalResourceUri" : { },
+        "otherDetails" : { }
+      },
+      "ja" : {
+        "@type" : "RESOURCE_DESCRIPTION_ITEM",
+        "language" : {
+          "terminologyId" : {
+            "value" : "ISO_639-1"
+          },
+          "codeString" : "ja"
+        },
+        "purpose" : "ケア対象者について、医療従事者または医療機関に対し、助言、特定のサービス、または診療の移管を依頼するため。",
+        "keywords" : [ "紹介", "依頼", "サービス", "紹介状", "診療依頼" ],
+        "use" : "ケア対象者について、医療従事者または医療機関に対し、助言、サービス、または診療の移管を依頼する際の基盤として用いる。この文書には通常、依頼の範囲および有効期間に関する詳細と、ケア対象者に関する関連する臨床情報が含まれる。依頼の内容は、単純なコンサルテーションの依頼、今後の対応についての推奨を求めるもの、特定の処置や臨床検査の依頼から、受け手となる医療従事者への診療および臨床的責任の完全な引き継ぎまで多岐にわたる。\r\n\r\nユースケースには以下の依頼が含まれるが、これらに限定されない：\r\n- 専門医によるコンサルテーション、セカンドオピニオン、または診療方針に関する助言；\r\n- 臨床検査；\r\n- 訪問看護師による在宅ケア；\r\n- リハビリテーション施設への診療の移管；\r\n- 高齢者ケアのアセスメント；\r\n- 薬剤師による薬剤監査；および\r\n- 理学療法または作業療法の提供。\r\n\r\n依頼は、依頼を実施する特定の医療従事者または医療機関を指定するもの（宛先指定あり）でも、希望するケアの種類のみを示すもの（宛先指定なし）でもよい。",
+        "misuse" : "単一の診察の一部として記録される文書を表現するために用いてはならない。その目的にはCOMPOSITION.encounterを用いること。\r\n\r\n他の医療機関または医療従事者への診療移管サマリーを提供するために用いてはならない。その目的にはCOMPOSITION.transfer_summaryを用いること。",
         "originalResourceUri" : { },
         "otherDetails" : { }
       }
@@ -254,7 +284,9 @@
           "text" : "GENOC - Clinical Genomics support request",
           "description" : "Das Dokument, das von einem behandelnden Gesundheitsdienstleister oder einer behandelnden Organisation an einen anderen gesendet wird, um Beratung, eine Dienstleistung oder Übertragung der Versorgung anzufordern."
         }
-      }
+      },
+      "ja" : { },
+      "pt-pt" : { }
     },
     "termBindings" : { },
     "terminologyExtracts" : { },
@@ -424,7 +456,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "910577A40659C9665D96E1AFAD01AD44"
+        "PARENT:MD5-CAM-1.0.1" : "925AA0073C71763B0E55BDF7C35E4E86"
       },
       "details" : {
         "de" : {
@@ -515,6 +547,36 @@
           "keywords" : [ "verwijzing", "bezoek" ],
           "use" : "Om gegevens vast te leggen over een eenvoudige gezondheidsgerelateerde dienst of activiteit geleverd door een arts, organisatie of instantie. Dit omvat het bijhouden van de voortgang van planning, via het maken van afspraken en levering tot voltooiing, evenals afwijkingen van het geplande zorgpad zoals uitstel of annulering. Dit wordt bereikt door het vastleggen van relevante gegevenselementen over specifieke activiteiten, die in dit archetype elk worden beschreven als de zorgstroomstappen 'Pathway'.\r\n\r\nDe reikwijdte van dit archetype omvat bewust activiteiten voor een breed scala aan klinische diensten, om te fungeren als een niet-specifiek archetype voor alle niet-complexe use cases. Voorbeelden zijn onder andere\r\n- zelfverwijzing door een patiënt voor een controlebezoek aan een tandarts voor preventieve zorg\r\n- een reeks bezoeken aan een fysiotherapeut voor de behandeling van een overbelasting van het bewegingsapparaat; en\r\n- een verwijzing van een aanvragende zorgverlener, zoals een huisarts, naar een ontvangende zorgverlener, zoals een specialist, om de patiënt een specifieke dienst, advies of zorg te laten ontvangen.\r\n\r\nAanvullende gestructureerde en gedetailleerde informatie over de dienst kan worden vastgelegd met behulp van doel-specifieke archetypes die waar nodig worden ingevoegd in de sleuf \"Dienstinformatie\".\r\n\r\nDit archetype mag slechts op twee manieren worden gebruikt:\r\n- als een volledig verslag van de geleverde dienst; of\r\n- als een kader om voornamelijk de status van de gevraagde dienst vast te leggen, met afzonderlijke OBSERVATION-archetypes die gebruikt worden om de eigenlijke testresultaten voor de geleverde dienst vast te leggen - bijvoorbeeld OBSERVATION.hearing_screening_result.\r\n\r\nTimings met betrekking tot servicebeheer kunnen op twee manieren worden beheerd:\r\n- Met behulp van het referentiemodel - de tijd voor de uitvoering van elke padstap zal het ACTION tijd-attribuut voor elke stap gebruiken.\r\n- Archetypische gegevenselementen - het gegevenselement \"Geplande datum/tijd\" is bedoeld om het tijdstip vast te leggen waarop de dienst uitgevoerd zou worden. Opmerking: het overeenkomstige ACTION tijd-attribuut voor de stap Geplande route registreert het tijdstip waarop de klinische activiteit in een systeem werd gepland, niet de beoogde datum/tijd waarop de activiteit zou worden uitgevoerd.\r\n\r\nIn de praktijk zullen sommige diensten (bijvoorbeeld in de ambulante zorg) eenmalig plaatsvinden en niet vooraf besteld worden. De gegevens over de dienst worden toegevoegd aan de stap 'Dienst voltooid'. In sommige gevallen wordt een terugkerende dienst besteld, en in deze situatie worden de gegevens voor de stap \"Geleverde dienst\" bij elke gelegenheid geregistreerd, waardoor de instructie in de actieve status blijft. Wanneer de laatste levering van de dienst wordt geregistreerd, wordt de actie 'Dienst voltooid' geregistreerd, wat aangeeft dat deze opdracht nu in de status 'voltooid' staat.\r\n\r\nIn andere situaties, zoals secundaire zorg, kan er een formele opdracht zijn voor een dienst met behulp van een overeenkomstig INSTRUCTION.request archetype. Dit ACTION archetype kan dan worden gebruikt om de workflow vast te leggen van wanneer en hoe de opdracht is uitgevoerd.\r\n\r\nHet vastleggen van informatie met behulp van dit ACTION archetype geeft aan dat een of andere activiteit daadwerkelijk heeft plaatsgevonden; dit zal meestal de dienstlevering zelf zijn, maar het kan ook een mislukte poging zijn of een andere activiteit zoals uitstel van de dienstlevering. Als er een formele order is voor de dienst, wordt de status van deze order weergegeven door de Pathway stap waartegen de gegevens worden geregistreerd. Bij gebruik van dit archetype kan de voortgang van een verwijzingsverzoek bijvoorbeeld worden vastgelegd door middel van afzonderlijke vermeldingen in de voortgangsnotities van het EPD bij elke stap van het pad:\r\n- de geplande begindatum/tijd voor de verwijzing vastleggen (dienst gepland); en\r\n- vastleggen dat de verwijzing voltooid is, eventueel met informatie over de geleverde dienst (dienst voltooid).\r\n\r\nAls de activiteiten de gebruikelijke Gepland > Afspraak gemaakt > Actief > Voltooid toestanden volgen, is het vastleggen van een 'Reden' meestal niet nodig - het wordt eerder gebruikt om de reden voor afwijking van het typische zorgpad vast te leggen.\r\n\r\nLet op dat er in het openEHR Referentiemodel een attribuut 'Tijd' is, dat bedoeld is om de datum en tijd vast te leggen waarop elke stap in het zorgpad van de Actie werd uitgevoerd. Dit is het te gebruiken attribuut voor het vastleggen van de start van de dienst (bij gebruik van de stap 'Geleverde dienst') of de tijd dat de dienst werd afgebroken (bij gebruik van de stap 'Dienst afgebroken').",
           "misuse" : "Niet te gebruiken om gegevens vast te leggen over uitgevoerde activiteiten voor activiteiten waarvoor een speciaal gebouwd ACTION-archetype nodig is omdat zij zeer specifieke vereisten inzake gegevensregistratie of trajectstappen hebben. Bijvoorbeeld: ACTION.procedure of ACTION.health_education.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "sv" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "sv"
+          },
+          "purpose" : "Att registrera uppgifter om en enkel hälsorelaterad tjänst eller aktivitet som utförs av vårdpersonal, organisation eller verksamhet.",
+          "keywords" : [ "remiss", "vårdbegäran", "besök", "vårdbesök", "vårdkontakt", "kontakt", "patientkontakt" ],
+          "use" : "Används för att registrera uppgifter om en enkel hälsorelaterad tjänst eller aktivitet som utförs av vårdpersonal, organisation eller verksamhet. Detta inkluderar uppföljning av förloppet från planering, via schemaläggning och utförande, till avslut, samt avvikelser från den avsedda vårdprocessen såsom uppskjutande eller avbokning. Detta uppnås genom registrering av relevanta datafält för specifika aktiviteter, vilka beskrivs i \"Pathway\" som vårdflödessteg.\r\n\r\nOmfattningen av denna arketyp är medvetet bred och inkluderar aktiviteter för ett stort spektrum av kliniska tjänster, i syfte att fungera som en generell arketyp för alla icke-komplexa användningsfall. Exempel på användning inkluderar:\r\n- egen-remiss från patient för ett kontrollbesök inom tandvård för förebyggande vård\r\n- flera besök hos fysioterapeut för behandling av en muskuloskeletal överbelastning\r\n- remiss från en remitterande vårdgivare, till exempel primärvård, till en mottagande vårdgivare, till exempel specialistvård, för att patienten ska erhålla en specifik tjänst, rådgivning eller vård. \r\n\r\nYtterligare strukturerad och detaljerad information om tjänsten kan vid behov registreras med hjälp av specifika arketyper för ändamålet som infogas i SLOT för Tjänstedetalj.\r\n\r\nArketypen får endast användas på två sätt:\r\n- som en fullständig registrering av den tjänst som har utförts, eller\r\n- som ett ramverk för att i första hand registrera status för den begärda tjänsten, där separata OBSERVATION-arketyper används för att registrera faktiska undersöknings- eller testresultat för den utförda tjänsten, exempelvis OBSERVATION.hearing_screening_result.\r\n\r\nTidsangivelser relaterade till tjänsten kan hanteras på ett av två sätt:\r\n- genom referensmodellen - tidpunkten för utförande av varje vårdflödessteg registreras med ACTION-attributet för Tid i respektive steg\r\n- genom arketypens datafält - datafältet Schemalagd datum/tid är avsett att registrera den tidpunkt då tjänsten var planerad att utföras. Observera: motsvarande ACTION-attribut för Tid i planerade vårdflödessteget registrerar tidpunkten då den kliniska aktiviteten schemalades i ett system, inte den avsedda tidpunkt då aktiviteten skulle utföras.\r\n\r\nI praktiken förekommer vissa tjänster (till exempel inom öppenvård) endast vid ett tillfälle och beställs inte i förväg. Uppgifter om tjänsten registreras då mot vårdflödessteget Tjänst slutförd. I andra fall kan en återkommande tjänst beställas, och i dessa situationer registreras data mot steget Tjänst utförd vid varje tillfälle, medan instruktionen lämnas i aktivt tillstånd. När den sista utförda tjänsten registreras, dokumenteras åtgärden Tjänst slutförd, vilket visar att beställningen nu är avslutad.\r\n\r\nI andra situationer, till exempel inom specialiserad vård, kan det finnas en formell beställning av en tjänst med hjälp av en INSTRUCTION.request-arketyp. Denna ACTION-arketyp kan då användas för att registrera arbetsflödet för när och hur beställningen har genomförts.\r\n\r\nRegistrering av information med denna ACTION-arketyp indikerar att någon form av aktivitet har ägt rum. Detta är oftast själva utförandet av tjänsten, men kan även avse ett misslyckat försök eller en annan aktivitet, såsom uppskjutande av tjänstens utförande. Om det finns en formell beställning av tjänsten representeras dess status av det vårdflödessteg mot vilket informationen registreras. Till exempel kan statusen för en remiss registreras genom separata anteckningar i journalsystemet vid varje vårdflödessteg, såsom att:\r\n- registrera \"Schemalagd datum/tid\" för remissen (Tjänst bokad)\r\n- registrera att remissen har avslutats, eventuellt inklusive information om den utförda tjänsten (Tjänst slutförd).\r\n\r\nNär aktiviteterna följer de vanliga tillstånden Planerad &gt; Bokad &gt; Aktiv &gt; Slutförd är det vanligtvis inte nödvändigt att registrera en Orsak. Detta används istället främst för att dokumentera orsaken till avvikelser från det typiska vårdflödet.\r\n\r\nObservera att det i openEHR:s referensmodell finns ett attribut Tid, som är avsett att registrera datum och tid då varje vårdflödessteg i en ACTION utfördes. Detta attribut ska användas för att registrera start av tjänsten (med vårdflödessteget Tjänst utförd) eller tidpunkten då tjänsten avbröts (med vårdflödessteget Tjänst avslutad utan slutförande / Tjänst avslutad i förtid).",
+          "misuse" : "Ska inte användas för att registrera uppgifter om aktiviteter som kräver en särskilt anpassad ACTION-arketyp på grund av att de har mycket specifika krav på dataregistrering eller vårdflödessteg.\r\nTill exempel: ACTION.procedure eller ACTION.health_education.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "fr" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "fr"
+          },
+          "purpose" : "Pour enregistrer les détails d'un service ou d'une activité simple en matière de santé fourni(e) par un professionnel de santé, une organisation ou une autorité.",
+          "keywords" : [ "référence", "visite", "consultation" ],
+          "use" : "Pour enregistrer les détails d’un service ou d’une activité simple lié(e) à la santé et fourni(e) par un clinicien, une organisation ou une autorité. Cela inclut le suivi de l’avancement depuis la planification, en passant par la programmation et la prestation, jusqu’à l’achèvement, ainsi que les écarts par rapport au parcours de soins prévu, tels que les ajournements ou les annulations. Pour ce faire, les éléments de données pertinents relatifs à des activités spécifiques, dont chacune est décrite comme une étape du parcours de soins dans cet archétype, sont enregistrés (onglet « Pathway »).\r\n\r\nLe champ d’application de cet archétype englobe délibérément des activités relevant d’un large éventail de services cliniques, afin de servir d’archétype non spécifique pour tous les cas d’utilisation non complexes. Voici quelques exemples, sans que cette liste soit exhaustive :\r\n- prise de rendez-vous autonome par un patient pour une visite de contrôle chez un dentiste dans le cadre de soins préventifs ;\r\n- une série de consultations chez un physiothérapeute pour la prise en charge d’une lésion musculosquelettique ; et\r\n- une référence par un professionnel de santé demandeur, tel qu’un médecin généraliste, à un professionnel de santé destinataire, tel qu’un spécialiste, afin que le patient bénéficie d’un service, d’un conseil ou de soins spécifiques.\r\n\r\nDes informations supplémentaires structurées et détaillées concernant le service peuvent être saisies à l’aide d’archétypes spécifiques à cet effet, insérés dans l’emplacement « Détails du service », si nécessaire.\r\n\r\nCet archétype ne peut être utilisé que de deux manières :\r\n- comme enregistrement complet du service qui a été fourni ; ou\r\n- comme cadre pour enregistrer principalement l’état du service demandé, des archétypes OBSERVATION distincts étant utilisés pour enregistrer les résultats réels des tests relatifs au service fourni — par exemple OBSERVATION.hearing_screening_result.\r\n\r\nLes timings liés à la gestion du service peuvent être gérés de deux manières :\r\n- À l’aide du modèle de référence : le temps nécessaire à l'exécution de chaque étape du parcours utilisera l’attribut de temps de la classe ACTION pour chaque étape.\r\n- Éléments de données archétypés : l’élément de données « Date planifiée/heure planifiée » est destiné à enregistrer l’heure à laquelle le service devait être effectué. Remarque : l’attribut de temps ACTION correspondant à l’étape « Service planifié » du parcours enregistrera l’heure à laquelle l’activité clinique a été programmée dans un système, et non la date/heure prévue à laquelle l’activité doit être effectuée.\r\n\r\nDans la pratique, certains services (par exemple, en soins ambulatoires) ne sont fournis qu’une seule fois et ne font pas l’objet d’une prescription préalable. Les détails relatifs au service seront ajoutés à l’étape du parcours intitulée « Activité de service achevée ». Dans certains cas, un service récurrent sera prescrit ; dans cette situation, les données relatives à l’étape « Service effectué » seront enregistrées à chaque occasion, laissant l’instruction à l’état actif. Lorsque la dernière prestation du service est enregistrée, l’action « Activité de service achevée » est enregistrée, indiquant que cette demande est désormais à l’état « achevée / terminée ».\r\n\r\nDans d’autres situations, telles que les soins secondaires, il peut exister une demande formelle de service utilisant l’archétype INSTRUCTION.request correspondant. L'archétype ACTION peut alors être utilisé pour enregistrer le déroulement du processus indiquant quand et comment la demande a été exécutée.\r\n\r\nL’enregistrement d’informations à l’aide de cet archétype ACTION indique qu’une activité quelconque a effectivement eu lieu ; il s’agira généralement de la prestation de service elle-même, mais cela peut également être une tentative infructueuse ou une autre activité telle que l'ajournement de la prestation du service. S’il existe une demande formelle de service, l’état de cette demande est représenté par l’étape du parcours par rapport à laquelle les données sont enregistrées. Par exemple, à l’aide de cet archétype, l’état d’avancement d’une demande de référence peut être enregistré par le biais d’entrées distinctes dans les notes d’évolution du dossier patient électronique à chaque étape du parcours de soins :\r\n- enregistrer la date/heure de début prévues pour la référence (Service programmé) ; et\r\n- enregistrer que la référence a été menée à bien, en incluant éventuellement des informations sur le service fourni (Service terminé).\r\n\r\nLorsque les activités suivent les états habituels « Planifié » > « Programmé » > « Actif » > « Terminé », il n’est généralement pas nécessaire d’enregistrer une « Raison » ; celle-ci sert plutôt à enregistrer la raison d’un écart par rapport au parcours de soins type.\r\n\r\nVeuillez noter que dans le modèle de référence openEHR, il existe un attribut « Time », destiné à enregistrer la date et l’heure à laquelle chaque étape du parcours de soins de l’action a été effectuée. C’est cet attribut qu’il convient d’utiliser pour enregistrer le début du service (à l’aide de l’étape du parcours « Service effectué ») ou l’heure à laquelle le service a été interrompu (à l’aide de l’étape du parcours « Service abandonné »).",
+          "misuse" : "À ne pas utiliser pour enregister des données concernant des activités nécessitant un archétype ACTION spécialement conçu, si celles-ci ont des exigences très spécifiques en matière d’enregistrement des données ou d’étapes du parcours de soins. Par exemple : ACTION.procedure ou ACTION.health_education.",
           "originalResourceUri" : { },
           "otherDetails" : { }
         }
@@ -1067,7 +1129,9 @@
             "text" : "服务 (2)",
             "description" : "临床医务人员、组织机构或代理机构/服务机构所提供的，简单的，与健康相关的服务或活动。"
           }
-        }
+        },
+        "fr" : { },
+        "sv" : { }
       },
       "termBindings" : { },
       "terminologyExtracts" : { },
@@ -1155,6 +1219,34 @@
         "email" : "linforest@163.com"
       },
       "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "sv"
+      },
+      "author" : {
+        "name" : "Manna Vosta",
+        "organisation" : "Karolinska University Hospital",
+        "email" : "manna.vosta@regionstockholm.se"
+      },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "fr"
+      },
+      "author" : {
+        "name" : "Jonas Bucher",
+        "organisation" : "Cistec AG",
+        "email" : "jonas.bucher@cistec.com"
+      },
+      "otherDetails" : { }
     } ]
   }, {
     "@type" : "TEMPLATE_OVERLAY",
@@ -1178,7 +1270,7 @@
         "original_publisher" : "openEHR Foundation",
         "custodian_namespace" : "org.openehr",
         "MD5-CAM-1.0.1" : "fcf2e029f4ebb8aea5b25de63fe3cd36",
-        "PARENT:MD5-CAM-1.0.1" : "910577A40659C9665D96E1AFAD01AD44",
+        "PARENT:MD5-CAM-1.0.1" : "925AA0073C71763B0E55BDF7C35E4E86",
         "sem_ver" : "1.1.0-alpha.2",
         "build_uid" : ""
       },
@@ -1252,6 +1344,36 @@
             "codeString" : "nl"
           },
           "keywords" : [ ],
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "sv" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "sv"
+          },
+          "purpose" : "Att registrera uppgifter om en enkel hälsorelaterad tjänst eller aktivitet som utförs av vårdpersonal, organisation eller verksamhet.",
+          "keywords" : [ "remiss", "vårdbegäran", "besök", "vårdbesök", "vårdkontakt", "kontakt", "patientkontakt" ],
+          "use" : "Används för att registrera uppgifter om en enkel hälsorelaterad tjänst eller aktivitet som utförs av vårdpersonal, organisation eller verksamhet. Detta inkluderar uppföljning av förloppet från planering, via schemaläggning och utförande, till avslut, samt avvikelser från den avsedda vårdprocessen såsom uppskjutande eller avbokning. Detta uppnås genom registrering av relevanta datafält för specifika aktiviteter, vilka beskrivs i \"Pathway\" som vårdflödessteg.\r\n\r\nOmfattningen av denna arketyp är medvetet bred och inkluderar aktiviteter för ett stort spektrum av kliniska tjänster, i syfte att fungera som en generell arketyp för alla icke-komplexa användningsfall. Exempel på användning inkluderar:\r\n- egen-remiss från patient för ett kontrollbesök inom tandvård för förebyggande vård\r\n- flera besök hos fysioterapeut för behandling av en muskuloskeletal överbelastning\r\n- remiss från en remitterande vårdgivare, till exempel primärvård, till en mottagande vårdgivare, till exempel specialistvård, för att patienten ska erhålla en specifik tjänst, rådgivning eller vård. \r\n\r\nYtterligare strukturerad och detaljerad information om tjänsten kan vid behov registreras med hjälp av specifika arketyper för ändamålet som infogas i SLOT för Tjänstedetalj.\r\n\r\nArketypen får endast användas på två sätt:\r\n- som en fullständig registrering av den tjänst som har utförts, eller\r\n- som ett ramverk för att i första hand registrera status för den begärda tjänsten, där separata OBSERVATION-arketyper används för att registrera faktiska undersöknings- eller testresultat för den utförda tjänsten, exempelvis OBSERVATION.hearing_screening_result.\r\n\r\nTidsangivelser relaterade till tjänsten kan hanteras på ett av två sätt:\r\n- genom referensmodellen - tidpunkten för utförande av varje vårdflödessteg registreras med ACTION-attributet för Tid i respektive steg\r\n- genom arketypens datafält - datafältet Schemalagd datum/tid är avsett att registrera den tidpunkt då tjänsten var planerad att utföras. Observera: motsvarande ACTION-attribut för Tid i planerade vårdflödessteget registrerar tidpunkten då den kliniska aktiviteten schemalades i ett system, inte den avsedda tidpunkt då aktiviteten skulle utföras.\r\n\r\nI praktiken förekommer vissa tjänster (till exempel inom öppenvård) endast vid ett tillfälle och beställs inte i förväg. Uppgifter om tjänsten registreras då mot vårdflödessteget Tjänst slutförd. I andra fall kan en återkommande tjänst beställas, och i dessa situationer registreras data mot steget Tjänst utförd vid varje tillfälle, medan instruktionen lämnas i aktivt tillstånd. När den sista utförda tjänsten registreras, dokumenteras åtgärden Tjänst slutförd, vilket visar att beställningen nu är avslutad.\r\n\r\nI andra situationer, till exempel inom specialiserad vård, kan det finnas en formell beställning av en tjänst med hjälp av en INSTRUCTION.request-arketyp. Denna ACTION-arketyp kan då användas för att registrera arbetsflödet för när och hur beställningen har genomförts.\r\n\r\nRegistrering av information med denna ACTION-arketyp indikerar att någon form av aktivitet har ägt rum. Detta är oftast själva utförandet av tjänsten, men kan även avse ett misslyckat försök eller en annan aktivitet, såsom uppskjutande av tjänstens utförande. Om det finns en formell beställning av tjänsten representeras dess status av det vårdflödessteg mot vilket informationen registreras. Till exempel kan statusen för en remiss registreras genom separata anteckningar i journalsystemet vid varje vårdflödessteg, såsom att:\r\n- registrera \"Schemalagd datum/tid\" för remissen (Tjänst bokad)\r\n- registrera att remissen har avslutats, eventuellt inklusive information om den utförda tjänsten (Tjänst slutförd).\r\n\r\nNär aktiviteterna följer de vanliga tillstånden Planerad &gt; Bokad &gt; Aktiv &gt; Slutförd är det vanligtvis inte nödvändigt att registrera en Orsak. Detta används istället främst för att dokumentera orsaken till avvikelser från det typiska vårdflödet.\r\n\r\nObservera att det i openEHR:s referensmodell finns ett attribut Tid, som är avsett att registrera datum och tid då varje vårdflödessteg i en ACTION utfördes. Detta attribut ska användas för att registrera start av tjänsten (med vårdflödessteget Tjänst utförd) eller tidpunkten då tjänsten avbröts (med vårdflödessteget Tjänst avslutad utan slutförande / Tjänst avslutad i förtid).",
+          "misuse" : "Ska inte användas för att registrera uppgifter om aktiviteter som kräver en särskilt anpassad ACTION-arketyp på grund av att de har mycket specifika krav på dataregistrering eller vårdflödessteg.\r\nTill exempel: ACTION.procedure eller ACTION.health_education.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "fr" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "fr"
+          },
+          "purpose" : "Pour enregistrer les détails d'un service ou d'une activité simple en matière de santé fourni(e) par un professionnel de santé, une organisation ou une autorité.",
+          "keywords" : [ "référence", "visite", "consultation" ],
+          "use" : "Pour enregistrer les détails d’un service ou d’une activité simple lié(e) à la santé et fourni(e) par un clinicien, une organisation ou une autorité. Cela inclut le suivi de l’avancement depuis la planification, en passant par la programmation et la prestation, jusqu’à l’achèvement, ainsi que les écarts par rapport au parcours de soins prévu, tels que les ajournements ou les annulations. Pour ce faire, les éléments de données pertinents relatifs à des activités spécifiques, dont chacune est décrite comme une étape du parcours de soins dans cet archétype, sont enregistrés (onglet « Pathway »).\r\n\r\nLe champ d’application de cet archétype englobe délibérément des activités relevant d’un large éventail de services cliniques, afin de servir d’archétype non spécifique pour tous les cas d’utilisation non complexes. Voici quelques exemples, sans que cette liste soit exhaustive :\r\n- prise de rendez-vous autonome par un patient pour une visite de contrôle chez un dentiste dans le cadre de soins préventifs ;\r\n- une série de consultations chez un physiothérapeute pour la prise en charge d’une lésion musculosquelettique ; et\r\n- une référence par un professionnel de santé demandeur, tel qu’un médecin généraliste, à un professionnel de santé destinataire, tel qu’un spécialiste, afin que le patient bénéficie d’un service, d’un conseil ou de soins spécifiques.\r\n\r\nDes informations supplémentaires structurées et détaillées concernant le service peuvent être saisies à l’aide d’archétypes spécifiques à cet effet, insérés dans l’emplacement « Détails du service », si nécessaire.\r\n\r\nCet archétype ne peut être utilisé que de deux manières :\r\n- comme enregistrement complet du service qui a été fourni ; ou\r\n- comme cadre pour enregistrer principalement l’état du service demandé, des archétypes OBSERVATION distincts étant utilisés pour enregistrer les résultats réels des tests relatifs au service fourni — par exemple OBSERVATION.hearing_screening_result.\r\n\r\nLes timings liés à la gestion du service peuvent être gérés de deux manières :\r\n- À l’aide du modèle de référence : le temps nécessaire à l'exécution de chaque étape du parcours utilisera l’attribut de temps de la classe ACTION pour chaque étape.\r\n- Éléments de données archétypés : l’élément de données « Date planifiée/heure planifiée » est destiné à enregistrer l’heure à laquelle le service devait être effectué. Remarque : l’attribut de temps ACTION correspondant à l’étape « Service planifié » du parcours enregistrera l’heure à laquelle l’activité clinique a été programmée dans un système, et non la date/heure prévue à laquelle l’activité doit être effectuée.\r\n\r\nDans la pratique, certains services (par exemple, en soins ambulatoires) ne sont fournis qu’une seule fois et ne font pas l’objet d’une prescription préalable. Les détails relatifs au service seront ajoutés à l’étape du parcours intitulée « Activité de service achevée ». Dans certains cas, un service récurrent sera prescrit ; dans cette situation, les données relatives à l’étape « Service effectué » seront enregistrées à chaque occasion, laissant l’instruction à l’état actif. Lorsque la dernière prestation du service est enregistrée, l’action « Activité de service achevée » est enregistrée, indiquant que cette demande est désormais à l’état « achevée / terminée ».\r\n\r\nDans d’autres situations, telles que les soins secondaires, il peut exister une demande formelle de service utilisant l’archétype INSTRUCTION.request correspondant. L'archétype ACTION peut alors être utilisé pour enregistrer le déroulement du processus indiquant quand et comment la demande a été exécutée.\r\n\r\nL’enregistrement d’informations à l’aide de cet archétype ACTION indique qu’une activité quelconque a effectivement eu lieu ; il s’agira généralement de la prestation de service elle-même, mais cela peut également être une tentative infructueuse ou une autre activité telle que l'ajournement de la prestation du service. S’il existe une demande formelle de service, l’état de cette demande est représenté par l’étape du parcours par rapport à laquelle les données sont enregistrées. Par exemple, à l’aide de cet archétype, l’état d’avancement d’une demande de référence peut être enregistré par le biais d’entrées distinctes dans les notes d’évolution du dossier patient électronique à chaque étape du parcours de soins :\r\n- enregistrer la date/heure de début prévues pour la référence (Service programmé) ; et\r\n- enregistrer que la référence a été menée à bien, en incluant éventuellement des informations sur le service fourni (Service terminé).\r\n\r\nLorsque les activités suivent les états habituels « Planifié » > « Programmé » > « Actif » > « Terminé », il n’est généralement pas nécessaire d’enregistrer une « Raison » ; celle-ci sert plutôt à enregistrer la raison d’un écart par rapport au parcours de soins type.\r\n\r\nVeuillez noter que dans le modèle de référence openEHR, il existe un attribut « Time », destiné à enregistrer la date et l’heure à laquelle chaque étape du parcours de soins de l’action a été effectuée. C’est cet attribut qu’il convient d’utiliser pour enregistrer le début du service (à l’aide de l’étape du parcours « Service effectué ») ou l’heure à laquelle le service a été interrompu (à l’aide de l’étape du parcours « Service abandonné »).",
+          "misuse" : "À ne pas utiliser pour enregister des données concernant des activités nécessitant un archétype ACTION spécialement conçu, si celles-ci ont des exigences très spécifiques en matière d’enregistrement des données ou d’étapes du parcours de soins. Par exemple : ACTION.procedure ou ACTION.health_education.",
           "originalResourceUri" : { },
           "otherDetails" : { }
         }
@@ -1767,7 +1889,9 @@
         "de" : { },
         "nb" : { },
         "nl" : { },
-        "zh-cn" : { }
+        "zh-cn" : { },
+        "fr" : { },
+        "sv" : { }
       },
       "termBindings" : { },
       "terminologyExtracts" : { },
@@ -1834,6 +1958,34 @@
         "codeString" : "zh-cn"
       },
       "author" : { },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "sv"
+      },
+      "author" : {
+        "name" : "Manna Vosta",
+        "organisation" : "Karolinska University Hospital",
+        "email" : "manna.vosta@regionstockholm.se"
+      },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "fr"
+      },
+      "author" : {
+        "name" : "Jonas Bucher",
+        "organisation" : "Cistec AG",
+        "email" : "jonas.bucher@cistec.com"
+      },
       "otherDetails" : { }
     } ]
   }, {
@@ -2689,7 +2841,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "22CC4D6E678D5921D1235F94FF1DDDB1"
+        "PARENT:MD5-CAM-1.0.1" : "7872180A0DB94F368B0B4B041F020400"
       },
       "details" : {
         "de" : {
@@ -2779,6 +2931,51 @@
           "keywords" : [ "*specimen (en)", "*laboratory (en)", "*sample (en)", "*collection (en)", "*sampling (en)", "*biopsy (en)", "*tissue (en)", "*cytology (en)", "*microbiology (en)", "*pathology (en)", "*histopathology (en)", "*histology (en)", "*lab (en)", "*fluid (en)", "*smear (en)", "*blood (en)", "*exudate (en)", "*serum (en)", "*plasma (en)", "*urine (en)", "*saliva (en)", "*secretion (en)", "*synovial (en)", "*lymph (en)", "*feces (en)", "*faeces (en)", "*fæces (en)", "*ascites (en)", "*expectorate (en)", "*swab (en)", "*breast milk (en)", "*pus (en)", "*drain fluid (en)", "*bone marrow (en)", "*culture (en)", "*scraping (en)", "*aspirate (en)", "*phlebotomy (en)", "*test (en)", "*cerebrospinal fluid (en)", "*pleural fluid (en)", "*resection (en)", "*excision (en)" ],
           "use" : "يستخدم عادةً في داخل نموذج (ملاحظة. معمل) و النماذج الأخرى تعليمات و فعل المتعلقة بالمعمل.",
           "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "fr" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "fr"
+          },
+          "purpose" : "Pour enregistrer les informations relatives à un échantillon physique prélevé sur une personne ou lié à celle-ci à des fins d'enquête, d'examen ou d'analyse.",
+          "keywords" : [ "échantillon", "laboratoire", "prélèvement", "biopsie", "tissu", "cytologie", "microbiologie", "pathologie", "histopathologie", "histologie", "lab", "liquide", "frottis", "sang", "exsudat", "sérum", "plasma", "urine", "salive", "sécrétion", "synovial", "lymph", "matières fécales", "ascite", "expectoration", "écouvillon", "lait maternel", "pus", "liquide de drainage", "moelle osseuse", "culture", "prélèvement par raclage", "aspirat", "phlébotomie", "test", "liquide céphalo-rachidien", "liquide pleural", "résection", "excision" ],
+          "use" : "À utiliser pour enregistrer les détails relatifs à un échantillon physique prélevé sur une personne ou lié à celle-ci à des fins d’investigation, d’examen ou d’analyse.\r\n\r\nCet archétype a été spécialement conçu pour être utilisé dans les cas d’utilisation suivants :\r\n- au sein de INSTRUCTION.service_request ou d’un autre archétype INSTRUCTION lié à un laboratoire, pour décrire un échantillon devant être prélevé, ou pour décrire un échantillon accompagnant une demande de service de laboratoire ; \r\n- au sein d’un archétype ACTION lié à un laboratoire pour décrire le prélèvement d’un échantillon ou un échantillon qui a été prélevé ; ou\r\n- au sein d’OBSERVATION.laboratory_test_result ou d’autres archétypes OBSERVATION relatifs aux rapports de laboratoire pour décrire l’échantillon faisant l’objet du rapport.\r\nDe plus, cet archétype peut également être imbriqué dans d’autres archétypes ENTRY ou CLUSTER, lorsque cela est cliniquement approprié.\r\n\r\nLe niveau de détail de cet archétype est susceptible de dépasser celui actuellement recueilli dans la plupart des laboratoires. Il a été délibérément conçu pour prendre en charge un prélèvement simple et unique d’un échantillon ; le prélèvement simultané de plusieurs échantillons dans le cadre d’une seule demande ; ainsi que des situations complexes où il est nécessaire d’enregistrer les moindres détails concernant la préparation et la subdivision d’un seul échantillon.\r\n\r\nLa sémantique exacte de plusieurs éléments de cet archétype peut varier en fonction du contexte fourni par l’archétype parent dans lequel il est imbriqué. Par exemple, l’élément « Méthode de prélèvement » dans le contexte d’un archétype INSTRUCTION correspond à la méthode de prélèvement demandée, tandis que ce même élément, dans le contexte d’un archétype ACTION à l’état « terminé », correspond à la méthode de prélèvement effective.\r\n\r\nD’autres archétypes complémentaires fourniront les détails concernant le « Récipient pour échantillons », la « Préparation de l’échantillon » et le « Transport de l’échantillon ».\r\n\r\nCet archétype a été conçu pour être utilisé avec l’archétype « Specimen container » de deux manières principales : \r\n- « Récipient pour échantillons » imbriqué dans « Échantillon » (par exemple lorsqu’un échantillon de sang veineux est réparti entre deux flacons, ou qu’un gros intestin entier est divisé en trois seaux) ; ou\r\n- « Échantillon » imbriqué dans « Récipient pour échantillons » (par exemple lorsqu’un seau de formol contient une section du gros intestin et un rectum, ou qu’un bocal contient cinq grains de beauté marqués individuellement).\r\n\r\nRemarque : le terme « prélèvement » utilisé dans cet archétype fait toujours référence à l’activité consistant à prélever un échantillon sur une personne. Il n’est pas destiné à désigner le transport de l’échantillon de la personne vers le laboratoire d’analyse.",
+          "misuse" : "À ne pas utiliser pour enregistrer des informations concernant des échantillons qui ne sont pas liés à une personne spécifique. Par exemple, des prélèvements d’eau de routine effectués dans une station de traitement d’eau ou des prélèvements ponctuels effectués dans des installations de production alimentaire.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "ca" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "ca"
+          },
+          "purpose" : "Registrar detalls sobre una mostra física recollida a un pacient o relacionada amb ell, amb finalitats de recerca, examen o anàlisi.",
+          "keywords" : [ "mostra", "laboratori", "recollida", "mostreig", "biòpsia", "teixit", "citologia", "microbiologia", "patologia", "histopatologia", "histologia", "laboratori", "líquid", "frotis", "sang", "exsudat", "sèrum", "plasma", "orina", "saliva", "secreció", "sinovial", "limfa", "excrements", "excrements", "ascitis", "expectorar", "hisop", "llet materna", "pus", "drenar líquid", "medul·la òssia", "cultura", "raspat", "aspirar", "flebotomia", "prova", "líquid cefaloraquidi", "líquid pleural", "resecció", "excissió" ],
+          "use" : "S'utilitza per registrar detalls sobre una mostra física recollida a un pacient o relacionada amb ell, amb finalitats de recerca, examen o anàlisi.\r\n\r\nAquest arquetip ha estat dissenyat específicament per utilitzar-se en els casos d'ús següents:\r\n- dins d'INSTRUCTION.service_request o un altre arquetip de tipus INSTRUCTION relacionat amb el laboratori, per descriure una mostra que s'ha de recollir o per descriure una mostra que acompanya una petició de laboratori;\r\n- dins un arquetip de tipus ACTION relacionat amb el laboratori per descriure la recollida de mostres o una mostra que s'ha recollit; o\r\n- dins d'OBSERVATION.laboratory_test_result o altres arquetips de tipus OBSERVATION d'informes de laboratori per descriure la mostra que se n'informa.\r\nA més, aquest arquetip també es pot niar dins d'altres arquetips de tipus ENTRY o CLUSTER, quan sigui clínicament apropiat.\r\n\r\nÉs probable que el nivell de detall d'aquest arquetip superi el que es recull actualment a la majoria dels laboratoris. Ha estat dissenyat a propòsit per atendre una recollida simple d'una sola mostra; recollida simultània de múltiples mostres amb una sola sol·licitud; i situacions complexes en què cal registrar detalls minuciosos sobre la preparació i subdivisió d'una sola mostra.\r\n\r\nLa semàntica d'alguns elements d'aquest arquetip pot canviar segons el context proporcionat per l'arquetip principal al qual estigui imbricat. Per exemple, l'element 'Mètode de recollida' dins el context d'un arquetip de tipus INSTRUCTION és el mètode de recollida sol·licitat, mentre que el mateix element dins el context d'un arquetip de tipus ACTION a l'estat 'completat' és el mètode de recollida real.\r\n\r\nAltres arquetips complementaris inclouran detalls sobre \"Contenidor de mostres\", \"Preparació de mostres\" i \"Transport de mostres\".\r\n\r\nAquest arquetip ha estat dissenyat per utilitzar-se juntament amb l'arquetip de contenidor de mostres de dues maneres principals:\r\n- 'Contenidor de mostra' imbricat dins de 'Mostra' (per exemple, quan una mostra de sang venosa es divideix en dos vials o una mostra de l'intestí gruixut es divideix en tres pots); o\r\n- 'Mostra' imbricada dins de 'Contenidor de mostra' (per exemple, quan un pot de formaldehid conté una secció d'intestí gruixut i un recte, o un flascó conté cinc mostres cutànies marcades individualment).\r\n\r\nCal tenir en compte: el terme \"recollida\" utilitzat en aquest arquetip sempre fa referència a l'activitat d'obtenir una mostra d'un individu. No vol representar el transport de la mostra des de l'individu fins al laboratori de proves.",
+          "misuse" : "No està destinat a ser utilitzat per registrar informació sobre mostres que no estiguin relacionades amb un pacient concret. Per exemple, mostres d'aigua d'una planta d'abastament d'aigua o mostres puntuals d'instal·lacions de producció d'aliments.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "es" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "es"
+          },
+          "purpose" : "Registrar detalles sobre una muestra física recogida a un paciente o relacionada con él, con fines de investigación, examen o análisis.",
+          "keywords" : [ "muestra", "laboratorio", "recogida", "muestreo", "biopsia", "tejido", "citología", "microbiología", "patología", "histopatología", "histología", "laboratorio", "líquido", "frotis", "sangre", "exudado", "suero", "plasma", "orina", "saliva", "secreción", "sinovial", "linfa", "heces", "excrementos", "ascitis", "expectorar", "hisopo", "leche materna", "pus", "drenar liquido", "médula ósea", "cultura", "raspado", "aspirar", "flebotomía", "prueba", "líquido cefalorraquídeo", "líquido pleural", "resección", "excisión" ],
+          "use" : "Se utiliza para registrar detalles sobre una muestra física recogida a un paciente o relacionada con él, con fines de investigación, examen o análisis.\r\n\r\nEste arquetipo ha sido diseñado específicamente para usarse en los siguientes casos de uso:\r\n- dentro de INSTRUCTION.service_request u otro arquetipo de tipo INSTRUCTION relacionado con el laboratorio, para describir una muestra que se va a recoger o para describir una muestra que acompaña a una petición de laboratorio;\r\n- dentro de un arquetipo de tipo ACTION relacionado con el laboratorio para describir la recogida de muestras o una muestra que se ha recogido; o\r\n- dentro de OBSERVATION.laboratory_test_result u otros arquetipos de tipo OBSERVATION de informes de laboratorio para describir la muestra que se informa.\r\nAdemás, este arquetipo también puede anidarse dentro de otros arquetipos de tipo ENTRY o CLUSTER, cuando sea clínicamente apropiado.\r\n\r\nEs probable que el nivel de detalle de este arquetipo supere el que se recoge actualmente en la mayoría de los laboratorios. Ha sido diseñado a propósito para atender una recogida simple de una sola muestra; recogida simultánea de múltiples muestras con una sola solicitud; y situaciones complejas en las que es necesario registrar detalles minuciosos sobre la preparación y subdivisión de una sola muestra.\r\n\r\nLa semántica de algunos elementos de este arquetipo puede cambiar según el contexto proporcionado por el arquetipo principal al que esté anidado. Por ejemplo, el elemento 'Método de recogida' dentro del contexto de un arquetipo de tipo INSTRUCTION, es el método de recogida solicitado, mientras que el mismo elemento dentro del contexto de un arquetipo de tipo ACTION en el estado 'completado', es el método de recogida real.\r\n\r\nOtros arquetipos complementarios incluirán detalles sobre \"Contenedor de muestras\", \"Preparación de muestras\" y \"Transporte de muestras\".\r\n\r\nEste arquetipo ha sido diseñado para usarse junto con el arquetipo de contenedor de muestras de dos maneras principales:\r\n- 'Contenedor de muestra' anidado dentro de 'Muestra' (por ejemplo, cuando una muestra de sangre venosa se divide en dos viales o una muestra del intestino grueso se divide en tres botes); o\r\n- 'Muestra' anidada dentro de 'Contenedor de muestra' (por ejemplo, cuando un bote de formaldehído contiene una sección de intestino grueso y un recto, o un frasco contiene cinco muestras cutáneas marcadas individualmente).\r\n\r\nA tener en cuenta: el término \"recogida\" utilizado en este arquetipo siempre se refiere a la actividad de obtener una muestra de un individuo. No pretende representar el transporte de la muestra desde el individuo hasta el laboratorio de pruebas.",
+          "misuse" : "No está destinado a ser utilizado para registrar información sobre muestras que no estén relacionadas con un paciente en concreto. Por ejemplo, muestras de agua de una planta de abastecimiento de agua o muestras puntuales de instalaciones de producción de alimentos.",
           "originalResourceUri" : { },
           "otherDetails" : { }
         }
@@ -3227,7 +3424,10 @@
         "pt-br" : { },
         "nb" : { },
         "de" : { },
-        "sv" : { }
+        "sv" : { },
+        "fr" : { },
+        "ca" : { },
+        "es" : { }
       },
       "termBindings" : { },
       "terminologyExtracts" : { },
@@ -3315,6 +3515,48 @@
         "name" : "Mona Saleh"
       },
       "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "fr"
+      },
+      "author" : {
+        "name" : "Jonas Bucher",
+        "organisation" : "Cistec AG",
+        "email" : "jonas.bucher@cistec.com"
+      },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "ca"
+      },
+      "author" : {
+        "name" : "Julio de Sosa",
+        "organisation" : "Servei Català de la Salut",
+        "email" : "juliodesosa@catsalut.cat"
+      },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "es"
+      },
+      "author" : {
+        "name" : "Julio de Sosa",
+        "organisation" : "Servei Català de la Salut",
+        "email" : "juliodesosa@catsalut.cat"
+      },
+      "otherDetails" : { }
     } ]
   }, {
     "@type" : "TEMPLATE_OVERLAY",
@@ -3327,7 +3569,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "97F0D3BB6CACF9297BB434EDE9624022"
+        "PARENT:MD5-CAM-1.0.1" : "0ADCCEE0B479EBC26653C18C49B07B19"
       },
       "details" : {
         "de" : {
@@ -3390,6 +3632,21 @@
           "copyright" : "© openEHR Foundation",
           "originalResourceUri" : { },
           "otherDetails" : { }
+        },
+        "fr" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "fr"
+          },
+          "purpose" : "Pour enregistrer les informations relatives à une organisation telles qu'elles sont connues ou entendues dans le cadre de la documentation clinique.",
+          "keywords" : [ "organisation, prestataire, soignant, réseau, groupe" ],
+          "use" : "À utiliser pour enregistrer les informations relatives à une organisation telles qu’elles sont connues ou entendues dans le cadre de la documentation clinique, souvent de manière ponctuelle ou lorsqu’il n’est pas approprié ou possible d’utiliser un registre ou un index démographique officiel. Exemples :\r\n- le détenteur d’une directive anticipée de soins, à l’aide du SLOT « Copyholder » (détenteur) au sein de l’archétype EVALUATION.advance_care_directive ; ou\r\n- le nom et les coordonnées d’une organisation fournissant des soins à domicile à une personne.\r\n\r\nCet archétype a été conçu pour contenir les informations relatives à des entités officiellement reconnues, telles qu’une entreprise enregistrée, un hôpital et ses « sous-organisations » reconnues, par exemple une clinique satellite ou un service de soins à domicile fonctionnant de manière distincte ou spécialisée. Il peut également être utilisé pour contenir les coordonnées de réseaux ou de groupes plus informels, tels qu’un groupe de soutien communautaire local.\r\n\r\nCet archétype pourrait également servir de substitut aux données démographiques officielles lors de l’examen d’un modèle avec des experts du domaine — par exemple, lors d’une évaluation où les évaluateurs s’attendraient à voir les coordonnées d’une organisation figurer sur un formulaire d’évaluation.",
+          "misuse" : "À ne pas utiliser pour enregister, remplacer ou tenir à jour un registre ou un index officiel. Utilisez à cette fin un index officiel des prestataires de soins de santé, ou des archétypes basés sur le modèle d’informations démographiques openEHR.\r\n\r\nÀ ne pas utiliser pour représenter le lieu de soins et des éléments de données similaires qui doivent être représentés de manière formelle dans le dossier médical à l’aide des attributs du modèle de référence.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
         }
       }
     },
@@ -3442,7 +3699,8 @@
         "en" : { },
         "nb" : { },
         "de" : { },
-        "sv" : { }
+        "sv" : { },
+        "fr" : { }
       },
       "termBindings" : { },
       "terminologyExtracts" : { },
@@ -3502,6 +3760,20 @@
         "email" : "liv.laugen@ous-hf.no, john.tore.valand@helse-bergen.no, john.tore.valand@helse-vest-ikt.no, varntzen@ous-hf.no, kanika.kuwelker@helse-vest-ikt.no"
       },
       "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "fr"
+      },
+      "author" : {
+        "name" : "Jonas Bucher",
+        "organisation" : "Cistec AG",
+        "email" : "jonas.bucher@cistec.com"
+      },
+      "otherDetails" : { }
     } ]
   }, {
     "@type" : "TEMPLATE_OVERLAY",
@@ -3514,7 +3786,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "DA9FD834B9864E87235D863A313D152B"
+        "PARENT:MD5-CAM-1.0.1" : "CD21C16BEF470E3B1A24F31D027D3F0B"
       },
       "details" : {
         "de" : {
@@ -3635,6 +3907,21 @@
           "keywords" : [ ],
           "use" : "*Use to record details of a person as they are known or understood in the course of clinical documentation, often ad hoc or when it is not appropriate or possible to use a formal demographic register or index. Examples include:\r\n- the copyholder of an advanced care record, using the 'Copyholder' SLOT within the EVALUATION.advance_care_directive archetype;\r\n- the role and contact details of a named contact person within an organisation, using the 'Contact person' SLOT within the CLUSTER.organisation archetype;\r\n- details about a relative in a family history record, using the 'Family member details' SLOT within the openEHR-EHR-EVALUATION.family_history archetype; \r\n- the name of the person who collected a laboratory specimen from a patient, using the 'Specimen collector details' within the CLUSTER.specimen archetype; or\r\n- a witness to a fall or accident, using the 'Witness' SLOT within the CLUSTER.health_event archetype.\r\n\r\nIn most simple clinical recording use cases, the unstructured 'Name' element within the CLUSTER.person archetype will be sufficient to record the name of a person as part of a health record. However, in circumstances where a structured name is necessary or desirable for clinical recording purposes, nest this archetype within the 'Structured name' SLOT in CLUSTER.person archetype. If the CLUSTER.structured_name archetype is nested within the 'Structured name' SLOT, any or all of the data elements can be combined together as a text string and represented in the 'Name' element, as long as they are consistent.\r\n\r\nThis archetype could also be used as a proxy for formal demographic data when reviewing a template with domain experts - for example, an assessment where reviewers would expect to see a person's details at the top of the assessment form.(en)",
           "misuse" : "*Not to be used to represent or replace formal identification management or for the purposes of maintaining an official demographic register or index. Use a formal Master Patient Index or Health Provider Index for this purpose, or archetypes based on the openEHR Demographic Information Model.\r\n\r\nNot to be used to represent the subject of care, participants or author of the record and similar data elements that should be represented formally in the health record using the Reference Model attributes.\r\n\r\nNot to be used to record the date of birth of an individual - use the 'Date of birth' data element within the EVALUATION.birth_summary for this purpose\r\n\r\nNot to be used to record biometric detail or biomarkers about an individual - use a specific ENTRY archetype for this purpose.(en)",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "fr" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "fr"
+          },
+          "purpose" : "Pour enregistrer les informations relatives à une personne telles qu'elles sont connues ou entendues dans le cadre de la documentation clinique.",
+          "keywords" : [ "prestataire de soins, aidant, membre du personnel, professionnel de santé, proche, parent, praticien, témoin, ami, voisin, enfant, famille, frère, sœur, parent, personne" ],
+          "use" : "À utiliser pour enregistrer les informations relatives à une personne telles qu’elles sont connues ou entendues dans le cadre de la documentation clinique, souvent de manière ponctuelle ou lorsqu’il n’est pas approprié ou possible d’utiliser un registre ou un index démographique officiel. Exemples :\r\n- le détenteur d’une directive anticipée de soins, en utilisant le SLOT « Copyholder » au sein de l’archétype EVALUATION.advance_care_directive ;\r\n- le rôle et les coordonnées d’une personne de contact désignée au sein d’une organisation, en utilisant le SLOT « Contact person » de l’archétype CLUSTER.organisation ;\r\n- les informations concernant un proche dans un dossier d’antécédents familiaux, en utilisant le SLOT « Family member details » de l’archétype openEHR-EHR-EVALUATION.family_history ; \r\n- le nom de la personne ayant prélevé un échantillon de laboratoire sur un patient, à l’aide du SLOT « Specimen collector details » de l’archétype CLUSTER.specimen ; ou\r\n- un témoin d’une chute ou d’un accident, à l’aide du SLOT « Witness » de l’archétype CLUSTER.health_event.\r\n\r\nDans la plupart des cas d’utilisation simples de la documentation clinique, l’élément non structuré « Name » de l’archétype CLUSTER.person suffira pour enregistrer le nom d’une personne dans un dossier médical. Toutefois, dans les cas où un nom structuré est nécessaire ou souhaitable à des fins de documentation clinique, imbriquez l’archétype CLUSTER.structured_name dans le SLOT « Structured name ».\r\n\r\nCet archétype pourrait également servir de substitut aux données démographiques formelles lors de la révision d’un modèle avec des experts du domaine — par exemple, dans le cadre d’une évaluation où les évaluateurs s’attendent à voir les coordonnées d’une personne en haut du formulaire d’évaluation.",
+          "misuse" : "À ne pas utiliser pour enregister la gestion formelle de l’identification, ni à des fins de tenue d’un registre ou d’un index démographique officiel. Utilisez un index principal des patients (Master Patient Index) ou un index des prestataires de soins (Health Provider Index) officiel à cette fin, ou encore des archétypes basés sur le modèle d’informations démographiques openEHR.\r\n\r\nÀ ne pas utiliser pour représenter le sujet des soins, les participants ou l’auteur du dossier, ni des éléments de données similaires qui doivent être représentés formellement dans le dossier de santé à l’aide des attributs du modèle de référence.\r\n\r\nÀ ne pas utiliser pour enregister la date de naissance d’une personne – utilisez l’élément de données « Date of birth » au sein de l'archétype EVALUATION.birth_summary à cette fin.\r\n\r\nÀ ne pas utiliser pour enregistrer des données biométriques ou des biomarqueurs concernant une personne – utilisez un archétype ENTRY spécifique à cette fin.",
           "originalResourceUri" : { },
           "otherDetails" : { }
         }
@@ -3766,7 +4053,8 @@
             "description" : "Um ser humano individual."
           }
         },
-        "el" : { }
+        "el" : { },
+        "fr" : { }
       },
       "termBindings" : { },
       "terminologyExtracts" : { },
@@ -3884,6 +4172,20 @@
         "name" : "Erasmia Partafylla",
         "organisation" : "Sigmasoft",
         "email" : "c.partafylla@sigmasoft.gr"
+      },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "fr"
+      },
+      "author" : {
+        "name" : "Jonas Bucher",
+        "organisation" : "Cistec AG",
+        "email" : "jonas.bucher@cistec.com"
       },
       "otherDetails" : { }
     } ]
@@ -4517,6 +4819,34 @@
       "codeString" : "nl"
     },
     "author" : { },
+    "otherDetails" : { }
+  }, {
+    "@type" : "TRANSLATION_DETAILS",
+    "language" : {
+      "terminologyId" : {
+        "value" : "ISO_639-1"
+      },
+      "codeString" : "pt-pt"
+    },
+    "author" : {
+      "name" : "Hugo Silva",
+      "organisation" : "University of Minho",
+      "email" : "pg50416@uminho.pt"
+    },
+    "otherDetails" : { }
+  }, {
+    "@type" : "TRANSLATION_DETAILS",
+    "language" : {
+      "terminologyId" : {
+        "value" : "ISO_639-1"
+      },
+      "codeString" : "ja"
+    },
+    "author" : {
+      "name" : "Shinji KOBAYASHI",
+      "organisation" : "NPO openEHR Japan",
+      "email" : "skoba@moss.gr.jp"
+    },
     "otherDetails" : { }
   } ]
 }
