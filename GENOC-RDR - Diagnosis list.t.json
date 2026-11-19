@@ -22,10 +22,10 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0-alpha.5",
+      "sem_ver" : "1.0.0-alpha.6",
       "build_uid" : "",
       "PARENT:MD5-CAM-1.0.1" : "45E854C074D1195F3280B279C265B7C7",
-      "MD5-CAM-1.0.1" : "95d99dd64847021387f21fe081d2a397"
+      "MD5-CAM-1.0.1" : "ea9fc13dbdc6b279928851f3aae7fc94"
     },
     "details" : {
       "de" : {
@@ -2839,6 +2839,13 @@
             "text" : "Specialty",
             "description" : "The relationship or role of the individual to the subject of the health record.",
             "comment" : "For example - the copyholder of an advance care record; contact person in an organisation; relative in a family history entry; specimen collector; or witness to a fall or accident. If the individual being described using this archetype is the subject of the health record, then this data element is redundant."
+          },
+          "at0001.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0001.1",
+            "text" : "Consultant name",
+            "description" : "The unstructured name for the individual.",
+            "comment" : "The content of this data element may be derived from one or more components from CLUSTER.structured_name combined together as a text string. For example: 'John Markham', 'Professor Sir John Markham', 'John Markham Jnr MP'."
           }
         },
         "nb" : { },
