@@ -1,18 +1,25 @@
-archetype (adl_version=1.4; uid=d8b03cd4-44ab-4ecc-afb4-fd18512e6b65)
+﻿archetype (adl_version=1.4; uid=d8b03cd4-44ab-4ecc-afb4-fd18512e6b65)
 	openEHR-EHR-CLUSTER.genomic_deletion_variant.v1
 
 concept
-	[at0000]
-
+	[at0000]	-- Genomic deletion variant
 language
 	original_language = <[ISO_639-1::en]>
 	translations = <
 		["de"] = <
 			language = <[ISO_639-1::de]>
 			author = <
-				["name"] = <"Aurelie Tomczak, Natalia Strauch">
-				["organisation"] = <"Institute of Pathology, University Hospital Heidelberg, Germany, Medizinische Hochschule Hannover">
-				["email"] = <"au.tomczak@yahoo.com, Strauch.Natalia@mh-hannover.de">
+				["name"] = <"Aurelie Tomczak, Natalia Strauch, Alina Rehberg, Hendrik Heiser">
+				["organisation"] = <"Institute of Pathology, University Hospital Heidelberg, Germany, Medizinische Hochschule Hannover, CISTEC AG">
+				["email"] = <"au.tomczak@yahoo.com, Strauch.Natalia@mh-hannover.de, rehberg.alina@mh-hannover.de, hendrik.heiser@cistec.com">
+			>
+		>
+		["sv"] = <
+			language = <[ISO_639-1::sv]>
+			author = <
+				["name"] = <"Manna Vosta">
+				["organisation"] = <"Karolinska University Hospital">
+				["email"] = <"manna.vosta@regionstockholm.se">
 			>
 		>
 		["nb"] = <
@@ -24,56 +31,68 @@ language
 			>
 		>
 	>
-
 description
 	original_author = <
-		["date"] = <"2017-02-23">
 		["name"] = <"Cecilia Mascia">
 		["organisation"] = <"CRS4, Italy">
 		["email"] = <"cecilia.mascia@crs4.it">
+		["date"] = <"2017-02-23">
 	>
-	lifecycle_state = <"published">
-	other_contributors = <"Vebjørn Arntzen, Oslo University Hospital, Norway (openEHR Editor)","Silje Ljosland Bakke, Helse Vest IKT AS, Norway (openEHR Editor)","SB Bhattacharyya, Sudisa Consultancy Services, India","Francesca Frexia, CRS4 - Center for advanced studies, research and development in Sardinia, Italy","Gideon Giacomelli, Charité Berlin, Germany","Heather Grain, Llewelyn Grain Informatics, Australia","Evelyn Hovenga, EJSH Consulting, Australia","Christina Jaeger-Schmidt, Heidelberg University Hospital, Germany","Florian Kaercher, Charité Berlin, Germany","Heather Leslie, Atomica Informatics, Australia (openEHR Editor)","Cecilia Mascia, CRS4, Italy (openEHR Editor)","Ian McNicoll, freshEHR Clinical Informatics, United Kingdom (openEHR Editor)","Andrej Orel, Marand d.o.o., Slovenia","Simon Schumacher, HiGHmed, Germany","Natalia Strauch, Medizinische Hochschule Hannover, Germany","Aurelie Tomczak, Uniklinikum Heidelberg, Germany","Paolo Uva, CRS4, Italy","Gianluigi Zanetti, CRS4, Italy">
 	details = <
 		["de"] = <
 			language = <[ISO_639-1::de]>
-			purpose = <"Zur Darstellung von Informationen über die in einer Sequenz beobachteten \"Deletion variant\" menschlicher DNA.">
-			keywords = <"Deletion","Variation","genetisch","genomisch","Variante","DNA","Chromosom","Mutation","Nukleotid">
-			use = <"Verwenden Sie diesen Archetyp, um die Details einer \"Deletion variant\" menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurde.
+			purpose = <"Zur Erfassung von Informationen über die in einer Sequenz beobachteten Deletionsvariante menschlicher DNA.">
+			use = <"Zu verwenden für die Erfassung von Details einer Deletionsvariante menschlicher DNA, die in einer genomischen Sequenz beobachtet wurde.
 
 Dieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann aber auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden, sofern dies klinisch angemessen ist.
 
 In den Beispielen in diesem Archetyp sollen Nukleotide in Kleinbuchstaben nur die veränderten Positionen der DNA-Sequenz hervorheben.
 
 Alle Definitionen und Beispiele in diesem Archetyp folgen dem HGVS-Standard.">
-			misuse = <"Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA oder jeglicher Art von RNA oder Protein.">
+			keywords = <"Deletion", "Variation", "genetisch", "genomisch", "Variante", "DNA", "Chromosom", "Mutation", "Nukleotid">
+			misuse = <"Nicht zur Erfassung von Informationen über Varianten nicht-menschlicher DNA oder jeglicher Art von RNA oder Protein.">
+		>
+		["sv"] = <
+			language = <[ISO_639-1::sv]>
+			purpose = <"Att registrera uppgifter om en deletionsvariant i humant DNA som observerats i en genomisk sekvens.">
+			use = <"Används för att registrera uppgifter om en deletionsvariant i humant DNA som observerats i en genomisk sekvens.
+
+Används för att nästlas i SLOT ”Structured variant” i arketypen CLUSTER.genomic_variant_result. Arketypen kan även användas i andra ENTRY- eller CLUSTER-arketyper när det är kliniskt lämpligt.
+
+I exemplen i den här arketypen markerar nukleotider utskrivna i gemener endast de positioner i DNA-sekvensen som har förändrats.
+
+Alla definitioner och exempel i arketypen följer HGVS-nomenklaturen.">
+			keywords = <"deletion", "deletionsvariant", "variation", "genetik", "genomik", "variant", "DNA", "kromosom", "mutation", "nukleotid">
+			misuse = <"Ska inte användas för att registrera varianter i DNA från andra arter än människa eller varianter i RNA eller protein.">
 		>
 		["nb"] = <
 			language = <[ISO_639-1::nb]>
 			purpose = <"For å registrere detaljene om en delesjonsvariant i humant DNA, funnet i en genomisk sekvens.">
-			keywords = <"delesjon","genetikk","genom","variant","allel","DNA","kromosom","mutasjon","nukleotid","sekvensering">
 			use = <"Brukes for å registrere detaljene om en delesjonsvariant i humant DNA, funnet i en genomisk sekvens.
 
 Denne arketypen har blitt laget for å brukes i SLOT'et \"'Strukturert variantbeskrivelse'\" i arketypen CLUSTER.genomic_variant_result. Den kan også brukes i andre ENTRY- eller CLUSTER-arketyper der det er klinisk hensiktsmessig.
 
 I eksemplene i denne arketypen er det brukt små bokstaver på nukleotidene for å markere endringen/-e i DNA-sekvensen.
 Alle definisjoner og eksempler i denne arketypen følger HGVS-nomenklaturen.">
+			keywords = <"delesjon", "genetikk", "genom", "variant", "allel", "DNA", "kromosom", "mutasjon", "nukleotid", "sekvensering">
 			misuse = <"Skal ikke brukes til å registrere informasjon om varianter av ikke-humant DNA, eller noen form for RNA eller protein.">
 		>
 		["en"] = <
 			language = <[ISO_639-1::en]>
 			purpose = <"To record the details about a deletion variant of human DNA, observed in a genomic sequence.">
-			keywords = <"deletion","variation","genetic","genomic","variant","DNA","chromosome","mutation","nucleotide">
-			copyright = <"© openEHR Foundation">
 			use = <"Use to record the details about a deletion variant of human DNA, observed in a genomic sequence.
 
 This archetype has been specifically designed to be used in the 'Structured variant' SLOT within the CLUSTER.genomic_variant_result archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.
 
 In the examples in this archetype, lower case nucleotides are only intended to highlight the changed positions of the DNA sequence.
 All definitions and examples in this archetype follow the HGVS nomenclature.">
+			keywords = <"deletion", "variation", "genetic", "genomic", "variant", "DNA", "chromosome", "mutation", "nucleotide">
 			misuse = <"Not to be used to record information about variants of non-human DNA, or any kind of RNA or protein.">
+			copyright = <"© openEHR Foundation">
 		>
 	>
+	lifecycle_state = <"published">
+	other_contributors = <"Vebjørn Arntzen, Oslo University Hospital, Norway (openEHR Editor)", "Silje Ljosland Bakke, Helse Vest IKT AS, Norway (openEHR Editor)", "SB Bhattacharyya, Sudisa Consultancy Services, India", "Francesca Frexia, CRS4 - Center for advanced studies, research and development in Sardinia, Italy", "Gideon Giacomelli, Charité Berlin, Germany", "Heather Grain, Llewelyn Grain Informatics, Australia", "Evelyn Hovenga, EJSH Consulting, Australia", "Christina Jaeger-Schmidt, Heidelberg University Hospital, Germany", "Florian Kaercher, Charité Berlin, Germany", "Heather Leslie, Atomica Informatics, Australia (openEHR Editor)", "Cecilia Mascia, CRS4, Italy (openEHR Editor)", "Ian McNicoll, freshEHR Clinical Informatics, United Kingdom (openEHR Editor)", "Andrej Orel, Marand d.o.o., Slovenia", "Simon Schumacher, HiGHmed, Germany", "Natalia Strauch, Medizinische Hochschule Hannover, Germany", "Aurelie Tomczak, Uniklinikum Heidelberg, Germany", "Paolo Uva, CRS4, Italy", "Gianluigi Zanetti, CRS4, Italy">
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
 		["custodian_organisation"] = <"openEHR Foundation">
@@ -83,9 +102,9 @@ Sequence Variant Nomenclature - DNA Recommendations - Deletion Variant [Internet
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"4FB63ECCC6FB04AA640F8B2F731487A4">
-		["build_uid"] = <"9e865cfb-29dc-4b7f-a816-be2c9c225026">
-		["revision"] = <"1.0.3">
+		["MD5-CAM-1.0.1"] = <"05B715B12F42BE1DD6F0510EF2E6820A">
+		["build_uid"] = <"174d53b5-39e0-4142-bcf7-b55e00ab17fd">
+		["revision"] = <"1.0.5">
 	>
 
 definition
@@ -174,28 +193,56 @@ ontology
 		["de"] = <
 			items = <
 				["at0000"] = <
-					text = <"Genomic deletion variant">
-					description = <"Eine menschliche genetische Sequenzänderung, bei der im Vergleich zu einer genomischen Referenzsequenz ein oder mehrere Nukleotide nicht vorhanden sind (deleted).">
-					comment = <"For example: changing \"AGAAtCACA\" to \"AGAA_CACA\".">
+					text = <"Genomische Deletionsvariante">
+					description = <"Eine menschliche genetische Sequenzänderung, bei der im Vergleich zu einer genomischen Referenzsequenz ein oder mehrere Nukleotide nicht vorhanden sind (deletiert).">
+					comment = <"Zum Beispiel: Änderung von \"AGAAtCACA\" in \"AGAA_CACA\".">
 				>
 				["at0001"] = <
-					text = <"Start position">
-					description = <"Position of the deleted nucleotide or the first nucleotide of the deleted range.">
-					comment = <"For example: for a variant where the reference sequence \"AGAatcACA\" is changed to \"AGA___ACA\" the start position is 4.">
+					text = <"Startposition">
+					description = <"Position des deletierten Nukleotids oder des ersten Nukleotids des deletierten Bereichs.">
+					comment = <"Zum Beispiel: Bei einer Variante, bei der die Referenzsequenz „AGAatcACA“ in „AGA___ACA“ geändert wird, ist die Startposition 4.">
 				>
 				["at0005"] = <
-					text = <"End position">
-					description = <"Position of the last nucleotide of the deleted range.">
-					comment = <"For example: for a variant where the reference sequence \"AGAatcACA\" is changed to \"AGA___ACA\" the end position is 6.">
+					text = <"Endposition">
+					description = <"Position des letzten Nukleotids des deletierten Bereichs.">
+					comment = <"Zum Beispiel: Bei einer Variante, bei der die Referenzsequenz „AGAatcACA“ in „AGA___ACA“ geändert wird, ist die Endposition 6.">
 				>
 				["at0008"] = <
-					text = <"Deleted sequence">
-					description = <"The deleted nucleotide or sequence.">
-					comment = <"For example: for a variant where the reference sequence \"AGAatcACA\" is changed to \"AGA___ACA\" the deleted sequence is \"ATC\".">
+					text = <"Deletierte Sequenz">
+					description = <"Das deletierte Nukleotid oder die deletierte Sequenz.">
+					comment = <"Zum Beispiel: Bei einer Variante, bei der die Referenzsequenz „AGAatcACA“ in „AGA___ACA“ geändert wird, lautet die deletierte Sequenz „ATC“.">
 				>
 				["at0009"] = <
-					text = <"Reference sequence">
-					description = <"The sequence file used as a reference to describe this variant.">
+					text = <"Referenzsequenz">
+					description = <"Die Sequenzdatei, die als Referenz zur Beschreibung dieser Variante dient.">
+				>
+			>
+		>
+		["sv"] = <
+			items = <
+				["at0000"] = <
+					text = <"Genomisk deletionsvariant">
+					description = <"En genetisk sekvensförändring hos människa där en eller flera nukleotider saknas jämfört med en genomisk referenssekvens.">
+					comment = <"Exempelvis ändras ”AGAAtCACA” till ”AGAA_CACA”.">
+				>
+				["at0001"] = <
+					text = <"Startposition">
+					description = <"Positionen för den borttagna nukleotiden eller den första nukleotiden i det borttagna området.">
+					comment = <"Exempelvis om referenssekvensen ”AGAatcACA” ändras till ”AGA___ACA” är startpositionen 4.">
+				>
+				["at0005"] = <
+					text = <"Slutposition">
+					description = <"Positionen för den sista nukleotiden i det borttagna området.">
+					comment = <"Exempelvis om referenssekvensen ”AGAatcACA” ändras till ”AGA___ACA” är slutpositionen 6.">
+				>
+				["at0008"] = <
+					text = <"Borttagen sekvens">
+					description = <"Den borttagna nukleotiden eller sekvensen.">
+					comment = <"Exempelvis om referenssekvensen ”AGAatcACA” ändras till ”AGA___ACA” är den borttagna sekvensen ”ATC”.">
+				>
+				["at0009"] = <
+					text = <"Referenssekvens">
+					description = <"Sekvensfilen som används som referens för att beskriva varianten.">
 				>
 			>
 		>
