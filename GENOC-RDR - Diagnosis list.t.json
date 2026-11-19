@@ -25,7 +25,7 @@
       "sem_ver" : "1.0.0-alpha.6",
       "build_uid" : "",
       "PARENT:MD5-CAM-1.0.1" : "45E854C074D1195F3280B279C265B7C7",
-      "MD5-CAM-1.0.1" : "ea9fc13dbdc6b279928851f3aae7fc94"
+      "MD5-CAM-1.0.1" : "c14a2246a79cf00e0e9fd62ab2aba069"
     },
     "details" : {
       "de" : {
@@ -1921,7 +1921,40 @@
       "@type" : "C_COMPLEX_OBJECT",
       "rmTypeName" : "CLUSTER",
       "nodeId" : "at0000.1",
-      "attributes" : [ ],
+      "attributes" : [ {
+        "@type" : "C_ATTRIBUTE",
+        "rmAttributeName" : "items",
+        "children" : [ {
+          "@type" : "C_COMPLEX_OBJECT",
+          "rmTypeName" : "ELEMENT",
+          "nodeId" : "at0001.1",
+          "attributes" : [ {
+            "@type" : "C_ATTRIBUTE",
+            "rmAttributeName" : "value",
+            "children" : [ {
+              "@type" : "C_COMPLEX_OBJECT",
+              "rmTypeName" : "DV_CODED_TEXT",
+              "occurrences" : "1..1",
+              "attributes" : [ {
+                "@type" : "C_ATTRIBUTE",
+                "rmAttributeName" : "defining_code",
+                "children" : [ {
+                  "@type" : "C_TERMINOLOGY_CODE",
+                  "rmTypeName" : "TERMINOLOGY_CODE",
+                  "occurrences" : "0..1",
+                  "terminologyId" : {
+                    "value" : "Clinical Diagnosis List Ascertainment Route"
+                  },
+                  "constraint" : [ "ac0.1" ],
+                  "selectedTerminologies" : [ "Clinical Diagnosis List Ascertainment Route" ]
+                } ]
+              } ],
+              "attributeTuples" : [ ]
+            } ]
+          } ],
+          "attributeTuples" : [ ]
+        } ]
+      } ],
       "attributeTuples" : [ ]
     },
     "terminology" : {
@@ -1930,7 +1963,11 @@
       "termDefinitions" : {
         "en" : { }
       },
-      "termBindings" : { },
+      "termBindings" : {
+        "Clinical Diagnosis List Ascertainment Route" : {
+          "ac0.1" : "terminology://fhir.hl7.org/ValueSet/$expand?url=http://genoceanic.org.uk/fhir/ValueSet/clinical-diagnosis-list-ascertainment-route"
+        }
+      },
       "terminologyExtracts" : { },
       "valueSets" : { }
     },
@@ -2772,26 +2809,32 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
-          "nodeId" : "at0003.1",
+          "occurrences" : "0..1",
+          "nodeId" : "at0004.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "value",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_IDENTIFIER",
-              "defaultValue" : {
-                "@type" : "DV_IDENTIFIER"
-              },
-              "attributes" : [ ],
+              "rmTypeName" : "DV_CODED_TEXT",
+              "occurrences" : "1..1",
+              "attributes" : [ {
+                "@type" : "C_ATTRIBUTE",
+                "rmAttributeName" : "defining_code",
+                "children" : [ {
+                  "@type" : "C_TERMINOLOGY_CODE",
+                  "rmTypeName" : "TERMINOLOGY_CODE",
+                  "occurrences" : "0..1",
+                  "terminologyId" : {
+                    "value" : "Clinical Diagnosis specialties"
+                  },
+                  "constraint" : [ "ac0.1" ],
+                  "selectedTerminologies" : [ "Clinical Diagnosis specialties" ]
+                } ]
+              } ],
               "attributeTuples" : [ ]
             } ]
           } ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ELEMENT",
-          "nodeId" : "at0004.1",
-          "attributes" : [ ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
@@ -2839,13 +2882,6 @@
             "text" : "Specialty",
             "description" : "The relationship or role of the individual to the subject of the health record.",
             "comment" : "For example - the copyholder of an advance care record; contact person in an organisation; relative in a family history entry; specimen collector; or witness to a fall or accident. If the individual being described using this archetype is the subject of the health record, then this data element is redundant."
-          },
-          "at0001.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001.1",
-            "text" : "Consultant name",
-            "description" : "The unstructured name for the individual.",
-            "comment" : "The content of this data element may be derived from one or more components from CLUSTER.structured_name combined together as a text string. For example: 'John Markham', 'Professor Sir John Markham', 'John Markham Jnr MP'."
           }
         },
         "nb" : { },
@@ -2857,7 +2893,11 @@
         "el" : { },
         "fr" : { }
       },
-      "termBindings" : { },
+      "termBindings" : {
+        "Clinical Diagnosis specialties" : {
+          "ac0.1" : "terminology://fhir.hl7.org/ValueSet/$expand?url=http://genoceanic.org.uk/fhir/ValueSet/clinical-diagnosis-list-medical-specialties"
+        }
+      },
       "terminologyExtracts" : { },
       "valueSets" : { }
     },
