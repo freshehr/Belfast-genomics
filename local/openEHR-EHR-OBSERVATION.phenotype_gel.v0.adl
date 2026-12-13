@@ -30,7 +30,7 @@ description
 		["original_namespace"] = <"uk.org.clinicalmodels">
 		["original_publisher"] = <"UK Clinical Models">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"F603C93A514F67A1D123D45A65711EAC">
+		["MD5-CAM-1.0.1"] = <"56ab59c99809094f8dfdd152c6891cea">
 		["build_uid"] = <"0fc7d203-059a-4df4-992c-01820e05baf8">
 		["revision"] = <"0.0.1-alpha">
 	>
@@ -50,6 +50,11 @@ definition
 									}
 									CLUSTER[at0004] occurrences matches {0..*} matches {    -- Statement
 										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[at0011] occurrences matches {0..1} matches {    -- Phenotype description
+												value matches {
+													DV_TEXT matches {*}
+												}
+											}
 											ELEMENT[at0006] occurrences matches {0..1} matches {    -- Phenotype identifier
 												value matches {
 													DV_TEXT matches {*}
@@ -67,27 +72,6 @@ definition
 													}
 												}
 											}
-											ELEMENT[at0011] occurrences matches {0..1} matches {    -- Phenotype description
-												value matches {
-													DV_TEXT matches {*}
-												}
-											}
-											ELEMENT[at0012] occurrences matches {0..1} matches {    -- HPO build number
-												value matches {
-													DV_TEXT matches {*}
-												}
-											}
-											ELEMENT[at0013] occurrences matches {0..1} matches {    -- Phenotype progression modifier
-												value matches {
-													DV_CODED_TEXT matches {
-														defining_code matches {
-															[local::
-															at0014,    -- Progressive
-															at0015]    -- Nonprogressive
-														}
-													}
-												}
-											}
 											ELEMENT[at0016] occurrences matches {0..1} matches {    -- Phenotype laterality modifier
 												value matches {
 													DV_CODED_TEXT matches {
@@ -97,6 +81,17 @@ definition
 															at0018,    -- Unilateral
 															at0019,    -- Bilateral
 															at0020]    -- Left
+														}
+													}
+												}
+											}
+											ELEMENT[at0013] occurrences matches {0..1} matches {    -- Phenotype progression modifier
+												value matches {
+													DV_CODED_TEXT matches {
+														defining_code matches {
+															[local::
+															at0014,    -- Progressive
+															at0015]    -- Nonprogressive
 														}
 													}
 												}
@@ -144,6 +139,18 @@ definition
 															at0041]    -- Profound
 														}
 													}
+												}
+											}
+											ELEMENT[at0012] occurrences matches {0..1} matches {    -- HPO build number
+												value matches {
+													DV_TEXT matches {*}
+												}
+											}
+											ELEMENT[at0044] occurrences matches {0..1} matches {    -- Phenotype onset
+												value matches {
+													DV_DATE_TIME matches {*}
+													DV_DURATION matches {*}
+													DV_TEXT matches {*}
 												}
 											}
 										}
@@ -348,6 +355,10 @@ ontology
 					text = <"Extension">
 					description = <"Additional information required to capture local context or to align with other reference models/formalisms.">
 					comment = <"e.g. Local hospital departmental infomation or additional metadata to align with HL7 or CDISC equivalents.">
+				>
+				["at0044"] = <
+					text = <"Phenotype onset">
+					description = <"">
 				>
 			>
 		>
