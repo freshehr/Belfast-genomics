@@ -30,7 +30,7 @@ description
 		["original_namespace"] = <"uk.org.openehr">
 		["original_publisher"] = <"openEHR UK">
 		["custodian_namespace"] = <"uk.org.openehr">
-		["MD5-CAM-1.0.1"] = <"381f34f9e68fcb18f7caed38487f72fb">
+		["MD5-CAM-1.0.1"] = <"6b74a476a0d5e89c75b33f8bcbf3e567">
 		["build_uid"] = <"0fc7d203-059a-4df4-992c-01820e05baf8">
 		["revision"] = <"1.0.0-rc.1">
 	>
@@ -44,12 +44,7 @@ definition
 						data matches {
 							ITEM_TREE[at0003] matches {    -- Tree
 								items cardinality matches {0..*; unordered} matches {
-									ELEMENT[at0011] occurrences matches {0..1} matches {    -- Phenotype description
-										value matches {
-											DV_TEXT matches {*}
-										}
-									}
-									ELEMENT[at0006] occurrences matches {0..1} matches {    -- Phenotype identifier
+									ELEMENT[at0006] occurrences matches {0..1} matches {    -- Phenotype
 										value matches {
 											DV_TEXT matches {*}
 											DV_CODED_TEXT matches {*}
@@ -199,7 +194,7 @@ ontology
 					description = <"The details of clinical assessment letters related to the specified phenotypic abnormality.">
 				>
 				["at0006"] = <
-					text = <"Phenotype identifier">
+					text = <"Phenotype">
 					description = <"The identity of the statement in the Human Phenotype Ontology.">
 				>
 				["at0007"] = <
@@ -217,10 +212,6 @@ ontology
 				["at0010"] = <
 					text = <"Unknown">
 					description = <"It is not known whether the phenotypic abnormality is present.">
-				>
-				["at0011"] = <
-					text = <"Phenotype description">
-					description = <"Human Phenotype Ontology description of the specified phenotypic abnormality.">
 				>
 				["at0012"] = <
 					text = <"HPO build number">
