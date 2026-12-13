@@ -30,7 +30,7 @@ description
 		["original_namespace"] = <"uk.org.clinicalmodels">
 		["original_publisher"] = <"UK Clinical Models">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"56ab59c99809094f8dfdd152c6891cea">
+		["MD5-CAM-1.0.1"] = <"1997106c5996d0bd2008a6f0ac576288">
 		["build_uid"] = <"0fc7d203-059a-4df4-992c-01820e05baf8">
 		["revision"] = <"0.0.1-alpha">
 	>
@@ -58,6 +58,7 @@ definition
 											ELEMENT[at0006] occurrences matches {0..1} matches {    -- Phenotype identifier
 												value matches {
 													DV_TEXT matches {*}
+													DV_CODED_TEXT matches {*}
 												}
 											}
 											ELEMENT[at0007] occurrences matches {0..1} matches {    -- Phenotype present
@@ -152,6 +153,10 @@ definition
 													DV_DURATION matches {*}
 													DV_TEXT matches {*}
 												}
+											}
+											allow_archetype CLUSTER[at0045] occurrences matches {0..*} matches {    -- Recording centre
+												include
+													archetype_id/value matches {/.*/}
 											}
 										}
 									}
@@ -358,6 +363,10 @@ ontology
 				>
 				["at0044"] = <
 					text = <"Phenotype onset">
+					description = <"">
+				>
+				["at0045"] = <
+					text = <"Recording centre">
 					description = <"">
 				>
 			>
