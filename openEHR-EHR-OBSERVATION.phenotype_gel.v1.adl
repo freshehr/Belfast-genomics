@@ -24,19 +24,19 @@ description
 		>
 	>
 	other_details = <
-		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 3.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/.">
-		["custodian_organisation"] = <"UK Clinical Models">
-		["current_contact"] = <"Hildegard Franke, freshEHR Clinical Informatics Ltd.<hildi@freshehr.com>">
-		["original_namespace"] = <"uk.org.clinicalmodels">
-		["original_publisher"] = <"UK Clinical Models">
-		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"ed4d8c5125be71946e500b7232c884bd">
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR UK">
+		["current_contact"] = <" freshEHR Clinical Informatics Ltd">
+		["original_namespace"] = <"uk.org.openehr">
+		["original_publisher"] = <"openEHR UK">
+		["custodian_namespace"] = <"uk.org.openehr">
+		["MD5-CAM-1.0.1"] = <"381f34f9e68fcb18f7caed38487f72fb">
 		["build_uid"] = <"0fc7d203-059a-4df4-992c-01820e05baf8">
-		["revision"] = <"0.0.1-alpha">
+		["revision"] = <"1.0.0-rc.1">
 	>
 
 definition
-	OBSERVATION[at0000] matches {    -- phenotype_gel
+	OBSERVATION[at0000] matches {    -- Phenotype statement
 		data matches {
 			HISTORY[at0001] matches {    -- Event Series
 				events cardinality matches {1..*; unordered} matches {
@@ -44,120 +44,107 @@ definition
 						data matches {
 							ITEM_TREE[at0003] matches {    -- Tree
 								items cardinality matches {0..*; unordered} matches {
-									allow_archetype CLUSTER[at0005] occurrences matches {0..*} matches {    -- Clinical assessment letter
-										include
-											archetype_id/value matches {/openEHR-EHR-CLUSTER\.multimedia(-[a-zA-Z0-9_]+)*\.v1/}
+									ELEMENT[at0011] occurrences matches {0..1} matches {    -- Phenotype description
+										value matches {
+											DV_TEXT matches {*}
+										}
 									}
-									CLUSTER[at0004] occurrences matches {0..*} matches {    -- Statement
-										items cardinality matches {1..*; unordered} matches {
-											ELEMENT[at0011] occurrences matches {0..1} matches {    -- Phenotype description
-												value matches {
-													DV_TEXT matches {*}
+									ELEMENT[at0006] occurrences matches {0..1} matches {    -- Phenotype identifier
+										value matches {
+											DV_TEXT matches {*}
+											DV_CODED_TEXT matches {*}
+										}
+									}
+									ELEMENT[at0012] occurrences matches {0..1} matches {    -- HPO build number
+										value matches {
+											DV_TEXT matches {*}
+										}
+									}
+									ELEMENT[at0007] occurrences matches {0..1} matches {    -- Phenotype present
+										value matches {
+											DV_CODED_TEXT matches {
+												defining_code matches {
+													[local::
+													at0008,    -- Yes
+													at0009,    -- No
+													at0010]    -- Unknown
 												}
 											}
-											ELEMENT[at0006] occurrences matches {0..1} matches {    -- Phenotype identifier
-												value matches {
-													DV_TEXT matches {*}
-													DV_CODED_TEXT matches {*}
+										}
+									}
+									ELEMENT[at0016] occurrences matches {0..1} matches {    -- Phenotype laterality modifier
+										value matches {
+											DV_CODED_TEXT matches {
+												defining_code matches {
+													[local::
+													at0017,    -- Right
+													at0018,    -- Unilateral
+													at0019,    -- Bilateral
+													at0020]    -- Left
 												}
 											}
-											ELEMENT[at0007] occurrences matches {0..1} matches {    -- Phenotype present
-												value matches {
-													DV_CODED_TEXT matches {
-														defining_code matches {
-															[local::
-															at0008,    -- Yes
-															at0009,    -- No
-															at0010]    -- Unknown
-														}
-													}
+										}
+									}
+									ELEMENT[at0013] occurrences matches {0..1} matches {    -- Phenotype progression modifier
+										value matches {
+											DV_CODED_TEXT matches {
+												defining_code matches {
+													[local::
+													at0014,    -- Progressive
+													at0015]    -- Nonprogressive
 												}
 											}
-											ELEMENT[at0016] occurrences matches {0..1} matches {    -- Phenotype laterality modifier
-												value matches {
-													DV_CODED_TEXT matches {
-														defining_code matches {
-															[local::
-															at0017,    -- Right
-															at0018,    -- Unilateral
-															at0019,    -- Bilateral
-															at0020]    -- Left
-														}
-													}
+										}
+									}
+									ELEMENT[at0021] occurrences matches {0..1} matches {    -- Phenotype spatial pattern modifier
+										value matches {
+											DV_CODED_TEXT matches {
+												defining_code matches {
+													[local::
+													at0022,    -- Distal
+													at0023,    -- Generalised
+													at0024,    -- Localised
+													at0025]    -- Proximal
 												}
 											}
-											ELEMENT[at0013] occurrences matches {0..1} matches {    -- Phenotype progression modifier
-												value matches {
-													DV_CODED_TEXT matches {
-														defining_code matches {
-															[local::
-															at0014,    -- Progressive
-															at0015]    -- Nonprogressive
-														}
-													}
+										}
+									}
+									ELEMENT[at0026] occurrences matches {0..1} matches {    -- Phenotype onset modifier
+										value matches {
+											DV_CODED_TEXT matches {
+												defining_code matches {
+													[local::
+													at0027,    -- Embryonal onset
+													at0028,    -- Fetal onset
+													at0029,    -- Neonatal onset
+													at0030,    -- Infantile onset
+													at0031,    -- Childhood onset
+													at0032,    -- Juvenile onset
+													at0033,    -- Young adult onset
+													at0034,    -- Late onset
+													at0035]    -- Middle age onset
 												}
 											}
-											ELEMENT[at0021] occurrences matches {0..1} matches {    -- Phenotype spatial pattern modifier
-												value matches {
-													DV_CODED_TEXT matches {
-														defining_code matches {
-															[local::
-															at0022,    -- Distal
-															at0023,    -- Generalised
-															at0024,    -- Localised
-															at0025]    -- Proximal
-														}
-													}
+										}
+									}
+									ELEMENT[at0036] occurrences matches {0..1} matches {    -- Phenotype severity modifier
+										value matches {
+											DV_CODED_TEXT matches {
+												defining_code matches {
+													[local::
+													at0037,    -- Borderline
+													at0038,    -- Mild
+													at0039,    -- Moderate
+													at0040,    -- Severe
+													at0041]    -- Profound
 												}
 											}
-											ELEMENT[at0026] occurrences matches {0..1} matches {    -- Phenotype onset modifier
-												value matches {
-													DV_CODED_TEXT matches {
-														defining_code matches {
-															[local::
-															at0027,    -- Embryonal onset
-															at0028,    -- Fetal onset
-															at0029,    -- Neonatal onset
-															at0030,    -- Infantile onset
-															at0031,    -- Childhood onset
-															at0032,    -- Juvenile onset
-															at0033,    -- Young adult onset
-															at0034,    -- Late onset
-															at0035]    -- Middle age onset
-														}
-													}
-												}
-											}
-											ELEMENT[at0036] occurrences matches {0..1} matches {    -- Phenotype severity modifier
-												value matches {
-													DV_CODED_TEXT matches {
-														defining_code matches {
-															[local::
-															at0037,    -- Borderline
-															at0038,    -- Mild
-															at0039,    -- Moderate
-															at0040,    -- Severe
-															at0041]    -- Profound
-														}
-													}
-												}
-											}
-											ELEMENT[at0012] occurrences matches {0..1} matches {    -- HPO build number
-												value matches {
-													DV_TEXT matches {*}
-												}
-											}
-											ELEMENT[at0044] occurrences matches {0..1} matches {    -- Phenotype onset
-												value matches {
-													DV_DATE_TIME matches {*}
-													DV_DURATION matches {*}
-													DV_TEXT matches {*}
-												}
-											}
-											allow_archetype CLUSTER[at0045] occurrences matches {0..*} matches {    -- Recording centre
-												include
-													archetype_id/value matches {/.*/}
-											}
+										}
+									}
+									ELEMENT[at0044] occurrences matches {0..1} matches {    -- Phenotype onset
+										value matches {
+											DV_DATE_TIME matches {*}
+											DV_DURATION matches {*}
 										}
 									}
 								}
@@ -170,9 +157,17 @@ definition
 		protocol matches {
 			ITEM_TREE[at0042] matches {    -- Tree
 				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[at0045] occurrences matches {0..*} matches {    -- Recording centre
+						include
+							archetype_id/value matches {/.*/}
+					}
 					allow_archetype CLUSTER[at0043] occurrences matches {0..*} matches {    -- Extension
 						include
 							archetype_id/value matches {/.*/}
+					}
+					allow_archetype CLUSTER[at0005] occurrences matches {0..*} matches {    -- Clinical assessment letter
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.multimedia(-[a-zA-Z0-9_]+)*\.v1/}
 					}
 				}
 			}
@@ -184,7 +179,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"phenotype_gel">
+					text = <"Phenotype statement">
 					description = <"The phenotype reporting details for the Genomics England datasets.">
 				>
 				["at0001"] = <
@@ -198,10 +193,6 @@ ontology
 				["at0003"] = <
 					text = <"Tree">
 					description = <"@ internal @">
-				>
-				["at0004"] = <
-					text = <"Statement">
-					description = <"The details of the specified phenotypic abnormality.">
 				>
 				["at0005"] = <
 					text = <"Clinical assessment letter">
