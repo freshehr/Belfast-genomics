@@ -30,7 +30,7 @@ description
 		["original_namespace"] = <"uk.org.clinicalmodels">
 		["original_publisher"] = <"UK Clinical Models">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"1997106c5996d0bd2008a6f0ac576288">
+		["MD5-CAM-1.0.1"] = <"47e0ce2046266b13dbdc68e40b5ffe2a">
 		["build_uid"] = <"0fc7d203-059a-4df4-992c-01820e05baf8">
 		["revision"] = <"0.0.1-alpha">
 	>
@@ -147,7 +147,7 @@ definition
 													DV_TEXT matches {*}
 												}
 											}
-											ELEMENT[at0044] occurrences matches {0..1} matches {    -- Phenotype onset
+											ELEMENT[at0044] occurrences matches {0..3} matches {    -- Phenotype onset
 												value matches {
 													DV_DATE_TIME matches {*}
 													DV_DURATION matches {*}
