@@ -3,7 +3,10 @@
   "uid" : "37495276-56a3-4569-b2ef-c71d145986d4",
   "description" : {
     "@type" : "RESOURCE_DESCRIPTION",
-    "originalAuthor" : { },
+    "originalAuthor" : {
+      "name" : "Ian McNicoll",
+      "organisation" : "freshEHR Clinical Informatics Ltd"
+    },
     "otherContributors" : [ ],
     "lifecycleState" : {
       "codeString" : "published"
@@ -24,7 +27,7 @@
       "Sign off" : "",
       "Speciality" : "",
       "User roles" : "",
-      "MD5-CAM-1.0.1" : "1183d8342bd9d41ac310ecf85ec9e87f",
+      "MD5-CAM-1.0.1" : "30f5557059bcc93f635a6c46fed1f040",
       "PARENT:MD5-CAM-1.0.1" : "5D7128B10BA5AF84CC9C973D48833BE9",
       "sem_ver" : "1.0.0",
       "build_uid" : ""
@@ -38,8 +41,8 @@
           },
           "codeString" : "en"
         },
-        "purpose" : "To record a Rares doseases Phenotype report",
-        "use" : "",
+        "purpose" : "To record a Rare disease Phenotype report",
+        "use" : "To record a Rare disease Phenotype report",
         "misuse" : "",
         "originalResourceUri" : { },
         "otherDetails" : { }
